@@ -25,7 +25,8 @@
     "#caselabOnlineOverlay .clo-spin{width:34px;height:34px;border-radius:50%;border:4px solid #cbd5e1;border-top-color:#2563eb;animation:clo 0.9s linear infinite}" +
     "@keyframes clo{to{transform:rotate(360deg)}}" +
     "#caselabOnlineBar{position:fixed;right:190px;top:11px;z-index:9999;background:rgba(15,23,42,.55);color:#e2e8f0;font:12px system-ui,sans-serif;padding:6px 10px;border-radius:8px;border:1px solid rgba(148,163,184,.35)}" +
-    "#caselabOnlineBar a{color:#93c5fd}";
+    "#caselabOnlineBar a{color:#93c5fd}" +
+    "@media (max-width:1100px){#caselabOnlineBar{top:auto;bottom:34px;right:10px}}";
   document.head.appendChild(style);
   const showOverlay = () => { if (!overlay.isConnected) document.body.appendChild(overlay); };
   if (document.body) showOverlay(); else document.addEventListener("DOMContentLoaded", showOverlay);
