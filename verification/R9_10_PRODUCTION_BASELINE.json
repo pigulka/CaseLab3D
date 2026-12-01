@@ -2,8 +2,8 @@
   "schema": 1,
   "release": "R9.10",
   "purpose": "Zamrożony kod produkcyjny po etapach naprawczych R9.10A-C.",
-  "production_file_count": 337,
-  "production_tree_sha256": "464486f79adf94189d3ffad95848624ef419232b1c1fbbfc63014c97610a72da",
+  "production_file_count": 338,
+  "production_tree_sha256": "191b1af0b77e4260b659c1ed47aca5b69aff8170bce71c3ee18b4c023e9ce4e6",
   "production_files": {
     "BUILD_CASELAB3D_EXE.bat": {
       "size": 5001,
@@ -172,6 +172,10 @@
     "caselab_core/facade.py": {
       "size": 2123,
       "sha256": "330b96102349a60b1d163af0a2d5f9d8396edd312a99bb973b6e1fa63c3cf5bd"
+    },
+    "caselab_core/headless_scad_engine.py": {
+      "size": 2203,
+      "sha256": "1884572396f5bb1d72872be90b38ea24dc98412558526a01cf049dde81150195"
     },
     "caselab_core/hole_controller.py": {
       "size": 805,

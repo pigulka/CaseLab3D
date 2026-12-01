@@ -7,6 +7,9 @@ do OpenSCAD i STL.
 *Parametric 3D-printable enclosure designer (Python/Tkinter desktop app + web UI,
 OpenSCAD export). The UI is in Polish.*
 
+**Wersja online:** https://pigulka.github.io/CaseLab3D/ — działa w przeglądarce, bez instalacji
+(ten sam silnik Python przez Pyodide, STL przez OpenSCAD-WASM).
+
 ## Funkcje
 
 - Kreator 2.0 — nowa obudowa z ustawień PCB, mocowań i elementów startowych;
@@ -62,3 +65,15 @@ python -m caselab_tools.production_baseline --check
 | `docs/` | architektura; `docs/archive/` — raporty etapów rozwoju |
 
 Historia zmian: `README_R9_10.txt`, `README_R9_11.txt`, `README_R9_12.txt`.
+
+## Strona i wersja online
+
+Źródła: `site/` (strona), `online/` (warstwa zastępująca serwer w przeglądarce),
+`caselab_core/headless_scad_engine.py` (silnik SCAD bez Tk, zgodny bajt w bajt z desktopem).
+Budowanie gałęzi `gh-pages`:
+
+```bash
+npm install pyodide openscad-wasm-prebuilt
+python tools/build_online_site.py --npm node_modules --fonts <katalog z LiberationSans-*.ttf> --out _site
+```
+

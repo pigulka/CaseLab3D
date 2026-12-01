@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CaseLab 3D — projektant obudów do druku 3D</title>
+<meta name="description" content="CaseLab 3D: parametryczne obudowy na elektronikę do druku 3D. PCB, wyświetlacze TFT, złącza, wentylacja, zatrzaski. Eksport SCAD i STL. Działa też online w przeglądarce.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <span class="logo">Case<b>Lab</b> 3D</span>
+    <span class="nav-links"><a href="#funkcje">Funkcje</a><a href="#online">Online</a><a href="#pobierz">Pobierz</a><a href="https://github.com/pigulka/CaseLab3D">GitHub</a></span>
+  </nav>
+  <div class="hero-body">
+    <div class="hero-text">
+      <h1>Obudowy do druku 3D,<br>zaprojektowane parametrami.</h1>
+      <p>Podajesz wymiary płytki, wyświetlacza i złączy — CaseLab 3D składa z tego gotową obudowę: korpus, pokrywę, otwory, mocowania i zatrzaski. Na końcu dostajesz plik SCAD i STL gotowy do slicera.</p>
+      <div class="cta">
+        <a class="btn primary" href="app/">Uruchom online</a>
+        <a class="btn" href="https://github.com/pigulka/CaseLab3D">Kod na GitHubie</a>
+      </div>
+      <p class="note">Wersja online działa w całości w przeglądarce — bez serwera i bez instalacji.</p>
+    </div>
+    <figure class="hero-shot">
+      <img src="img/caselab-online.png" alt="CaseLab 3D online — edytor obudowy z podglądem 3D" loading="lazy">
+    </figure>
+  </div>
+</header>
+
+<main>
+<section id="funkcje">
+  <h2>Co potrafi</h2>
+  <div class="grid">
+    <article><h3>Kreator 2.0</h3><p>Nowa obudowa z kilku decyzji: typ urządzenia, PCB, mocowania, panele. Przycisk „Wykonaj obudowę” od razu generuje STL.</p></article>
+    <article><h3>Dwie konstrukcje</h3><p>Klasyczny korpus z pokrywą albo dwie połówki poziome z piórem i rowkiem, zatrzaskami „klik” i wspornikowymi.</p></article>
+    <article><h3>Wyświetlacze TFT</h3><p>Okno, kieszeń, ramka i słupki. Wyświetlacz przesuwasz myszą lub strzałkami w rzucie i w podglądzie 3D.</p></article>
+    <article><h3>Otwory i złącza</h3><p>Biblioteka presetów: USB-C, DC, RJ45, DB9, LED, przełączniki, wentylatory, światłowody — na dowolnej ścianie.</p></article>
+    <article><h3>Wygląd</h3><p>Motywy obudowy, tapety ażurowe, nity, pancerz krawędzi, panele i napisy wypukłe albo wycinane.</p></article>
+    <article><h3>Eksport</h3><p>SCAD i STL przez OpenSCAD, osobno korpus, pokrywa, panele. W wersji na komputer także PNG, raporty i paczki do druku.</p></article>
+  </div>
+</section>
+
+<section id="online" class="band">
+  <h2>Wersja online</h2>
+  <div class="two">
+    <div>
+      <p>To nie jest uproszczona kopia. W przeglądarce uruchamia się <b>ten sam kod Python</b>, którego używa CaseLab na komputerze (dzięki <a href="https://pyodide.org">Pyodide</a>), a bryłę STL liczy <b>OpenSCAD skompilowany do WebAssembly</b>. Plik SCAD z wersji online jest identyczny bajt w bajt z tym z wersji desktop.</p>
+      <ul class="ticks">
+        <li>nic nie jest wysyłane na serwer — projekt zostaje na Twoim komputerze,</li>
+        <li>zapisane projekty trzymane są w pamięci przeglądarki (IndexedDB),</li>
+        <li>projekt możesz też pobrać i wczytać jako plik <code>.caselab.json</code>.</li>
+      </ul>
+      <a class="btn primary" href="app/">Otwórz CaseLab online</a>
+    </div>
+    <div class="facts">
+      <div><b>~25 MB</b><span>pierwsze ładowanie (potem z pamięci podręcznej)</span></div>
+      <div><b>&lt; 1 s</b><span>generowanie SCAD</span></div>
+      <div><b>kilka s</b><span>STL prostej obudowy; złożone modele dłużej</span></div>
+    </div>
+  </div>
+  <p class="small">Tylko w wersji na komputer: osadzony podgląd Mini3D, rendery PNG, paczki ZIP do druku i wybór własnego OpenSCAD. Najlepiej działa w Chrome, Edge lub Firefox na komputerze.</p>
+</section>
+
+<section id="pobierz">
+  <h2>Wersja na komputer</h2>
+  <div class="two">
+    <div>
+      <ol class="steps">
+        <li>Zainstaluj <a href="https://www.python.org/downloads/">Python 3.11+</a> (z Tkinter) i <a href="https://openscad.org/downloads.html">OpenSCAD</a>.</li>
+        <li>Pobierz kod: <a href="https://github.com/pigulka/CaseLab3D/archive/refs/heads/main.zip">CaseLab3D-main.zip</a>.</li>
+        <li>Uruchom <code>URUCHOM_CASELAB.bat</code> (Windows) albo <code>python CaseLab3D_Z160.pyw</code>.</li>
+      </ol>
+    </div>
+    <div class="code">
+      <pre>git clone https://github.com/pigulka/CaseLab3D
+cd CaseLab3D
+python CaseLab3D_Z160.pyw</pre>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>CaseLab 3D · <a href="https://github.com/pigulka/CaseLab3D">github.com/pigulka/CaseLab3D</a></span>
+  <span>Online: <a href="https://pyodide.org">Pyodide</a> · <a href="https://openscad.org">OpenSCAD</a> (WASM) · czcionki Liberation (SIL OFL)</span>
+</footer>
+</body>
+</html>

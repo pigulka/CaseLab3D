@@ -23,3 +23,6 @@ presets/PRESETY_ODRZUCONE.txt
 CaseLab3D_LOG.txt
 CaseLab3D_STARTUP_ERROR.txt
 *POMINIETE_WYJATKI.log
+
+# Zbudowana strona (gh-pages)
+_site/
