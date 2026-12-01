@@ -1,0 +1,35 @@
+================================================================================
+     CASELAB3D R6.2 SNAPSHOT / CLONE / FINGERPRINT OPTIMIZATION MATRIX
+================================================================================
+  [INPUT BASELINE] R6.1 SHA256                            : 3069caadde0438e54efb7651708908186ab4941b5cdeb5edf36fca7324f1cf4b
+  [R6.2 TDD CONTRACT - RED]                               : CONFIRMED (9 canonical snapshots / warm command; perf RED)
+  [R6.2 CONTRACT - FINAL]                                 : 5/5 GREEN (RC=0)
+  [WARM COMMAND SNAPSHOT CALLS] canonical_project_snapshot: 0
+  [WARM COMMAND FINGERPRINT PASSES]                       : 2
+  ------------------------------------------------------------------------------
+  [R6.1 SHARED CORE PATCH BASELINE]                       : 18.487 ms/op
+  [R6.2 SHARED CORE PATCH]                                : 3.555 ms/op
+  [R6.2 SHARED CORE IMPROVEMENT]                          : -80.8% / 5.20x faster
+  [R6.1 DISPATCHER PATCH BASELINE]                        : 11.556 ms/op
+  [R6.2 DISPATCHER PATCH]                                 : 2.883 ms/op
+  [R6.2 DISPATCHER IMPROVEMENT]                           : -75.1% / 4.01x faster
+  ------------------------------------------------------------------------------
+  [CANONICAL SUITE COVERAGE]                              : 301/301 GREEN
+    - R1-R4                                               : 157/157 GREEN + 33 subtests (RC=0)
+    - R5-R7.7                                             : 80/80 GREEN + 127 subtests (RC=0)
+    - Post-R7.7 / Z                                       : 54/54 GREEN + 26 subtests (RC=0)
+    - R6.1 benchmark probes                               : 5/5 GREEN (individual RC=0)
+    - R6.2 optimization contract                          : 5/5 GREEN (RC=0)
+  [SUBTEST SUITE]                                         : 186/186 GREEN
+  [WARNINGS POLICY] filterwarnings=error                  : 0 WARNINGS / 0 ERRORS
+  ------------------------------------------------------------------------------
+  [MASTER ARCHITECTURE GUARDRAIL]                         : 5/5 GREEN
+  [PY_COMPILE]                                            : 349/349 OK
+  [NODE CHECK] web/app.js                                 : PASS
+  [RELEASE SMOKE]                                         : Z160 PASS (RC=0)
+  [STATIC GEOMETRY / SCAD]                                : 17/17 BIT-IDENTICAL
+  [CANONICAL GENERATED SCAD]                              : 10/10 BIT-IDENTICAL
+  [PRODUCTION DIFFERENTIAL vs R6.1]                       : 5 CHANGED / 0 ADD / 0 REM
+================================================================================
+  DECISION                                                : R6.2 PASS
+================================================================================

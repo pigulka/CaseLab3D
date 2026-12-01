@@ -1,0 +1,1 @@
+Z160 exact OpenSCAD: split TFT window changes BOTH half_lower and half_upper STL PASS

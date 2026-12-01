@@ -1,0 +1,24 @@
+R9.3A1 — TFT UNIFIED ANCHOR SYNC — ACCEPTANCE
+
+DECISION: PASS
+BASELINE: R9_3A.zip
+
+Contract:
+1. Static TFT drag preserves relative offsets of window/pocket/posts/bezel: PASS
+2. Group delta is constrained by all active physical layers: PASS
+3. Moving TFT also moves the zero-degree receiver; USB-C remains independent: PASS
+4. Any linked display lock blocks whole-group drag: PASS
+5. Mouse drag and keyboard nudge both use the unified anchor path: PASS
+
+Regression:
+- tools/test_r9*.py: 104 passed + 4 subtests
+- tools/release_smoke_test.py: PASS
+- tools/test_z156_display_export_contract.py: PASS
+- tools/test_z160_split_display_stl.py: PASS
+- tools/test_z150_primary_tft_move.js: PASS
+- tools/test_z155_display_window_autofit.js: PASS
+- py_compile: 383/383 PASS
+
+Geometry identity:
+- caselab_geometry: unchanged vs R9_3A
+- reference_geometry: unchanged vs R9_3A

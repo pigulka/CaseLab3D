@@ -1,0 +1,24 @@
+R5.1 SINGLE-PROCESS CANONICAL EXECUTION NOTE
+
+Requested gate:
+    python -m pytest
+Expected collection after R5.1:
+    281 tests
+
+Current container observation:
+- Full one-process attempts produced no test failures before the execution timeout, but did not reach a final pytest summary/RC within the container call limit.
+- With host third-party pytest plugins disabled (the same isolation principle used by R1.3), the run progressed through the R7 server area but still did not provide a final one-process RC before the execution limit.
+- The exact frozen R4.4 baseline (276 tests, SHA256 4b1fc12f...) reproduces the same current-container single-process slowdown/timeout, before any R5.1 test exists. Therefore this is not attributable to R5.1 production code or the five new contracts.
+
+Complete disjoint node coverage in clean processes:
+- R1-R4:       157 passed, 33 subtests passed, RC=0
+- R5.1-R7.7:    63 passed, 33 subtests passed, RC=0
+- post-R7.7:    61 passed, 120 subtests passed, RC=0
+TOTAL:         281 passed, 186 subtests passed, all nodes covered exactly once
+
+Warnings policy remains strict (filterwarnings=error); no warnings were emitted by the green segmented runs.
+
+Acceptance interpretation:
+- Functional/test-node coverage: PASS (281/281 GREEN in disjoint canonical segments).
+- Literal one-process `python -m pytest` final RC=0 in this container: NOT VERIFIED due reproducible baseline environment/lifecycle slowdown.
+- Do not represent the latter as a completed RC=0 gate.

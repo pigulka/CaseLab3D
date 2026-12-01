@@ -1,0 +1,15 @@
+R5.4 SINGLE-PROCESS PYTEST NOTE
+
+A direct single-process `python -m pytest -q` run with PYTEST_DISABLE_PLUGIN_AUTOLOAD=1
+progressed through approximately 76% of the 291-node collection, then did not terminate
+within the execution limit. This reproduces the previously classified cross-test lifecycle
+behavior already present before R5.4 and is not treated as a GREEN single-process gate.
+
+Canonical R5.4 acceptance therefore uses the frozen deterministic partition model from
+R5.2/R5.3, with mutually exclusive coverage and RC=0 for every partition:
+  Partition 1 R1-R4        : 157/157 GREEN + 33 subtests, RC=0
+  Partition 2 R5-R7.7      :  80/80  GREEN + 127 subtests, RC=0
+  Partition 3 post-R7.7/Z  :  54/54  GREEN + 26 subtests, RC=0
+  TOTAL                    : 291/291 GREEN + 186 subtests
+
+No warning was emitted; pytest.ini keeps filterwarnings=error.

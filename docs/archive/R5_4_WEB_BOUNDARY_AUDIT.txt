@@ -1,0 +1,16 @@
+handler.ProjectRepository(): 0
+handler.generate_full_scad(: 0
+handler.pipeline.export_complete_stl_set(: 0
+handler.pipeline.export_png_viewset(: 0
+handler.pipeline.export_profile(: 0
+prepare.ProjectRepository(): 0
+render_worker.generate_full_scad(: 0
+artifact_callback.generate_full_scad(: 0
+TOTAL_DIRECT_WEB_BYPASSES=0
+FRONTEND authoritativeProjectSnapshot: PASS
+FRONTEND project.patch_params: PASS
+FRONTEND preset.instantiate: PASS
+FRONTEND project.model.changed SSE: PASS
+FRONTEND render.job.status SSE: PASS
+FRONTEND /api/command: PASS
+RESULT=PASS

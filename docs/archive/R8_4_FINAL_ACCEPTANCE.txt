@@ -1,0 +1,20 @@
+================================================================================
+     CASELAB3D R8.4 FUNCTIONAL BLOCK FREEZE — FINAL ACCEPTANCE
+================================================================================
+  [R8.4P1 VALIDATION PARITY]                             : 45/45 PASS
+  [R8.4P1 VALIDATION MICROBENCH]                         : 0.8489 -> 0.00554 ms/op (~153.3x)
+  [A/B/C PATCH_PARAMS] R6.4 / R8.3 / R8.4P1             : 3.598 / 4.440 / 3.486 ms/op
+  [FREEZE PROBE] SharedCoreAPI / API overhead            : 3.385 / 0.854 ms/op
+  [CANONICAL SUITE COVERAGE]                             : 321/321 GREEN (RC=0 partitions)
+  [SUBTEST SUITE]                                        : 198/198 GREEN
+  [WARNINGS POLICY]                                      : 0 WARNINGS / 0 ERRORS
+  [MASTER GUARDRAIL]                                     : 5/5 GREEN
+  [PY_COMPILE]                                           : 356/356 OK
+  [FRONTEND CHECK] node --check web/app.js               : PASS
+  [RELEASE SMOKE]                                        : Z160 PASS (RC=0)
+  [STATIC GEOMETRY/SCAD]                                 : 17/17 BIT-IDENTICAL
+  [DYNAMIC SCAD]                                         : 10/10 BIT-IDENTICAL
+  [R8.4P1 PRODUCTION DELTA vs R8.3]                      : 1 CHANGED / 0 ADD / 0 REMOVE
+================================================================================
+  DECISION                                               : PASS — R8 HOLD CLEARED
+================================================================================

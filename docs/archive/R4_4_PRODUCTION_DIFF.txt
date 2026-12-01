@@ -1,0 +1,17 @@
+R4.4 PRODUCTION DIFFERENTIAL vs materialized R4.3 baseline
+PRODUCTION_CHANGED=3
+  CHANGED caselab_ui/preset_library_editor.py
+  CHANGED caselab_ui/preview/interaction_controller.py
+  CHANGED caselab_ui/preview/selected_dimension_overlay.py
+PRODUCTION_ADDED=0
+PRODUCTION_REMOVED=0
+ALL_CHANGED_EXISTING=5
+  TREE_CHANGED caselab_ui/preset_library_editor.py
+  TREE_CHANGED caselab_ui/preview/interaction_controller.py
+  TREE_CHANGED caselab_ui/preview/selected_dimension_overlay.py
+  TREE_CHANGED tools/test_r1_2_collection_boundary.py
+  TREE_CHANGED tools/test_r1_3_environment_uniformity.py
+ALL_ADDED=2
+  TREE_ADDED R4_4_UI_DIRECT_MUTATION_INVENTORY.tsv
+  TREE_ADDED tools/test_r4_4_preview_presets_decoupling.py
+ALL_REMOVED=0

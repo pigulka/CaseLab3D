@@ -1,0 +1,16 @@
+{
+  "release": "R9.7K",
+  "base_release": "R9.7J",
+  "purpose": "Complete the explicit Tk master protocol for runtime controller parent proxies used by messagebox/Toplevel",
+  "changed_vs_r97j": [
+    "caselab_app/runtime_controller_registry.py"
+  ],
+  "files": {
+    "caselab_app/runtime_controller_registry.py": {
+      "sha256": "4eea9b8390fc1ed8df908adafd6d30cfa63e59c30383fefc02a19e866b8f5a0a",
+      "size": 17343,
+      "base_sha256": "63704f316b174ceeb8c5a97ab5061b99a7017fd30d1ede9db192d24658d8798e",
+      "base_size": 15678
+    }
+  }
+}

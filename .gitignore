@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.spec
+
+# Dane użytkownika i pliki tworzone przez program
+projekty/*
+!projekty/.gitkeep
+output/**/*.stl
+output/**/*.scad
+output/**/*.png
+output/REPORTS/*
+!output/REPORTS/.gitkeep
+output/logs/*
+!output/logs/.gitkeep
+web_output/*
+!web_output/.gitkeep
+web/runtime/
+presets/PRESETY_ODRZUCONE.txt
+CaseLab3D_LOG.txt
+CaseLab3D_STARTUP_ERROR.txt
+*POMINIETE_WYJATKI.log

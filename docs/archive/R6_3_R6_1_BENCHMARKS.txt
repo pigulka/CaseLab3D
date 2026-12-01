@@ -1,0 +1,21 @@
+== tools/test_r6_1_performance_benchmark.py::R61PerformanceBenchmarkTests::test_complex_geometry_peak_memory_in_fresh_process ==
+.                                                                        [100%]
+1 passed in 1.11s
+RC=0
+== tools/test_r6_1_performance_benchmark.py::R61PerformanceBenchmarkTests::test_parameter_contract_clone_and_validation_baseline ==
+.                                                                        [100%]
+1 passed in 1.88s
+RC=0
+== tools/test_r6_1_performance_benchmark.py::R61PerformanceBenchmarkTests::test_patch_params_1000_operations_baseline ==
+.                                                                        [100%]
+1 passed in 7.13s
+RC=0
+== tools/test_r6_1_performance_benchmark.py::R61PerformanceBenchmarkTests::test_scad_string_generation_baseline ==
+.                                                                        [100%]
+1 passed in 1.31s
+RC=0
+== tools/test_r6_1_performance_benchmark.py::R61PerformanceBenchmarkTests::test_snapshot_json_serialization_deserialization_baseline ==
+.                                                                        [100%]
+1 passed in 2.36s
+RC=0
+R6.1 TOTAL: 5/5 GREEN

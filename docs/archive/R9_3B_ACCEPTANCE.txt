@@ -1,0 +1,15 @@
+CaseLab 3D — R9.3B TFT PARAMETRIC COHERENCE
+DECISION: PASS
+
+New contract: 5/5 PASS
+R9 Python suite (Xvfb): 166 PASS + 7 subtests
+py_compile: 403/403 PASS
+release smoke Z160: PASS
+Mini3D centering JS: PASS
+node --check live_viewer.js: PASS
+Z150 primary TFT move: PASS
+Z160 single physical TFT split cutouts: PASS
+Z160 split preview: PASS
+Z160 exact split STL: PASS
+caselab_geometry source identity vs R9_3A7: IDENTICAL
+reference_geometry source identity vs R9_3A7: IDENTICAL

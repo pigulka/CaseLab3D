@@ -1,0 +1,14 @@
+{
+  "baseline_files": 277,
+  "current_files": 277,
+  "changed": [
+    "caselab_core/artifact_pipeline.py",
+    "caselab_core/async_exporter.py",
+    "caselab_core/project_controller.py",
+    "caselab_runtime/export_execution_parts/export_presets.py",
+    "caselab_runtime/export_execution_parts/png_generation.py",
+    "caselab_runtime/export_execution_parts/scad_openscad.py"
+  ],
+  "added": [],
+  "removed": []
+}

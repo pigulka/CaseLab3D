@@ -1,0 +1,9 @@
+R6.2 production differential vs frozen R6.1 baseline
+CHANGED  caselab_core/command_dispatcher.py
+CHANGED  caselab_core/command_manifest.py
+CHANGED  caselab_core/project_controller.py
+CHANGED  caselab_core/shared_api.py
+CHANGED  caselab_web_server.py
+ADDED    0 production files
+REMOVED  0 production files
+SUMMARY  5 CHANGED / 0 ADDED / 0 REMOVED

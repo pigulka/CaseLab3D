@@ -1,0 +1,25 @@
+================================================================================
+      CASELAB3D R8.1 UI REFINEMENT & DIMENSION EDITING ACCEPTANCE MATRIX
+================================================================================
+  [INPUT BASELINE] R6.4 SHA256                         : b74e0b986f54a34e6dfd3c5e06159a1fd38bd631c1619635ba42ccea6f2897e4
+  [TDD RED] R8.1 Dimension Contract                    : 0/5 GREEN, 5/5 RED
+  [R8.1 CONTRACT] Final Dimension Contract             : 5/5 GREEN (RC=0)
+  ------------------------------------------------------------------------------
+  [PYTEST COLLECTION] Total                            : 311 tests
+  [DETERMINISTIC COVERAGE]                             : 311/311 GREEN (100%)
+  [SUBTEST SUITE] Internal Functional Scenarios        : 186/186 GREEN
+  [WARNINGS POLICY] filterwarnings=error               : 0 WARNINGS / 0 ERRORS
+  [ALL PYTEST PARTITIONS]                              : RC=0
+================================================================================
+  [MASTER GUARDRAIL]                                   : 5/5 GREEN (RC=0)
+  [COMPILATION] py_compile                             : 352/352 OK
+  [FRONTEND CHECK] node --check web/app.js             : PASS
+  [NODE R8.1 UX CONTRACT]                              : PASS
+  [Z137 WEB CONTRACT]                                  : PASS
+  [RELEASE SMOKE]                                      : Z160 PASS (RC=0)
+  [STATIC GEOMETRY / SCAD]                             : 17/17 BIT-IDENTICAL
+  [DYNAMIC CANONICAL SCAD]                             : 10/10 BIT-IDENTICAL
+  [PRODUCTION DIFFERENTIAL] vs R6.4                    : 6 CHANGED / 0 ADD / 0 REM
+================================================================================
+  [DECISION]                                           : PASS
+================================================================================

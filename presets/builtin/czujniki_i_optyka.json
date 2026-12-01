@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "category": "Czujniki i optyka",
+  "presets": {
+    "HC-SR04 — podwójne okno ultradźwiękowe": {
+      "name": "HC-SR04 — podwójne okno ultradźwiękowe",
+      "type": "compound",
+      "w": 43.0,
+      "h": 17.0,
+      "radius": 0.0,
+      "note": "Dwa otwory pod przetworniki HC-SR04 z rozstawem 26 mm.",
+      "category": "Czujniki i optyka",
+      "subcategory": "Ultradźwiękowe",
+      "tags": [
+        "hc-sr04",
+        "sonar",
+        "ultradźwięki"
+      ],
+      "recommended_walls": [
+        "front",
+        "back"
+      ],
+      "library_pack": "W300 PRO",
+      "grouped": true,
+      "children": [
+        {
+          "name": "HC-SR04 L",
+          "type": "circle",
+          "x": -13.0,
+          "y": 0,
+          "z": 0,
+          "w": 16.5,
+          "h": 16.5,
+          "radius": 0,
+          "role": "sensor_left",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "HC-SR04 P",
+          "type": "circle",
+          "x": 13.0,
+          "y": 0,
+          "z": 0,
+          "w": 16.5,
+          "h": 16.5,
+          "radius": 0,
+          "role": "sensor_right",
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ]
+    },
+    "AM312 mini PIR — soczewka 10.5 mm": {
+      "name": "AM312 mini PIR — soczewka 10.5 mm",
+      "type": "circle",
+      "w": 10.5,
+      "h": 10.5,
+      "radius": 0.0,
+      "note": "Otwór pod soczewkę miniaturowego PIR AM312.",
+      "category": "Czujniki i optyka",
+      "subcategory": "PIR",
+      "tags": [
+        "pir",
+        "am312",
+        "ruch"
+      ],
+      "recommended_walls": [
+        "front",
+        "lid"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "VL53L0X / ToF — okno 8×8": {
+      "name": "VL53L0X / ToF — okno 8×8",
+      "type": "rounded",
+      "w": 8.0,
+      "h": 8.0,
+      "radius": 0.8,
+      "note": "Okno optyczne dla popularnego modułu ToF VL53L0X.",
+      "category": "Czujniki i optyka",
+      "subcategory": "ToF / laserowe",
+      "tags": [
+        "vl53l0x",
+        "tof",
+        "laser"
+      ],
+      "recommended_walls": [
+        "front",
+        "lid"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "DHT22 — okno wentylowane 16×8": {
+      "name": "DHT22 — okno wentylowane 16×8",
+      "type": "rounded",
+      "w": 16.0,
+      "h": 8.0,
+      "radius": 1.0,
+      "note": "Główne okno przepływu powietrza nad DHT22; warto dodać szczeliny boczne.",
+      "category": "Czujniki i optyka",
+      "subcategory": "Temperatura / wilgotność",
+      "tags": [
+        "dht22",
+        "am2302",
+        "wilgotność"
+      ],
+      "recommended_walls": [
+        "front",
+        "back",
+        "lid"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "DS18B20 — przepust sondy 6.5 mm": {
+      "name": "DS18B20 — przepust sondy 6.5 mm",
+      "type": "circle",
+      "w": 6.5,
+      "h": 6.5,
+      "radius": 0.0,
+      "note": "Przepust przewodu lub stalowej sondy DS18B20.",
+      "category": "Czujniki i optyka",
+      "subcategory": "Temperatura / wilgotność",
+      "tags": [
+        "ds18b20",
+        "sonda",
+        "temperatura"
+      ],
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "Fotodioda / IR 5 mm": {
+      "name": "Fotodioda / IR 5 mm",
+      "type": "circle",
+      "w": 5.2,
+      "h": 5.2,
+      "radius": 0.0,
+      "note": "Otwór pod fotodiodę, odbiornik IR lub LED 5 mm.",
+      "category": "Czujniki i optyka",
+      "subcategory": "IR / światło",
+      "tags": [
+        "ir",
+        "fotodioda",
+        "tsop",
+        "led"
+      ],
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "Kontrolka light-pipe — rounded rect 8×3": {
+      "name": "Kontrolka light-pipe — rounded rect 8×3",
+      "type": "compound",
+      "w": 8.3,
+      "h": 3.3,
+      "radius": 1.15,
+      "note": "Parametryczna przezroczysta wkładka świetlna. Otwór i wkładka są sprzężone. LED może być centralnie od spodu, z LEFT, z RIGHT albo z obu boków; obsługiwane są LED 3 mm, 5 mm, SMD i wymiary własne. Boczne LED-y świecą w przezroczysty język optyczny po stronie INSIDE.",
+      "category": "Czujniki i optyka",
+      "subcategory": "Kontrolki / light-pipe",
+      "tags": [
+        "kontrolka",
+        "light-pipe",
+        "led",
+        "przezroczysta wkładka",
+        "wskaźnik",
+        "LED boczny",
+        "SMD",
+        "światłowód"
+      ],
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "panel_front",
+        "panel_back"
+      ],
+      "library_pack": "W1746B3K",
+      "grouped": true,
+      "module_kind": "rounded_rect_lightpipe",
+      "lightpipe_params": {
+        "kind": "rounded_rect_lightpipe",
+        "insert_w": 8.0,
+        "insert_h": 3.0,
+        "corner_r": 1.0,
+        "clearance": 0.15,
+        "outside_projection": 0.3,
+        "flange_margin": 0.8,
+        "flange_th": 1.0,
+        "led_position": "bottom_center",
+        "led_type": "3mm",
+        "led_custom_shape": "round",
+        "led_size_x": 3.0,
+        "led_size_y": 3.0,
+        "led_clearance": 0.15,
+        "led_pocket_depth": 0.7,
+        "side_coupler_len": 2.0,
+        "side_coupler_wall": 0.6,
+        "led_hole_d": 3.3,
+        "led_hole_depth": 0.7,
+        "optical_tongue_th": 2.4,
+        "holder_enabled": true,
+        "holder_fit_clearance": 0.1,
+        "holder_wall": 0.8,
+        "holder_base_th": 1.0,
+        "holder_rim_h": 0.8,
+        "holder_lock_enabled": true,
+        "holder_lock_size": 0.18,
+        "holder_lock_len": 1.6,
+        "holder_lock_h": 0.4
+      },
+      "children": [
+        {
+          "name": "Kontrolka light-pipe — otwór wkładki",
+          "type": "rounded",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 8.3,
+          "h": 3.3,
+          "radius": 1.15,
+          "role": "lightpipe_opening",
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ]
+    }
+  }
+}

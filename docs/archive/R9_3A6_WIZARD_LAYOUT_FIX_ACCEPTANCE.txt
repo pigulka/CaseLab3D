@@ -1,0 +1,20 @@
+CaseLab 3D — R9.3A6 WIZARD LAYOUT FIX
+
+Cel:
+- usunięcie linii/ramki przecinającej wiersz "Panel FRONT" w sekcji FRONT/BACK,
+- usunięcie nakładania sekcji "Styl obudowy" z "Silnik 2.0",
+- usunięcie wielokrotnego użycia tych samych wierszy grid po prawej stronie kreatora.
+
+Zmiany layoutu:
+- FRONT/BACK: row 5,
+- Elementy startowe + Styl obudowy: row 6,
+- separator: row 7,
+- Silnik 2.0: od row 8,
+- katalog presetów: row 19,
+- prawa kolumna zaawansowana: unikalne wiersze 35..66.
+
+Walidacja:
+- Wizard transaction + fullscreen + readability + layout integrity: 16 PASS + 3 subtesty,
+- py_compile: 402/402 PASS.
+
+Nie zmieniano geometrii SCAD/STL ani logiki projektowej.

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "baseline": "R6.2",
+  "artifact_snapshot_fingerprint": {
+    "r6_2_canonicalizations_per_export": 2,
+    "r6_3_canonicalizations_per_export": 1,
+    "old_pair_timing": {
+      "count": 100,
+      "mean_ms": 3.070689899950594,
+      "median_ms": 2.963885499866592,
+      "min_ms": 2.5881980000121985,
+      "max_ms": 5.63879099991027
+    },
+    "new_pair_timing": {
+      "count": 100,
+      "mean_ms": 2.145433640016563,
+      "median_ms": 1.9449155001893814,
+      "min_ms": 1.644073000534263,
+      "max_ms": 4.584329999488546
+    },
+    "speedup_x": 1.431267713284708,
+    "reduction_pct": 30.13186906137666
+  },
+  "worker_handoff": {
+    "submit_ms": 0.026499999876250513,
+    "real_scad_prepare_ms": 25.73709899934329,
+    "caller_thread_id": 140298201773952,
+    "prepare_thread_id": 140297766082240,
+    "prepare_off_caller_thread": true,
+    "scad_sha256": "7f478ee4609f577a9d58cf916d1fd58b73f4b22b3be71aca023ca7e65b0abf3a",
+    "r6_1_warm_scad_mean_ms": 25.986586199906014,
+    "r6_1_warm_scad_bytes": 324609
+  },
+  "notes": [
+    "AsyncExporter remains a controlled worker thread; OpenSCAD itself is an external process addressed by file paths.",
+    "No 3MF exporter exists in the R6.2 baseline, so R6.3 makes no speculative 3MF production change."
+  ]
+}

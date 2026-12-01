@@ -1,0 +1,9 @@
+R8.4P1 production differential vs accepted R8.3 baseline
+==========================================================
+CHANGED production files: 1
+  caselab_core/project_controller.py
+ADDED production files:   0
+REMOVED production files: 0
+
+Test-contract maintenance (non-production):
+  tools/test_r8_1_dimension_editing_contract.py

@@ -1,0 +1,2 @@
+node --check web/app.js: PASS
+RC=0

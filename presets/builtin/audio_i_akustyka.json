@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "category": "Audio i akustyka",
+  "presets": {
+    "Buzzer 12 mm — kratka 7 otworów": {
+      "name": "Buzzer 12 mm — kratka 7 otworów",
+      "type": "compound",
+      "w": 15.0,
+      "h": 15.0,
+      "radius": 0.0,
+      "note": "Kompaktowa kratka dźwiękowa nad buzzerem 12 mm.",
+      "category": "Audio i akustyka",
+      "subcategory": "Buzzery",
+      "tags": [
+        "buzzer",
+        "piezo",
+        "dźwięk"
+      ],
+      "recommended_walls": [
+        "front",
+        "back",
+        "lid"
+      ],
+      "library_pack": "W300 PRO",
+      "grouped": true,
+      "children": [
+        {
+          "name": "Buzzer C",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 0,
+          "role": "center",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 1",
+          "type": "circle",
+          "x": 5.0,
+          "y": 0.0,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 0,
+          "role": "ring_1",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 2",
+          "type": "circle",
+          "x": 2.5,
+          "y": 4.330127,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 0,
+          "role": "ring_2",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 3",
+          "type": "circle",
+          "x": -2.5,
+          "y": 4.330127,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 0,
+          "role": "ring_3",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 4",
+          "type": "circle",
+          "x": -5.0,
+          "y": 0.0,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 0,
+          "role": "ring_4",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 5",
+          "type": "circle",
+          "x": -2.5,
+          "y": -4.330127,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 0,
+          "role": "ring_5",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 6",
+          "type": "circle",
+          "x": 2.5,
+          "y": -4.330127,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 0,
+          "role": "ring_6",
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ]
+    },
+    "Głośnik 28–30 mm — kratka 9 otworów": {
+      "name": "Głośnik 28–30 mm — kratka 9 otworów",
+      "type": "compound",
+      "w": 28.0,
+      "h": 28.0,
+      "radius": 0.0,
+      "note": "Prosta kratka 3×3 dla małego głośnika 28–30 mm.",
+      "category": "Audio i akustyka",
+      "subcategory": "Głośniki",
+      "tags": [
+        "speaker",
+        "głośnik",
+        "grill"
+      ],
+      "recommended_walls": [
+        "front",
+        "back",
+        "lid"
+      ],
+      "library_pack": "W300 PRO",
+      "grouped": true,
+      "children": [
+        {
+          "name": "Speaker -1_-1",
+          "type": "circle",
+          "x": -7.0,
+          "y": -7.0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 0,
+          "role": "grille",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Speaker 0_-1",
+          "type": "circle",
+          "x": 0.0,
+          "y": -7.0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 0,
+          "role": "grille",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Speaker 1_-1",
+          "type": "circle",
+          "x": 7.0,
+          "y": -7.0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 0,
+          "role": "grille",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Speaker -1_0",
+          "type": "circle",
+          "x": -7.0,
+          "y": 0.0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 0,
+          "role": "grille",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Speaker 0_0",
+          "type": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 0,
+          "role": "grille",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Speaker 1_0",
+          "type": "circle",
+          "x": 7.0,
+          "y": 0.0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 0,
+          "role": "grille",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Speaker -1_1",
+          "type": "circle",
+          "x": -7.0,
+          "y": 7.0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 0,
+          "role": "grille",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Speaker 0_1",
+          "type": "circle",
+          "x": 0.0,
+          "y": 7.0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 0,
+          "role": "grille",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Speaker 1_1",
+          "type": "circle",
+          "x": 7.0,
+          "y": 7.0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 0,
+          "role": "grille",
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ]
+    },
+    "Mikrofon elektretowy — otwór 3 mm": {
+      "name": "Mikrofon elektretowy — otwór 3 mm",
+      "type": "circle",
+      "w": 3.0,
+      "h": 3.0,
+      "radius": 0.0,
+      "note": "Otwór akustyczny nad kapsułą mikrofonową.",
+      "category": "Audio i akustyka",
+      "subcategory": "Mikrofony",
+      "tags": [
+        "mikrofon",
+        "electret",
+        "mems"
+      ],
+      "recommended_walls": [
+        "front",
+        "lid"
+      ],
+      "library_pack": "W300 PRO"
+    }
+  }
+}

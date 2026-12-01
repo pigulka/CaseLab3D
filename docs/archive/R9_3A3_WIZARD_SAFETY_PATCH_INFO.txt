@@ -1,0 +1,16 @@
+R9.3A3 — pełna paczka po poprawkach bezpieczeństwa Kreatora 2.0
+
+Zawiera:
+- wymóg poprawnej kopii zapasowej przed mutacją projektu,
+- migawkę do wycofania i rollback po błędzie generowania/audytu mostu,
+- odrzucanie NaN/Inf w geometrii Kreatora 2.0,
+- testy awarii,
+- poprawione launchery źródłowe i diagnostyczne.
+
+Uruchomienie:
+1. START_CASELAB3D.bat  (najprościej)
+2. URUCHOM_CASELAB.bat
+3. CaseLab3D_Z160.pyw
+
+Diagnostyka:
+URUCHOM_CASELAB_DIAGNOSTYKA.bat

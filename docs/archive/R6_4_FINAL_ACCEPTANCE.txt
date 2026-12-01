@@ -1,0 +1,25 @@
+================================================================================
+     CASELAB3D R6.4 PERFORMANCE BLOCK FREEZE ACCEPTANCE MATRIX
+================================================================================
+  [INPUT BASELINE] R6.3 SHA256                            : c792bcc8f74dcbdcbb16a9a27d5d7e228cd1723506ff9f91eb388fbccdfbe6c2
+  [R6.4 PERFORMANCE HARNESS] Clean-process freeze checks  : PASS (RC=0)
+  [PATCH PARAMS] R6.1 -> R6.4                             : 18.487 -> 3.661 ms/op (5.05x)
+  [ASYNC HANDOFF] submit()                                : 0.0349 ms
+  [ASYNC PREP] SCAD prepare                              : 25.447 ms OFF CALLER THREAD
+  [MEMORY] Python peak / RSS delta                        : 2.639 / 1.008 MiB
+  ------------------------------------------------------------------------------
+  [CANONICAL SUITE COVERAGE] Total pytest                 : 306/306 GREEN (100%)
+  [SUBTEST SUITE] Internal Functional Scenarios           : 186/186 GREEN
+  [WARNINGS POLICY] filterwarnings=error                  : 0 ACCEPTED WARNINGS
+  [MASTER GUARDRAIL] Full Architecture Integrity          : 5/5 GREEN (RC=0)
+  [COMPILATION] Frozen baseline py_compile                : 350/350 OK
+  [R6.4 HARNESS COMPILE]                                  : PASS
+  [FRONTEND CHECK] node --check web/app.js                : PASS
+  [RELEASE SMOKE] release_smoke_test.py                   : Z160 PASS (RC=0)
+  [STATIC GEOMETRY/SCAD]                                  : 17/17 BIT-IDENTICAL
+  [DYNAMIC CANONICAL SCAD]                                : 10/10 BIT-IDENTICAL
+  [PRODUCTION READ-ONLY] vs R6.3                          : 0 CHANGED / 0 ADD / 0 REM
+================================================================================
+  [NOTE] Monolithic pytest reproduced known lifecycle stall; full 306/306 coverage
+         was verified in deterministic clean processes, each with RC=0.
+================================================================================

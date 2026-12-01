@@ -1,0 +1,26 @@
+R9.7B production differential vs accepted R9.7A release candidate
+=================================================================
+CHANGED production files: 0
+ADDED production files:   0
+REMOVED production files: 0
+
+Production payload freeze:
+  files: 340
+  tree SHA256: e3406cd38079fbd83c252f02cd183d7bb82cadd329cf3c97ff8fa38f67d999a2
+
+Non-production release-audit maintenance only:
+  added: tools/test_r9_7b_final_release_audit.py
+  added: verification/R9_7B_FINAL_RELEASE_MANIFEST.json
+  added: R9_7B_FINAL_RELEASE_AUDIT_REPORT.md
+  added: R9_7B_PACKAGE_INTEGRITY.txt
+  added: R9_7B_PRODUCTION_DIFF.txt
+  added: R9_7B_SEGMENT_R1_R5.txt
+  added: R9_7B_SEGMENT_R6_R8.txt
+  added: R9_7B_SEGMENT_R9.txt
+  added: R9_7B_SEGMENT_Z.txt
+  added: R9_7B_PYCOMPILE.txt
+  added: R9_7B_NODE_CHECK.txt
+  added: R9_7B_RELEASE_SMOKE.txt
+  added: R9_7B_GUARDRAIL.txt
+  updated test infrastructure only: tools/test_r1_2_collection_boundary.py
+  updated test infrastructure only: tools/test_r1_3_environment_uniformity.py

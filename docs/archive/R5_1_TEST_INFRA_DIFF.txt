@@ -1,0 +1,18 @@
+R5.1 TEST / INFRASTRUCTURE DIFFERENTIAL VS FROZEN R4.4
+
+PRODUCTION FILES:
+  changed: 0
+  added:   0
+  removed: 0
+
+TEST INFRASTRUCTURE:
+  CHANGED tools/test_r1_2_collection_boundary.py
+          - canonical collection count 276 -> 281
+          - synchronized HTTP helper policy extended to R5.1 contract
+  CHANGED tools/test_r1_3_environment_uniformity.py
+          - EXPECTED_NATIVE_TESTS 276 -> 281
+          - bounded server teardown policy extended to R5.1 contract
+  ADDED   tools/test_r5_1_web_api_contract.py
+          - 5 R5.1 Web API diagnostic contracts
+
+NO OTHER TEST/PRODUCTION SOURCE DELTA IS INTENDED.

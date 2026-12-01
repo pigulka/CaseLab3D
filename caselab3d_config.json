@@ -1,0 +1,173 @@
+{
+  "output_dir": "output",
+  "window_layout": {
+    "normal_geometry": "1232x952+0+24",
+    "geometry_restore_version": 1,
+    "preview_view_offsets": {
+      "front": {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      "back": {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      "left": {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      "right": {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      "lid": {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      "lid_inside": {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      "case_bottom": {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      "panel_front": {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      "panel_back": {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      "round_body": {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      "edge_front_label": {
+        "dx": 0.0,
+        "dy": 0.0
+      },
+      "edge_back_label": {
+        "dx": 0.0,
+        "dy": 0.0
+      }
+    },
+    "geometry": "1707x976+0+24",
+    "window_state": "normal",
+    "maximized": false,
+    "selected_tab": "TFT",
+    "main_sash": 382,
+    "main_sash_ratio": 0.225902,
+    "layout_profile_version": 2,
+    "layout_workspace_profile": "preview"
+  },
+  "hole_preset_library": {
+    "favorites": [],
+    "recent": [],
+    "usage": {},
+    "category": "Wszystkie"
+  },
+  "openscad_path": "/usr/bin/openscad",
+  "theme": "light",
+  "_config_build": "Z160",
+  "png_preview_mode": "jak tryb eksportu",
+  "png_preview_quality": "szybka 800x600",
+  "png_preview_open_after": false,
+  "png_preview_viewall": true,
+  "png_html_auto_after_set": false,
+  "preview_pan_mode": "Rolka",
+  "main_preview_projection": "auto",
+  "section_position": 0.0,
+  "preview_visible_body": true,
+  "preview_visible_lid": true,
+  "preview_visible_front": true,
+  "preview_visible_back": true,
+  "preview_visible_left": true,
+  "preview_visible_right": true,
+  "preview_show_body_bottom": false,
+  "preview_show_lid_inside": false,
+  "preview_grid_enabled": true,
+  "preview_grid_minor": true,
+  "preview_snap_enabled": true,
+  "preview_position_hud_enabled": false,
+  "preview_selected_guides_enabled": true,
+  "preview_panel_lock_enabled": false,
+  "preview_quick_actions_collapsed": false,
+  "preview_properties_collapsed": false,
+  "preview_legend_visible": true,
+  "preview_legend_collapsed": true,
+  "body_space_overlay_visible": true,
+  "body_space_overlay_collapsed": true,
+  "preview_floating_overlays_locked": false,
+  "preview_floating_overlays_edge_snap": true,
+  "workspace_focus_mode": false,
+  "preview_grid_step": "5",
+  "preview_snap_step": "1",
+  "preview_position_hud_offset": {
+    "dx": 0.0,
+    "dy": 0.0
+  },
+  "preview_guide_info_box_offset": {
+    "dx": 0.0,
+    "dy": 0.0
+  },
+  "body_space_overlay_offset": {
+    "dx": 0.0,
+    "dy": 0.0
+  },
+  "recent_projects": [],
+  "custom_shortcuts": {
+    "preview_fit_home": "Home",
+    "preview_fit_alt": "Ctrl+0",
+    "preview_zoom_100": "Ctrl+1",
+    "preview_focus": "F",
+    "preview_previous": "Alt+←",
+    "workspace_clean": "Ctrl+Alt+1",
+    "workspace_technical": "Ctrl+Alt+2",
+    "workspace_edit": "Ctrl+Alt+3",
+    "workspace_focus": "Ctrl+Alt+0",
+    "layout_editor": "Ctrl+Shift+1",
+    "layout_balanced": "Ctrl+Shift+2",
+    "layout_preview": "Ctrl+Shift+3",
+    "layout_save_personal": "Ctrl+Shift+6",
+    "layout_restore_personal": "Ctrl+Shift+7",
+    "layout_fit_screen": "Ctrl+Shift+8",
+    "layout_center_screen": "Ctrl+Shift+9"
+  },
+  "preview_lid_inside_dimensions_enabled": true,
+  "preview_dimension_mode_enabled": true,
+  "preview_dimension_overlay_offsets": {
+    "panel_dimensions_panel_front": {
+      "dx": 31.0,
+      "dy": -97.0
+    }
+  },
+  "preview_dimension_body_enabled": true,
+  "preview_dimension_pcb_enabled": true,
+  "preview_dimension_lid_enabled": true,
+  "preview_dimension_lid_inside_enabled": true,
+  "preview_dimension_panels_enabled": true,
+  "preview_dimension_selected_only": false,
+  "preview_body_dimensions_panel_collapsed": false,
+  "preview_pcb_clearances_panel_collapsed": false,
+  "preview_auto_legend_visible": true,
+  "preview_selection_hover_enabled": true,
+  "preview_selection_outline_enabled": true,
+  "preview_selection_corners_enabled": true,
+  "preview_selection_label_enabled": true,
+  "preview_auto_align_on_start": true,
+  "preview_selected_dimension_editor_visible": false,
+  "current_project_path": null,
+  "last_project_path": null,
+  "openscad_assembly_f6_quality": "AUTO — tapeta 48",
+  "mini_3d_expanded": true,
+  "mini_3d_enabled": true,
+  "mini_3d_show_body": true,
+  "mini_3d_show_lid": true,
+  "mini_3d_show_pcb": true,
+  "mini_3d_angle_x": -24.0,
+  "mini_3d_angle_z": 34.7,
+  "mini_3d_zoom": 1.0,
+  "mini_3d_width": 500
+}

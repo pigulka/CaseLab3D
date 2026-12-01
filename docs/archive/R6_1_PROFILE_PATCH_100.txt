@@ -1,0 +1,33 @@
+         15730201 function calls (12635388 primitive calls) in 4.726 seconds
+
+   Ordered by: cumulative time
+   List reduced from 119 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.002    0.002    4.726    4.726 <stdin>:11(<lambda>)
+        1    0.000    0.000    4.724    4.724 test_r6_1_performance_benchmark.py:79(benchmark_patch_params)
+        1    0.002    0.002    4.717    4.717 test_r6_1_performance_benchmark.py:69(_measure)
+      100    0.004    0.000    4.715    0.047 test_r6_1_performance_benchmark.py:85(operation)
+      100    0.007    0.000    4.710    0.047 command_dispatcher.py:90(execute)
+3021122/7209    2.226    0.000    4.307    0.001 copy.py:119(deepcopy)
+77795/7109    0.734    0.000    4.273    0.001 copy.py:218(_deepcopy_dict)
+      601    0.011    0.000    3.404    0.006 command_manifest.py:438(canonical_project_snapshot)
+    14116    0.023    0.000    2.371    0.000 copy.py:192(_deepcopy_list)
+      300    0.002    0.000    1.984    0.007 command_manifest.py:473(project_fingerprint)
+      100    0.002    0.000    1.230    0.012 command_manifest.py:479(build_command_result)
+  6106695    0.746    0.000    0.746    0.000 {method 'get' of 'dict' objects}
+      100    0.000    0.000    0.560    0.006 command_dispatcher.py:82(snapshot)
+      100    0.002    0.000    0.507    0.005 command_dispatcher.py:40(from_mapping)
+  3212153    0.302    0.000    0.302    0.000 {built-in method builtins.id}
+     2703    0.007    0.000    0.278    0.000 __init__.py:183(dumps)
+     2703    0.005    0.000    0.269    0.000 encoder.py:183(encode)
+     2703    0.262    0.000    0.262    0.000 encoder.py:205(iterencode)
+  2929211    0.210    0.000    0.210    0.000 copy.py:173(_deepcopy_atomic)
+      601    0.010    0.000    0.207    0.000 text_aliases.py:30(merge_text_aliases)
+    91911    0.046    0.000    0.072    0.000 copy.py:232(_keep_alive)
+     2402    0.019    0.000    0.066    0.000 text_aliases.py:8(_semantic_key)
+25138/15130    0.007    0.000    0.024    0.000 {built-in method builtins.isinstance}
+     5004    0.005    0.000    0.019    0.000 typing.py:1374(__instancecheck__)
+   120950    0.019    0.000    0.019    0.000 {method 'append' of 'list' objects}
+
+

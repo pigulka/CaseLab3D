@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "category": "Switche i przyciski",
+  "presets": {
+    "Przycisk panelowy 8 mm": {
+      "name": "Przycisk panelowy 8 mm",
+      "type": "circle",
+      "w": 8.2,
+      "h": 8.2,
+      "radius": 0.0,
+      "note": "Otwór pod mały przycisk panelowy 8 mm.",
+      "category": "Switche i przyciski",
+      "subcategory": "Okrągłe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Przycisk panelowy 10 mm": {
+      "name": "Przycisk panelowy 10 mm",
+      "type": "circle",
+      "w": 10.2,
+      "h": 10.2,
+      "radius": 0.0,
+      "note": "Otwór pod przycisk panelowy 10 mm.",
+      "category": "Switche i przyciski",
+      "subcategory": "Okrągłe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Przycisk panelowy 25 mm": {
+      "name": "Przycisk panelowy 25 mm",
+      "type": "circle",
+      "w": 25.3,
+      "h": 25.3,
+      "radius": 0.0,
+      "note": "Otwór pod duży przycisk panelowy 25 mm.",
+      "category": "Switche i przyciski",
+      "subcategory": "Okrągłe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Przełącznik kołyskowy KCD1 19.2x13": {
+      "name": "Przełącznik kołyskowy KCD1 19.2x13",
+      "type": "rounded",
+      "w": 19.4,
+      "h": 13.2,
+      "radius": 1.0,
+      "note": "Wycięcie startowe pod popularny KCD1; zatrzaski wymagają testu.",
+      "category": "Switche i przyciski",
+      "subcategory": "Kołyskowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Przełącznik kołyskowy KCD3 30x22": {
+      "name": "Przełącznik kołyskowy KCD3 30x22",
+      "type": "rounded",
+      "w": 30.2,
+      "h": 22.2,
+      "radius": 1.2,
+      "note": "Wycięcie startowe pod większy KCD3.",
+      "category": "Switche i przyciski",
+      "subcategory": "Kołyskowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "DIP switch 4-pozycyjny — okno": {
+      "name": "DIP switch 4-pozycyjny — okno",
+      "type": "rounded",
+      "w": 12.0,
+      "h": 7.5,
+      "radius": 0.8,
+      "note": "Okno dostępowe pod 4-pozycyjny DIP switch.",
+      "category": "Switche i przyciski",
+      "subcategory": "DIP / suwakowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "DIP switch 8-pozycyjny — okno": {
+      "name": "DIP switch 8-pozycyjny — okno",
+      "type": "rounded",
+      "w": 22.0,
+      "h": 7.5,
+      "radius": 0.8,
+      "note": "Okno dostępowe pod 8-pozycyjny DIP switch.",
+      "category": "Switche i przyciski",
+      "subcategory": "DIP / suwakowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Przełącznik suwakowy mini — okno": {
+      "name": "Przełącznik suwakowy mini — okno",
+      "type": "slot",
+      "w": 10.0,
+      "h": 3.0,
+      "radius": 1.5,
+      "note": "Szczelina pod dźwignię małego przełącznika suwakowego.",
+      "category": "Switche i przyciski",
+      "subcategory": "DIP / suwakowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Kontrolka LED panelowa 8 mm": {
+      "name": "Kontrolka LED panelowa 8 mm",
+      "type": "circle",
+      "w": 8.2,
+      "h": 8.2,
+      "radius": 0.0,
+      "note": "Otwór pod metalową/plastikową kontrolkę LED 8 mm.",
+      "category": "Switche i przyciski",
+      "subcategory": "Kontrolki LED",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Kontrolka LED panelowa 10 mm": {
+      "name": "Kontrolka LED panelowa 10 mm",
+      "type": "circle",
+      "w": 10.2,
+      "h": 10.2,
+      "radius": 0.0,
+      "note": "Otwór pod kontrolkę LED 10 mm.",
+      "category": "Switche i przyciski",
+      "subcategory": "Kontrolki LED",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Kontrolka LED panelowa 12 mm": {
+      "name": "Kontrolka LED panelowa 12 mm",
+      "type": "circle",
+      "w": 12.2,
+      "h": 12.2,
+      "radius": 0.0,
+      "note": "Otwór pod kontrolkę LED 12 mm.",
+      "category": "Switche i przyciski",
+      "subcategory": "Kontrolki LED",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Woltomierz panelowy 22.5x14": {
+      "name": "Woltomierz panelowy 22.5x14",
+      "type": "rounded",
+      "w": 22.7,
+      "h": 14.2,
+      "radius": 1.0,
+      "note": "Wycięcie startowe pod mały cyfrowy woltomierz panelowy.",
+      "category": "Switche i przyciski",
+      "subcategory": "Mierniki panelowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Woltomierz panelowy 48x29": {
+      "name": "Woltomierz panelowy 48x29",
+      "type": "rounded",
+      "w": 48.2,
+      "h": 29.2,
+      "radius": 1.5,
+      "note": "Wycięcie startowe pod większy miernik panelowy.",
+      "category": "Switche i przyciski",
+      "subcategory": "Mierniki panelowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Enkoder EC11 — wał 7 mm": {
+      "name": "Enkoder EC11 — wał 7 mm",
+      "type": "circle",
+      "w": 7.2,
+      "h": 7.2,
+      "radius": 0.0,
+      "note": "Otwór centralny pod popularny enkoder EC11. Otwory ustalające zależą od wersji.",
+      "category": "Switche i przyciski",
+      "subcategory": "Enkodery / potencjometry",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Enkoder EC11 — wał + kołek ustalający": {
+      "name": "Enkoder EC11 — wał + kołek ustalający",
+      "type": "compound",
+      "w": 18.0,
+      "h": 12.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "EC11 wał",
+          "role": "main",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 7.2,
+          "h": 7.2,
+          "radius": 3.6,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "EC11 kołek",
+          "role": "index_pin",
+          "type": "circle",
+          "x": 7.5,
+          "y": 0,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 1.1,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Enkoder EC11 z otworem wału i pojedynczym kołkiem ustalającym.",
+      "category": "Switche i przyciski",
+      "subcategory": "Enkodery / potencjometry",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Potencjometr panelowy M7": {
+      "name": "Potencjometr panelowy M7",
+      "type": "circle",
+      "w": 7.2,
+      "h": 7.2,
+      "radius": 0.0,
+      "note": "Otwór startowy pod mały potencjometr panelowy z tuleją M7.",
+      "category": "Switche i przyciski",
+      "subcategory": "Enkodery / potencjometry",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Potencjometr panelowy M9": {
+      "name": "Potencjometr panelowy M9",
+      "type": "circle",
+      "w": 9.2,
+      "h": 9.2,
+      "radius": 0.0,
+      "note": "Otwór startowy pod potencjometr panelowy z tuleją około M9.",
+      "category": "Switche i przyciski",
+      "subcategory": "Enkodery / potencjometry",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Potencjometr M9 — wał + zabezpieczenie": {
+      "name": "Potencjometr M9 — wał + zabezpieczenie",
+      "type": "compound",
+      "w": 18.0,
+      "h": 12.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "Potencjometr wał",
+          "role": "main",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 9.2,
+          "h": 9.2,
+          "radius": 4.6,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Potencjometr kołek",
+          "role": "index_pin",
+          "type": "circle",
+          "x": 7.0,
+          "y": 0,
+          "z": 0,
+          "w": 2.0,
+          "h": 2.0,
+          "radius": 1.0,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Otwór pod potencjometr M9 z kołkiem zabezpieczającym przed obrotem.",
+      "category": "Switche i przyciski",
+      "subcategory": "Enkodery / potencjometry",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Przełącznik dźwigniowy mini M6": {
+      "name": "Przełącznik dźwigniowy mini M6",
+      "type": "circle",
+      "w": 6.2,
+      "h": 6.2,
+      "radius": 0.0,
+      "note": "Otwór pod miniaturowy przełącznik dźwigniowy z tuleją M6.",
+      "category": "Switche i przyciski",
+      "subcategory": "Dźwigniowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Przełącznik dźwigniowy M12": {
+      "name": "Przełącznik dźwigniowy M12",
+      "type": "circle",
+      "w": 12.2,
+      "h": 12.2,
+      "radius": 0.0,
+      "note": "Otwór pod większy przełącznik dźwigniowy z tuleją M12.",
+      "category": "Switche i przyciski",
+      "subcategory": "Dźwigniowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "LED 3 mm — otwór": {
+      "name": "LED 3 mm — otwór",
+      "type": "circle",
+      "w": 3.2,
+      "h": 3.2,
+      "radius": 0.0,
+      "note": "Otwór pod klasyczną diodę LED 3 mm.",
+      "category": "Switche i przyciski",
+      "subcategory": "LED / światłowody",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "LED 5 mm — otwór": {
+      "name": "LED 5 mm — otwór",
+      "type": "circle",
+      "w": 5.2,
+      "h": 5.2,
+      "radius": 0.0,
+      "note": "Otwór pod klasyczną diodę LED 5 mm.",
+      "category": "Switche i przyciski",
+      "subcategory": "LED / światłowody",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "LED 8 mm — otwór": {
+      "name": "LED 8 mm — otwór",
+      "type": "circle",
+      "w": 8.2,
+      "h": 8.2,
+      "radius": 0.0,
+      "note": "Otwór pod większą diodę lub kontrolkę 8 mm.",
+      "category": "Switche i przyciski",
+      "subcategory": "LED / światłowody",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "LED 5 mm — kieszeń inside + otwór": {
+      "name": "LED 5 mm — kieszeń inside + otwór",
+      "type": "compound",
+      "w": 9.0,
+      "h": 9.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "LED 5 otwór",
+          "role": "led_hole",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 5.2,
+          "h": 5.2,
+          "radius": 2.6,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "LED 5 gniazdo inside",
+          "role": "led_socket",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 8.0,
+          "h": 8.0,
+          "radius": 2.8,
+          "feature_mode": "raised",
+          "depth": 4.0,
+          "wall_mode": "inside"
+        }
+      ],
+      "note": "Otwór LED 5 mm z pierścieniowym gniazdem po stronie inside.",
+      "category": "Switche i przyciski",
+      "subcategory": "LED / światłowody",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Światłowód panelowy 3 mm — prowadnica inside": {
+      "name": "Światłowód panelowy 3 mm — prowadnica inside",
+      "type": "compound",
+      "w": 8.0,
+      "h": 8.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "Światłowód otwór",
+          "role": "lightpipe_hole",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 3.2,
+          "h": 3.2,
+          "radius": 1.6,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Światłowód prowadnica",
+          "role": "lightpipe_guide",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 7.0,
+          "h": 7.0,
+          "radius": 2.0,
+          "feature_mode": "raised",
+          "depth": 5.0,
+          "wall_mode": "inside"
+        }
+      ],
+      "note": "Otwór 3.2 mm z prowadnicą światłowodu od strony inside.",
+      "category": "Switche i przyciski",
+      "subcategory": "LED / światłowody",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Reset — otwór igłowy 1.5 mm": {
+      "name": "Reset — otwór igłowy 1.5 mm",
+      "type": "circle",
+      "w": 1.5,
+      "h": 1.5,
+      "radius": 0.0,
+      "note": "Mały otwór serwisowy do wciskania przycisku igłą lub spinaczem.",
+      "category": "Switche i przyciski",
+      "subcategory": "Serwis / reset",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Reset — otwór 2.0 mm": {
+      "name": "Reset — otwór 2.0 mm",
+      "type": "circle",
+      "w": 2.0,
+      "h": 2.0,
+      "radius": 0.0,
+      "note": "Otwór serwisowy 2 mm do przycisku reset.",
+      "category": "Switche i przyciski",
+      "subcategory": "Serwis / reset",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Przycisk serwisowy — szczelina 6x2": {
+      "name": "Przycisk serwisowy — szczelina 6x2",
+      "type": "slot",
+      "w": 6.0,
+      "h": 2.0,
+      "radius": 1.0,
+      "note": "Szczelina dostępowa do małego przycisku suwakowego lub serwisowego.",
+      "category": "Switche i przyciski",
+      "subcategory": "Serwis / reset",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Okno DIP 2-pozycyjny": {
+      "name": "Okno DIP 2-pozycyjny",
+      "type": "rounded",
+      "w": 7.0,
+      "h": 6.0,
+      "radius": 0.8,
+      "note": "Małe okno dostępowe do 2-pozycyjnego DIP switcha.",
+      "category": "Switche i przyciski",
+      "subcategory": "DIP / suwakowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ]
+    },
+    "Rocker KCD1 — okno 19.2×13": {
+      "name": "Rocker KCD1 — okno 19.2×13",
+      "type": "rounded",
+      "w": 19.2,
+      "h": 13.0,
+      "radius": 1.0,
+      "note": "Typowe okno małego przełącznika kołyskowego KCD1.",
+      "category": "Switche i przyciski",
+      "subcategory": "Kołyskowe",
+      "tags": [
+        "rocker",
+        "kcd1",
+        "switch"
+      ],
+      "recommended_walls": [
+        "front",
+        "back"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "Rocker KCD4 — okno 30×22": {
+      "name": "Rocker KCD4 — okno 30×22",
+      "type": "rounded",
+      "w": 30.0,
+      "h": 22.0,
+      "radius": 1.2,
+      "note": "Punkt startowy dla większego przełącznika kołyskowego KCD4.",
+      "category": "Switche i przyciski",
+      "subcategory": "Kołyskowe",
+      "tags": [
+        "rocker",
+        "kcd4",
+        "switch"
+      ],
+      "recommended_walls": [
+        "front",
+        "back"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "Enkoder EC11 — oś + trzpień ustalający": {
+      "name": "Enkoder EC11 — oś + trzpień ustalający",
+      "type": "compound",
+      "w": 20.0,
+      "h": 12.0,
+      "radius": 0.0,
+      "note": "Otwór osi i trzpienia ustalającego popularnego enkodera EC11.",
+      "category": "Switche i przyciski",
+      "subcategory": "Enkodery / potencjometry",
+      "tags": [
+        "ec11",
+        "encoder",
+        "enkoder"
+      ],
+      "recommended_walls": [
+        "front",
+        "lid"
+      ],
+      "library_pack": "W300 PRO",
+      "grouped": true,
+      "children": [
+        {
+          "name": "EC11 oś",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 7.2,
+          "h": 7.2,
+          "radius": 0,
+          "role": "shaft",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "EC11 ustalający",
+          "type": "circle",
+          "x": 8.0,
+          "y": 0,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 0,
+          "role": "anti_rotation",
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ]
+    },
+    "Potencjometr panelowy — oś + ustalenie": {
+      "name": "Potencjometr panelowy — oś + ustalenie",
+      "type": "compound",
+      "w": 20.0,
+      "h": 12.0,
+      "radius": 0.0,
+      "note": "Uniwersalny komplet osi i trzpienia przeciwobrotowego potencjometru panelowego.",
+      "category": "Switche i przyciski",
+      "subcategory": "Enkodery / potencjometry",
+      "tags": [
+        "potentiometer",
+        "potencjometr",
+        "knob"
+      ],
+      "recommended_walls": [
+        "front",
+        "lid"
+      ],
+      "library_pack": "W300 PRO",
+      "grouped": true,
+      "children": [
+        {
+          "name": "Potencjometr oś",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 7.2,
+          "h": 7.2,
+          "radius": 0,
+          "role": "shaft",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Potencjometr ustalający",
+          "type": "circle",
+          "x": 8.0,
+          "y": 0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 0,
+          "role": "anti_rotation",
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+================================================================================
+        CASELAB3D R4.4 FINAL DIRECT MUTATION ACCEPTANCE MATRIX
+================================================================================
+[R4.4 CONTRACT] Preview + Preset Decoupling              :   5/5 GREEN
+[CANONICAL SUITE] Native python -m pytest                 : 276/276 GREEN
+[SUBTEST SUITE] Internal Functional Scenarios             : 186/186 GREEN
+[WARNINGS POLICY]                                        : 0 WARNINGS / 0 ERRORS
+[MASTER GUARDRAIL] Full Architecture Integrity Check      :   5/5 GREEN
+[COMPILATION] py_compile                                  : 344/344 OK
+[FRONTEND CHECK] node --check web/app.js                  : PASS
+[RELEASE SMOKE] tools/release_smoke_test.py               : Z160 PASS (RC=0)
+[DIRECT MUTATION AUDIT] Extended AST scanner              : 13 -> 0
+[GEOMETRY INVARIANCE] caselab_geometry/*                  : 11/11 BIT-IDENTICAL
+[SCAD INVARIANCE] *.scad                                  :  6/6 BIT-IDENTICAL
+[PRODUCTION DIFFERENTIAL] vs materialized R4.3            : 3 CHANGED / 0 ADDED / 0 REMOVED
+================================================================================
+PACKAGE SHA256: computed after archive freeze; see R4_4_SHA256.txt
+================================================================================

@@ -1,0 +1,21 @@
+CaseLab 3D — R9.2A1 LID HARDWARE VISIBILITY — ACCEPTANCE
+
+Baseline: R9_2A
+Status: PASS
+
+User-visible contract:
+- lid_mount_holes ON => visible immediately in technical 2D and FAST Mini3D,
+- lid_posts ON => visible immediately in technical 2D and FAST Mini3D,
+- lid_snaps ON => visible immediately in technical 2D and FAST Mini3D,
+- no dependency on body_posts for LID mount holes,
+- pristine Blank Box remains geometrically empty until a master feature is enabled.
+
+Tests:
+- tools/test_r9_2a1_lid_hardware_visibility.py: 4 PASS
+- all tools/test_r9_*.py: 69 PASS + 4 subtests
+- node --check web/live_viewer.js: PASS
+- release_smoke_test.py Z160: PASS
+
+Exact geometry:
+- caselab_geometry/scad_generation.py unchanged.
+- reference_geometry unchanged.

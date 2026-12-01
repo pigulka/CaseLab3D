@@ -1,0 +1,64 @@
+{
+  "started_at": 1789574157.8047087,
+  "uptime_s": 516.9,
+  "threshold_ms": 120.0,
+  "operations": [
+    {
+      "name": "Podgląd 2D — pełny render",
+      "count": 4,
+      "last_ms": 12.25,
+      "avg_ms": 42.55,
+      "max_ms": 137.47
+    },
+    {
+      "name": "Mini 3D — synchronizacja",
+      "count": 5,
+      "last_ms": 26.06,
+      "avg_ms": 13.96,
+      "max_ms": 28.43
+    },
+    {
+      "name": "Mini 3D — snapshot projektu",
+      "count": 5,
+      "last_ms": 2.76,
+      "avg_ms": 2.75,
+      "max_ms": 3.81
+    }
+  ],
+  "top3": [
+    {
+      "name": "Podgląd 2D — pełny render",
+      "count": 4,
+      "last_ms": 12.25,
+      "avg_ms": 42.55,
+      "max_ms": 137.47
+    },
+    {
+      "name": "Mini 3D — synchronizacja",
+      "count": 5,
+      "last_ms": 26.06,
+      "avg_ms": 13.96,
+      "max_ms": 28.43
+    },
+    {
+      "name": "Mini 3D — snapshot projektu",
+      "count": 5,
+      "last_ms": 2.76,
+      "avg_ms": 2.75,
+      "max_ms": 3.81
+    }
+  ],
+  "counters": {
+    "Mini 3D — odświeżenia scalone": 2,
+    "Mini 3D — synchronizacje pominięte": 1,
+    "Mini 3D — synchronizacje zapisane": 4
+  },
+  "slow_events": [
+    {
+      "at": "17:55:57",
+      "name": "Podgląd 2D — pełny render",
+      "ms": 137.47,
+      "detail": ""
+    }
+  ]
+}

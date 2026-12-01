@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "release": "R9.7H",
+  "baseline": "R9.7G_OPTIONS_UI_FREEZE",
+  "purpose": "Fix runtime NameError in project release documentation/manager and latent release creation/title errors found by manual Windows log.",
+  "changed_vs_r97g": [
+    "caselab_runtime/project_releases.py"
+  ],
+  "baseline_file": {
+    "sha256": "f299c7f84c040eba5a5ca157de73da993a36e5cd2b75820eca1f4dcd877d46cd",
+    "size": 32541
+  },
+  "fixed_file": {
+    "sha256": "afef7bf3e008cfde9bbcd6a42421e45f0ab3a488f58aae70c51419487343653f",
+    "size": 32599
+  },
+  "fixes": [
+    "import re",
+    "import copy",
+    "replace bare APP_VERSION_LABEL with _app_constant lookup"
+  ],
+  "accepted_ui_unchanged": true
+}

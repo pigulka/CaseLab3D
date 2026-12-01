@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "example_usb_service",
+  "name": "Przykład USB serwisowy 10×5",
+  "category": "Użytkownika",
+  "subcategory": "Pluginy USER",
+  "tags": [
+    "example",
+    "usb",
+    "service"
+  ],
+  "type": "rounded",
+  "w": 10.0,
+  "h": 5.0,
+  "radius": 1.0,
+  "note": "Przykładowy plugin. Skopiuj plik, zmień nazwę i parametry."
+}

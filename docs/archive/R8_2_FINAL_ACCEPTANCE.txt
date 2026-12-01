@@ -1,0 +1,27 @@
+================================================================================
+       CASELAB3D R8.2 SMART PLACEMENT & SNAPPING ACCEPTANCE MATRIX
+================================================================================
+  [BASELINE] R8.1 SHA256                           : 018d4f2e2c46cf0430b8eb9b99e1bd20540cf3154f36a5e337432337649ab647
+  [TDD RED] Initial smart-placement contract       : 0/5 GREEN, 5/5 RED
+  [R8.2 CONTRACT] Final smart-placement contract   : 5/5 GREEN (RC=0)
+  [CANONICAL SUITE COVERAGE] Total Pytest          : 316/316 GREEN (100%)
+  [SUBTEST SUITE] Internal Functional Scenarios    : 190/190 GREEN
+  [WARNINGS POLICY] filterwarnings=error            : 0 WARNINGS / 0 ERRORS
+  ------------------------------------------------------------------------------
+  [MASTER GUARDRAIL] Architecture Integrity        : 5/5 GREEN (0 Violations)
+  [COMPILATION] py_compile                         : 354/354 OK
+  [FRONTEND CHECK] node --check web/app.js         : PASS
+  [RELEASE SMOKE] release_smoke_test.py            : Z160 PASS (RC=0)
+  [STATIC GEOMETRY/SCAD INVARIANCE]                : 17/17 BIT-IDENTICAL
+  [DYNAMIC SCAD INVARIANCE]                        : 10/10 BIT-IDENTICAL
+  [PRODUCTION DIFFERENTIAL] vs R8.1                : 8 CHANGED / 1 ADDED / 0 REMOVED
+================================================================================
+  [ARCHITECTURE]
+    UI sends placement intent only                 : PASS
+    placement_suggest is read-only                 : PASS
+    placement.apply is one canonical transaction   : PASS
+    Undo restores prior coordinates                : PASS
+    Edge/corner safe margins                       : PASS
+    PCB standoff collision projection              : PASS
+    Snap-guide visualization                       : PASS
+================================================================================

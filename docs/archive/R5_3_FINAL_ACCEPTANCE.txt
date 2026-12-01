@@ -1,0 +1,33 @@
+================================================================================
+     CASELAB3D R5.3 FRONTEND STATE & EVENT CONTRACT ACCEPTANCE MATRIX
+================================================================================
+  [BASELINE] R5.2 SHA256                              : 7e7689cabab5dbdb199dcd6753265ebc96cdc5c3188a77260f19f3f87ab98791
+  [TDD RED] R5.3 frontend contract                    : 1/5 GREEN, 4/5 RED (RC=1)
+  [R5.3 CONTRACT] Frontend state/event verification  : 5/5 GREEN (RC=0)
+  [NODE MOCK CONTRACT] command/error/render polling   : PASS (RC=0)
+  [COLLECTION] Canonical pytest nodes                 : 291
+  ------------------------------------------------------------------------------
+  [PARTITION 1] R1 - R4                              : 157/157 GREEN + 33 subtests (RC=0)
+  [PARTITION 2] R5 - R7.7                            :  80/80  GREEN + 127 subtests (RC=0)
+  [PARTITION 3] Post-R7.7 / Z                        :  54/54  GREEN + 26 subtests (RC=0)
+  ------------------------------------------------------------------------------
+  TOTAL CANONICAL TEST COVERAGE                      : 291/291 GREEN + 186/186 subtests
+  [WARNINGS POLICY] filterwarnings = error            : 0 WARNINGS / 0 ERRORS
+================================================================================
+  [MASTER GUARDRAIL] Full Architecture Integrity      : 5/5 GREEN (0 Violations)
+  [COMPILATION] py_compile                            : 347/347 OK
+  [FRONTEND SYNTAX] node --check web/app.js           : PASS
+  [RELEASE SMOKE] release_smoke_test.py               : Z160 PASS (RC=0)
+  [PRODUCTION DIFFERENTIAL] vs R5.2                   : 1 CHANGED / 0 ADD / 0 REM
+    - web/app.js
+  [GEOMETRY & STATIC SCAD]                            : 17/17 BIT-IDENTICAL
+  [GENERATED DYNAMIC SCAD]                            : 10/10 BIT-IDENTICAL
+================================================================================
+  [STATE MODEL] transient DOM draft -> /api/command -> backend snapshot
+  [INSPECTOR] no local apply(p); project.patch_params + backend snapshot
+  [PRESETS] preset.instantiate via Shared Command API
+  [EVENTS] project.model.changed + render.job.status preserved
+  [RENDER POLLING] start/status + done/error/cancelled verified
+================================================================================
+  DECISION                                              : R5.3 PASS
+================================================================================

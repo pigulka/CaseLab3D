@@ -1,0 +1,10 @@
+AUTHORITATIVE_SNAPSHOT_BOUNDARY=1
+COMMAND_USES_AUTHORITATIVE_PROJECT=1
+GENERIC_PARAM_COMMIT=5
+INSPECTOR_LOCAL_APPLY_P=0
+PROJECT_MODEL_CHANGED_SSE=1
+RENDER_STATUS_SSE=1
+RENDER_STATUS_POLL=1
+PRESET_COMMANDS=6
+POLICY=DOM input may be a transient preview draft; durable project state is accepted only from backend CommandResult.snapshot.
+VALIDATION_ERROR_POLICY=failed command does not apply a snapshot; generic HTTP helper preserves error/details; parameter field commit rolls UI back to authoritative snapshot.

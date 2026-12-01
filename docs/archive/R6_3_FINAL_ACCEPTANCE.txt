@@ -1,0 +1,29 @@
+================================================================================
+     CASELAB3D R6.3 ASYNC EXPORT & WORKER OPTIMIZATION ACCEPTANCE MATRIX
+================================================================================
+  [INPUT BASELINE] R6.2 SHA256                            : a265afaf27e3565354da91a52b0a58b1497bc8a8a970f9438992bfcd7ed5c60e
+  [R6.3 TDD RED] Initial Contract                         : 1/5 GREEN, 4/5 RED
+  [R6.3 CONTRACT] Async Worker Optimization               : 5/5 GREEN (RC=0)
+  [CANONICAL SUITE COVERAGE] Total Pytest                 : 306/306 GREEN (100%)
+    - Partition 1 (R1 - R4)                               : 157/157 GREEN + 33 subtests (RC=0)
+    - Partition 2 (R5 + R6/R7.2-R7.7)                    :  80/80  GREEN + 127 subtests (RC=0)
+    - Partition 3 (Post-R7.7 / Z)                         :  54/54  GREEN + 26 subtests (RC=0)
+    - R6.1 Benchmarks                                     :   5/5   GREEN (fresh process, RC=0 each)
+    - R6.2 Contracts                                      :   5/5   GREEN (RC=0)
+    - R6.3 Contracts                                      :   5/5   GREEN (RC=0)
+  [SUBTEST SUITE] Internal Functional Scenarios           : 186/186 GREEN
+  [PYTEST WARNINGS POLICY] filterwarnings=error           : 0 ACCEPTED WARNINGS
+  ------------------------------------------------------------------------------
+  [MASTER GUARDRAIL] Full Architecture Integrity          : 5/5 GREEN (RC=0)
+  [COMPILATION] py_compile                                : 350/350 OK
+  [FRONTEND CHECK] node --check web/app.js                : PASS
+  [RELEASE SMOKE] release_smoke_test.py                   : Z160 PASS (RC=0)
+  [STATIC GEOMETRY/SCAD]                                  : 17/17 BIT-IDENTICAL
+  [DYNAMIC CANONICAL SCAD]                                : 10/10 BIT-IDENTICAL
+  [PRODUCTION DIFFERENTIAL] vs R6.2                       : 6 CHANGED / 0 ADD / 0 REM
+  ------------------------------------------------------------------------------
+  [ARTIFACT PIPELINE CANONICALIZATIONS]                   : 2 -> 1 per export
+  [SNAPSHOT+FINGERPRINT MEAN]                             : 3.071 ms -> 2.145 ms (-30.1%, 1.43x)
+  [REAL SCAD WORKER PREP]                                 : 25.737 ms off caller thread
+  [ASYNC submit() HANDOFF]                                : 0.0265 ms
+================================================================================

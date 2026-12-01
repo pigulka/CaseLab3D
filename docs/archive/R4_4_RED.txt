@@ -1,0 +1,69 @@
+...FF                                                                    [100%]
+=================================== FAILURES ===================================
+_ TestR44PreviewPresetDecoupling.test_04_preset_editor_has_no_direct_project_collection_mutation _
+
+self = <test_r4_4_preview_presets_decoupling.TestR44PreviewPresetDecoupling testMethod=test_04_preset_editor_has_no_direct_project_collection_mutation>
+
+    def test_04_preset_editor_has_no_direct_project_collection_mutation(self):
+>       self.assertEqual(_direct_model_mutations(TARGETS[0]), [])
+E       AssertionError: Lists differ: [(1235, 'subscript_write', 'self.app.holes[34 chars]es')] != []
+E       
+E       First list contains 2 additional elements.
+E       First extra element 0:
+E       (1235, 'subscript_write', 'self.app.holes')
+E       
+E       + []
+E       - [(1235, 'subscript_write', 'self.app.holes'),
+E       -  (1237, 'insert', 'self.app.holes')]
+
+tools/test_r4_4_preview_presets_decoupling.py:128: AssertionError
+_ TestR44PreviewPresetDecoupling.test_05_preview_controllers_have_no_direct_project_collection_mutation _
+
+self = <test_r4_4_preview_presets_decoupling.TestR44PreviewPresetDecoupling testMethod=test_05_preview_controllers_have_no_direct_project_collection_mutation>
+
+    def test_05_preview_controllers_have_no_direct_project_collection_mutation(self):
+        offenders = []
+        for path in TARGETS[1:]:
+            offenders.extend((path.name, *row) for row in _direct_model_mutations(path))
+>       self.assertEqual(offenders, [])
+E       AssertionError: Lists differ: [('interaction_controller.py', 1091, 'subs[462 chars]ms')] != []
+E       
+E       First list contains 7 additional elements.
+E       First extra element 0:
+E       ('interaction_controller.py', 1091, 'subscript_write', 'self.holes')
+E       
+E       + []
+E       - [('interaction_controller.py', 1091, 'subscript_write', 'self.holes'),
+E       -  ('interaction_controller.py', 1093, 'subscript_write', 'self.holes'),
+E       -  ('interaction_controller.py', 1309, 'subscript_write', 'self.text_items'),
+E       -  ('interaction_controller.py', 2133, 'subscript_write', 'self.holes'),
+E       -  ('interaction_controller.py', 2162, 'subscript_write', 'self.text_items'),
+E       -  ('selected_dimension_overlay.py', 648, 'subscript_write', 'app.holes'),
+E       -  ('selected_dimension_overlay.py', 671, 'subscript_write', 'app.text_items')]
+
+tools/test_r4_4_preview_presets_decoupling.py:134: AssertionError
+=========================== short test summary info ============================
+FAILED tools/test_r4_4_preview_presets_decoupling.py::TestR44PreviewPresetDecoupling::test_04_preset_editor_has_no_direct_project_collection_mutation - AssertionError: Lists differ: [(1235, 'subscript_write', 'self.app.holes[34 chars]es')] != []
+
+First list contains 2 additional elements.
+First extra element 0:
+(1235, 'subscript_write', 'self.app.holes')
+
++ []
+- [(1235, 'subscript_write', 'self.app.holes'),
+-  (1237, 'insert', 'self.app.holes')]
+FAILED tools/test_r4_4_preview_presets_decoupling.py::TestR44PreviewPresetDecoupling::test_05_preview_controllers_have_no_direct_project_collection_mutation - AssertionError: Lists differ: [('interaction_controller.py', 1091, 'subs[462 chars]ms')] != []
+
+First list contains 7 additional elements.
+First extra element 0:
+('interaction_controller.py', 1091, 'subscript_write', 'self.holes')
+
++ []
+- [('interaction_controller.py', 1091, 'subscript_write', 'self.holes'),
+-  ('interaction_controller.py', 1093, 'subscript_write', 'self.holes'),
+-  ('interaction_controller.py', 1309, 'subscript_write', 'self.text_items'),
+-  ('interaction_controller.py', 2133, 'subscript_write', 'self.holes'),
+-  ('interaction_controller.py', 2162, 'subscript_write', 'self.text_items'),
+-  ('selected_dimension_overlay.py', 648, 'subscript_write', 'app.holes'),
+-  ('selected_dimension_overlay.py', 671, 'subscript_write', 'app.text_items')]
+2 failed, 3 passed in 0.30s

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "release": "R9.7A",
+  "baseline": "R9.6N_MINI3D_PROGRESS_VERTICAL_ALIGNMENT",
+  "purpose": "Freeze the manually accepted R9.6 UI appearance before release-candidate hardening.",
+  "files": {
+    "web/desktop_viewer.html": {
+      "sha256": "72f051f98454e8e82fad08e283d2509e633dee07027ccda585c7f136c3ed842d",
+      "size": 35584
+    },
+    "caselab_ui/theme_manager.py": {
+      "sha256": "561f2448d85acb888bb566f00b4e9d1443b27ad01441a2b9322baa96c63a46fe",
+      "size": 8115
+    },
+    "caselab_ui/mini_3d_toolbar.py": {
+      "sha256": "dc892439073e9c791ff591702f862a5ec049d2cb6737a50601f113df0fef5ca9",
+      "size": 1760
+    },
+    "caselab_ui/mini_3d_preview.py": {
+      "sha256": "5e4e419f193ac617153b36d72708ffabfcb81951489737695231e74794e17e1e",
+      "size": 25172
+    },
+    "caselab_ui/top_status_bar.py": {
+      "sha256": "46120e9e5a7eb677d07b858db36d0472d4bafb975524940f46fbf6ebe3ce13b5",
+      "size": 20513
+    },
+    "caselab_ui/tab_navigation_bar.py": {
+      "sha256": "f0e96e7702e7d048289d5f185b5b795000984075787e8bb13e9ed038fed5eedc",
+      "size": 5756
+    },
+    "caselab_ui/tabs/case_lid_tabs.py": {
+      "sha256": "7a725913d2c4f919d2ca0868a503f8be43879ca1cefb22a3b08bd71fc9fa4d90",
+      "size": 170602
+    },
+    "caselab_runtime/app_ui_infrastructure.py": {
+      "sha256": "fc3b2c1130fc32b71a8c7ee50b5cd5857ebaf0af87cc6795a18df4a76ad8cd80",
+      "size": 35246
+    }
+  }
+}

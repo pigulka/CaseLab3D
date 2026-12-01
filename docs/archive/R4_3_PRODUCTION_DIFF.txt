@@ -1,0 +1,19 @@
+BASE_FILES=288
+WORK_FILES=288
+ADDED=0
+REMOVED=0
+CHANGED=6
+
+ADDED FILES:
+(none)
+
+REMOVED FILES:
+(none)
+
+CHANGED FILES:
+caselab_core/project_commands.py
+caselab_core/project_controller.py
+caselab_ui/tabs/hardware_tabs.py
+caselab_ui/wizards/new_case_wizard.py
+caselab_ui/wizards/new_case_wizard_v2.py
+caselab_ui/wizards/wizard2_bridge_drift_manager.py

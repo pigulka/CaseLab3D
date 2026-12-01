@@ -1,0 +1,10 @@
+R5.1 RED PHASE — DIAGNOSTIC FUTURE-STATE PROBE
+Result: RED confirmed before final characterization contract.
+Raw evidence: R5_1_RED.txt
+Observed summary: 2 failed in 0.22s.
+
+The intentional future-state assertions failed because R4.4 still contains legacy Web boundary bypasses, including:
+- direct /api/scad -> generate_full_scad write path,
+- missing explicit caselab_geometry.parameter_contract binding at the web server boundary.
+
+Per R5.1 scope, production code was not modified. The final R5.1 test was converted into a characterization contract that freezes the current debt for R5.2 while testing real HTTP behavior GREEN.

@@ -1,0 +1,16 @@
+R9.3B2 Mini3D Embedded Status Readability
+========================================
+TDD: RED -> GREEN
+- tools/test_r9_3b2_mini3d_embedded_status.js: PASS
+Targeted pytest: 16 PASS
+- R9.3B1 visual recovery
+- R9.3B TFT coherence
+- R9.3A display workflow
+- R9.2A Mini3D auto refresh
+Mini3D centering R9.3A7: PASS
+node --check web/live_viewer.js: PASS
+node --check web/stl_viewer.js: PASS
+Production change scope:
+- web/live_viewer.js
+- web/desktop_viewer.html
+Geometry/SCAD/STL: unchanged

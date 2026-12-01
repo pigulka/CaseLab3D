@@ -1,0 +1,6 @@
+......................................          [100%]
+38 passed, 25 subtests passed in 2.71s
+
+RC=0
+ELAPSED=3.831
+COUNT=38

@@ -1,0 +1,20 @@
+R9.3C — TFT MODE / EXPORT COHERENCE — ACCEPTANCE
+
+Base: R9_3B9_MINI3D_NATIVE_DUAL_STATUS
+
+PASS:
+- R9.3C contract: 5/5
+- targeted export/display regression: 22/22
+- async/artifact/display STL regression: 10/10
+- release smoke Z160: PASS
+- py_compile/compileall: PASS
+- caselab_geometry: unchanged vs base
+- reference_geometry: unchanged vs base
+
+Behavior:
+- Moving TFT ignores stale fixed-only clamp/bezel flags in artifact/export lists.
+- Moving TFT exports tilting panel/retainer/pin using current tilting_display_enabled key.
+- Fixed TFT keeps clamp/bezel export behavior.
+- Legacy tilting_tft_lid_enabled remains accepted when current key is absent.
+- PNG, technical BOM and assembly guide use the same effective mode contract.
+- Stored fixed-only choices are preserved, not deleted.

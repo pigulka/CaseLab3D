@@ -1,0 +1,31 @@
+{
+  "name": "patch_params_1000",
+  "iterations": 1000,
+  "project_source": "verification/TEST3_Z115_VARIANT_BASE.caselab.json",
+  "project_json_bytes": 61951,
+  "dispatcher_timing": {
+    "count": 1000,
+    "total_ms": 2882.735508008409,
+    "mean_ms": 2.882735508008409,
+    "median_ms": 2.7371080000193615,
+    "p95_ms": 3.5312849995534634,
+    "p99_ms": 4.349923000518174,
+    "min_ms": 2.4318570003742934,
+    "max_ms": 54.338205000021844
+  },
+  "shared_core_timing": {
+    "count": 1000,
+    "total_ms": 3555.2471580012934,
+    "mean_ms": 3.5552471580012934,
+    "median_ms": 3.434035500504251,
+    "p95_ms": 4.157703999226214,
+    "p99_ms": 5.154406999281491,
+    "min_ms": 3.1907860002320376,
+    "max_ms": 11.455950999334163
+  },
+  "shared_core_overhead_mean_ms": 0.6725116499928845,
+  "final_fingerprint": "7ed017b7123337d10435269ea328aa206d57502e08da56f119a95ee2688d40b7",
+  "final_case_w": 71.25,
+  "snapshot_json_bytes": 46405,
+  "dispatcher_final_fingerprint": "7ed017b7123337d10435269ea328aa206d57502e08da56f119a95ee2688d40b7"
+}

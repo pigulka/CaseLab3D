@@ -1,0 +1,935 @@
+.................................................................... [ 34%]
+.......................................................F................ [ 70%]
+.......................FFFF....FFFFFFFFFFFFFFFFFFF........            [100%]
+=================================== FAILURES ===================================
+________________ test_embedded_html_footer_has_own_reserved_row ________________
+
+    def test_embedded_html_footer_has_own_reserved_row():
+        html = (ROOT / "web" / "desktop_viewer.html").read_text(encoding="utf-8")
+>       assert "body.embedded .app{grid-template-rows:auto minmax(0,1fr) auto}" in html
+E       assert 'body.embedded .app{grid-template-rows:auto minmax(0,1fr) auto}' in '<!doctype html>\n<html lang="pl">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,...xactPollUnchanged=0}});pollRuntimeEmbedScale();pollProject();pollInteraction();pollExact();\n</script></body></html>\n'
+
+../../../r9_3b6_work/R9_3B6_MINI3D_NATIVE_FOOTER/tools/test_r9_3b5_mini3d_embedded_footer.py:8: AssertionError
+__________________ MiniToolbarTests.test_callbacks_preserved ___________________
+
+self = <test_r9_mini_toolbar.MiniToolbarTests testMethod=test_callbacks_preserved>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_mini_toolbar.py:11: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+_______________ MiniToolbarTests.test_labels_use_requested_width _______________
+
+self = <test_r9_mini_toolbar.MiniToolbarTests testMethod=test_labels_use_requested_width>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_mini_toolbar.py:11: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+__________ MiniToolbarTests.test_narrow_panel_wraps_without_clipping ___________
+
+self = <test_r9_mini_toolbar.MiniToolbarTests testMethod=test_narrow_panel_wraps_without_clipping>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_mini_toolbar.py:11: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+______________ MiniToolbarTests.test_widening_restores_single_row ______________
+
+self = <test_r9_mini_toolbar.MiniToolbarTests testMethod=test_widening_restores_single_row>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_mini_toolbar.py:11: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+________ PreviewToolbarTests.test_auto_layer_toggles_once_and_refreshes ________
+
+self = <test_r9_preview_toolbar_ergonomics.PreviewToolbarTests testMethod=test_auto_layer_toggles_once_and_refreshes>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_preview_toolbar_ergonomics.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+___________ PreviewToolbarTests.test_group_commands_remain_available ___________
+
+self = <test_r9_preview_toolbar_ergonomics.PreviewToolbarTests testMethod=test_group_commands_remain_available>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_preview_toolbar_ergonomics.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+_______ PreviewToolbarTests.test_layers_hidden_and_two_independent_menus _______
+
+self = <test_r9_preview_toolbar_ergonomics.PreviewToolbarTests testMethod=test_layers_hidden_and_two_independent_menus>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_preview_toolbar_ergonomics.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+___ PreviewToolbarTests.test_measurements_keep_callbacks_and_readable_labels ___
+
+self = <test_r9_preview_toolbar_ergonomics.PreviewToolbarTests testMethod=test_measurements_keep_callbacks_and_readable_labels>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_preview_toolbar_ergonomics.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+___________ PreviewToolbarTests.test_scad_layer_does_not_change_auto ___________
+
+self = <test_r9_preview_toolbar_ergonomics.PreviewToolbarTests testMethod=test_scad_layer_does_not_change_auto>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_preview_toolbar_ergonomics.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+_____________ PreviewToolbarTests.test_toolbar_fits_desktop_width ______________
+
+self = <test_r9_preview_toolbar_ergonomics.PreviewToolbarTests testMethod=test_toolbar_fits_desktop_width>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_preview_toolbar_ergonomics.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+______________ StudioNavigationTests.test_all_sections_preserved _______________
+
+self = <test_r9_studio_navigation.StudioNavigationTests testMethod=test_all_sections_preserved>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_studio_navigation.py:13: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+______________ StudioNavigationTests.test_navigation_fits_sidebar ______________
+
+self = <test_r9_studio_navigation.StudioNavigationTests testMethod=test_navigation_fits_sidebar>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_studio_navigation.py:13: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+__________ StudioNavigationTests.test_neutral_palette_and_dark_theme ___________
+
+self = <test_r9_studio_navigation.StudioNavigationTests testMethod=test_neutral_palette_and_dark_theme>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_studio_navigation.py:13: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+________ StudioNavigationTests.test_rebuild_has_one_navigation_binding _________
+
+self = <test_r9_studio_navigation.StudioNavigationTests testMethod=test_rebuild_has_one_navigation_binding>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_studio_navigation.py:13: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+____________ StudioNavigationTests.test_selection_follows_category _____________
+
+self = <test_r9_studio_navigation.StudioNavigationTests testMethod=test_selection_follows_category>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_studio_navigation.py:13: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+____________ CompactToolbarTests.test_details_hidden_and_reversible ____________
+
+self = <test_r9_toolbar_ergonomics.CompactToolbarTests testMethod=test_details_hidden_and_reversible>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_toolbar_ergonomics.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+________ CompactToolbarTests.test_mapped_options_height_and_tab_changes ________
+
+self = <test_r9_toolbar_ergonomics.CompactToolbarTests testMethod=test_mapped_options_height_and_tab_changes>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_toolbar_ergonomics.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+____________ CompactToolbarTests.test_options_hidden_and_reversible ____________
+
+self = <test_r9_toolbar_ergonomics.CompactToolbarTests testMethod=test_options_hidden_and_reversible>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_toolbar_ergonomics.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+___________ CompactToolbarTests.test_options_restore_hidden_toolbar ____________
+
+self = <test_r9_toolbar_ergonomics.CompactToolbarTests testMethod=test_options_restore_hidden_toolbar>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_toolbar_ergonomics.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+______________ CompactToolbarTests.test_options_use_wrapped_grid _______________
+
+self = <test_r9_toolbar_ergonomics.CompactToolbarTests testMethod=test_options_use_wrapped_grid>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_toolbar_ergonomics.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+__________ CompactToolbarTests.test_project_action_preserves_callback __________
+
+self = <test_r9_toolbar_ergonomics.CompactToolbarTests testMethod=test_project_action_preserves_callback>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_toolbar_ergonomics.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+____ CompactToolbarTests.test_project_options_use_two_rows_at_desktop_width ____
+
+self = <test_r9_toolbar_ergonomics.CompactToolbarTests testMethod=test_project_options_use_two_rows_at_desktop_width>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_toolbar_ergonomics.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+_____________ CompactToolbarTests.test_toolbar_buttons_stay_at_top _____________
+
+self = <test_r9_toolbar_ergonomics.CompactToolbarTests testMethod=test_toolbar_buttons_stay_at_top>
+
+    def setUp(self):
+>       self.root = tk.Tk()
+                    ^^^^^^^
+
+../../../R9_3B5_MINI3D_FOOTER_FIX/tools/test_r9_toolbar_ergonomics.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tkinter.Tk object .>, screenName = None, baseName = '__main__'
+className = 'Tk', useTk = True, sync = False, use = None
+
+    def __init__(self, screenName=None, baseName=None, className='Tk',
+                 useTk=True, sync=False, use=None):
+        """Return a new top level widget on screen SCREENNAME. A new Tcl interpreter will
+        be created. BASENAME will be used for the identification of the profile file (see
+        readprofile).
+        It is constructed from sys.argv[0] without extensions if None is given. CLASSNAME
+        is the name of the widget class."""
+        self.master = None
+        self.children = {}
+        self._tkloaded = False
+        # to avoid recursions in the getattr code in case of failure, we
+        # ensure that self.tk is always _something_.
+        self.tk = None
+        if baseName is None:
+            import os
+            baseName = os.path.basename(sys.argv[0])
+            baseName, ext = os.path.splitext(baseName)
+            if ext not in ('.py', '.pyc'):
+                baseName = baseName + ext
+        interactive = False
+>       self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       _tkinter.TclError: couldn't connect to display ":0"
+
+/usr/lib/python3.13/tkinter/__init__.py:2462: TclError
+=========================== short test summary info ============================
+FAILED tools/test_r9_3b5_mini3d_embedded_footer.py::test_embedded_html_footer_has_own_reserved_row - assert 'body.embedded .app{grid-template-rows:auto minmax(0,1fr) auto}' in '<!doctype html>\n<html lang="pl">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,...xactPollUnchanged=0}});pollRuntimeEmbedScale();pollProject();pollInteraction();pollExact();\n</script></body></html>\n'
+FAILED tools/test_r9_mini_toolbar.py::MiniToolbarTests::test_callbacks_preserved - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_mini_toolbar.py::MiniToolbarTests::test_labels_use_requested_width - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_mini_toolbar.py::MiniToolbarTests::test_narrow_panel_wraps_without_clipping - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_mini_toolbar.py::MiniToolbarTests::test_widening_restores_single_row - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_preview_toolbar_ergonomics.py::PreviewToolbarTests::test_auto_layer_toggles_once_and_refreshes - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_preview_toolbar_ergonomics.py::PreviewToolbarTests::test_group_commands_remain_available - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_preview_toolbar_ergonomics.py::PreviewToolbarTests::test_layers_hidden_and_two_independent_menus - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_preview_toolbar_ergonomics.py::PreviewToolbarTests::test_measurements_keep_callbacks_and_readable_labels - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_preview_toolbar_ergonomics.py::PreviewToolbarTests::test_scad_layer_does_not_change_auto - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_preview_toolbar_ergonomics.py::PreviewToolbarTests::test_toolbar_fits_desktop_width - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_studio_navigation.py::StudioNavigationTests::test_all_sections_preserved - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_studio_navigation.py::StudioNavigationTests::test_navigation_fits_sidebar - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_studio_navigation.py::StudioNavigationTests::test_neutral_palette_and_dark_theme - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_studio_navigation.py::StudioNavigationTests::test_rebuild_has_one_navigation_binding - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_studio_navigation.py::StudioNavigationTests::test_selection_follows_category - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_toolbar_ergonomics.py::CompactToolbarTests::test_details_hidden_and_reversible - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_toolbar_ergonomics.py::CompactToolbarTests::test_mapped_options_height_and_tab_changes - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_toolbar_ergonomics.py::CompactToolbarTests::test_options_hidden_and_reversible - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_toolbar_ergonomics.py::CompactToolbarTests::test_options_restore_hidden_toolbar - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_toolbar_ergonomics.py::CompactToolbarTests::test_options_use_wrapped_grid - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_toolbar_ergonomics.py::CompactToolbarTests::test_project_action_preserves_callback - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_toolbar_ergonomics.py::CompactToolbarTests::test_project_options_use_two_rows_at_desktop_width - _tkinter.TclError: couldn't connect to display ":0"
+FAILED tools/test_r9_toolbar_ergonomics.py::CompactToolbarTests::test_toolbar_buttons_stay_at_top - _tkinter.TclError: couldn't connect to display ":0"
+24 failed, 174 passed, 7 subtests passed in 3.36s

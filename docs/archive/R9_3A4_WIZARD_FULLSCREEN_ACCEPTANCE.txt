@@ -1,0 +1,15 @@
+R9.3A4 — KREATOR 2.0 MAXIMIZED WINDOW
+
+Zmiana:
+- Kreator 2.0 po otwarciu jest maksymalizowany do całego dostępnego ekranu.
+- Zachowany jest normalny pasek tytułu Windows; nie używamy trybu borderless fullscreen.
+- Ponowne kliknięcie Kreator 2.0 przy już otwartym oknie ponownie je maksymalizuje i przenosi na wierzch.
+- Fallback dla backendów Tk bez state("zoomed"): rozmiar ekranu + pozycja 0,0.
+
+Regresja:
+- test_r9_3a4_wizard_fullscreen.py: 2/2 PASS
+- test_r9_wizard2_open_order.py + test_r9_wizard2_transaction.py: PASS
+- razem: 10 PASS + 3 subtesty
+- py_compile: PASS
+
+Nie zmieniano geometrii, SCAD/STL ani logiki projektu.

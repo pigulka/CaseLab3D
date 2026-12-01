@@ -1,0 +1,30 @@
+{
+  "release": "R9.7L",
+  "base_release": "R9.7K",
+  "purpose": "Fix ttk-only widget usage in export and print-package dialogs revealed by Windows/Python 3.14 TclError unknown option -padding",
+  "changed_vs_r97k": [
+    "caselab_runtime/print_package.py",
+    "caselab_runtime/export_execution_parts/export_presets.py",
+    "caselab_runtime/export_execution_parts/stl_selection.py"
+  ],
+  "files": {
+    "caselab_runtime/print_package.py": {
+      "sha256": "547b1d85334ab1990cf160f99c838d810de1569f8f257a5f70cb4c04ea239149",
+      "size": 71805,
+      "base_sha256": "2be782332645e24e98b397647318fa2c1d82572fa6c89b17efe558210b8565fa",
+      "base_size": 71803
+    },
+    "caselab_runtime/export_execution_parts/export_presets.py": {
+      "sha256": "ee452d9316890e7ffa8fea9a0a39d8b4cf5a36a81fb2b22316851e558b009dad",
+      "size": 97406,
+      "base_sha256": "80621b59a960ea38bf40aaad8af2469e2a839ad04acf04a2c60de1b136c7522f",
+      "base_size": 97405
+    },
+    "caselab_runtime/export_execution_parts/stl_selection.py": {
+      "sha256": "fad3dc802c0a7663b97e0773e2251806b38af369835d728580a548ec64b59339",
+      "size": 75064,
+      "base_sha256": "315cfa9ef617e1a2732b900650341206a8b321ca130374575b792403c5d0ded0",
+      "base_size": 75062
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "release": "R9.7G",
+  "baseline": "R9.7F_OPTIONS_TABS_STABLE_GEOMETRY",
+  "purpose": "freeze manually accepted top options panel geometry and flow layout",
+  "files": {
+    "caselab_ui/top_status_bar.py": {
+      "size": 23402,
+      "sha256": "68871bca8fce53f538bfc9341499a8528a2cd1a89ebfa14501621519ca620104"
+    }
+  },
+  "contracts": [
+    "all three options tabs use common notebook width and height",
+    "project tools flow layout uses natural control widths",
+    "switching tabs does not change desktop geometry",
+    "Mini3D and accepted progress panel remain untouched"
+  ]
+}

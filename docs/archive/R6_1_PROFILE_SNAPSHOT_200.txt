@@ -1,0 +1,33 @@
+         3906763 function calls (3137501 primitive calls) in 1.306 seconds
+
+   Ordered by: cumulative time
+   List reduced from 66 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    1.306    1.306 <stdin>:12(<lambda>)
+        1    0.000    0.000    1.306    1.306 test_r6_1_performance_benchmark.py:132(benchmark_snapshot_json)
+        3    0.008    0.003    1.293    0.431 test_r6_1_performance_benchmark.py:69(_measure)
+      202    0.003    0.000    1.048    0.005 command_manifest.py:438(canonical_project_snapshot)
+      200    0.000    0.000    1.037    0.005 test_r6_1_performance_benchmark.py:136(<lambda>)
+752084/1822    0.535    0.000    1.028    0.001 copy.py:119(deepcopy)
+19198/1822    0.173    0.000    1.019    0.001 copy.py:218(_deepcopy_dict)
+     3236    0.005    0.000    0.569    0.000 copy.py:192(_deepcopy_list)
+  1514376    0.179    0.000    0.179    0.000 {method 'get' of 'dict' objects}
+      609    0.002    0.000    0.160    0.000 __init__.py:183(dumps)
+      609    0.001    0.000    0.157    0.000 encoder.py:183(encode)
+      609    0.156    0.000    0.156    0.000 encoder.py:205(iterencode)
+      200    0.000    0.000    0.152    0.001 test_r6_1_performance_benchmark.py:140(<lambda>)
+      201    0.000    0.000    0.094    0.000 __init__.py:299(loads)
+      201    0.000    0.000    0.094    0.000 decoder.py:340(decode)
+      200    0.000    0.000    0.094    0.000 test_r6_1_performance_benchmark.py:142(<lambda>)
+      201    0.093    0.000    0.093    0.000 decoder.py:351(raw_decode)
+   798774    0.071    0.000    0.071    0.000 {built-in method builtins.id}
+   729650    0.050    0.000    0.050    0.000 copy.py:173(_deepcopy_atomic)
+      202    0.002    0.000    0.034    0.000 text_aliases.py:30(merge_text_aliases)
+    22434    0.011    0.000    0.016    0.000 copy.py:232(_keep_alive)
+      408    0.003    0.000    0.012    0.000 text_aliases.py:8(_semantic_key)
+    30306    0.005    0.000    0.005    0.000 {method 'append' of 'list' objects}
+4865/3241    0.001    0.000    0.004    0.000 {built-in method builtins.isinstance}
+    19198    0.003    0.000    0.003    0.000 {method 'items' of 'dict' objects}
+
+

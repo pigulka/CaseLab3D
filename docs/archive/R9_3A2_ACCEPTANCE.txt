@@ -1,0 +1,7 @@
+R9.3A2 — MOVABLE TFT DIRECT DRAG + UNIFIED ANCHOR
+
+- Movable TFT flap/screen has a real Desktop 2D hitbox.
+- Dragging flap uses lid_display_x/y as the canonical anchor.
+- Window, moving panel, module pocket/mounting fields and zero-degree LID receiver move by one common delta.
+- Receiver USB-C remains independent.
+- Full panel dimensions constrain the drag inside LID.

@@ -1,0 +1,33 @@
+================================================================================
+          CASELAB3D R5.1 WEB API BOUNDARY ACCEPTANCE MATRIX
+================================================================================
+  [BASELINE] R4.4 SHA256
+    4b1fc12f489194f73bc2e920c3099337c16be6bd11acf414da88c6949b5076cc
+--------------------------------------------------------------------------------
+  [RED PROBE] Future-state boundary assertions             : RED CONFIRMED
+  [R5.1 CONTRACT] tools/test_r5_1_web_api_contract.py      : 5/5 GREEN
+  [COLLECTION] python -m pytest --collect-only -q           : 281 tests / RC=0
+  [R1 META + R5.1]                                         : 13/13 GREEN / RC=0
+--------------------------------------------------------------------------------
+  [SEGMENT R1-R4]                                          : 157/157 GREEN
+  [SEGMENT R5.1-R7.7]                                      : 63/63 GREEN
+  [SEGMENT POST-R7.7]                                      : 61/61 GREEN
+  [DISJOINT TOTAL COVERAGE]                                : 281/281 GREEN
+  [SUBTEST TOTAL]                                          : 186/186 GREEN
+  [WARNINGS POLICY] filterwarnings=error                    : 0 WARNINGS
+--------------------------------------------------------------------------------
+  [SINGLE-PROCESS python -m pytest]                         : NOT VERIFIED
+    Current container execution does not return final RC before the tool limit.
+    Frozen R4.4 reproduces the same current-environment slowdown/timeout.
+    No R5.1 production regression is indicated by this condition.
+--------------------------------------------------------------------------------
+  [MASTER ARCHITECTURE GUARDRAIL]                           : 5/5 GREEN / RC=0
+  [PY_COMPILE] .py + .pyw                                  : 345/345 OK / RC=0
+  [FRONTEND] node --check web/app.js                        : PASS / RC=0
+  [RELEASE SMOKE] release_smoke_test.py                     : Z160 PASS / RC=0
+  [PRODUCTION READ-ONLY]                                    : 0 changed/added/removed
+  [GEOMETRY + SCAD]                                         : 17/17 BIT-IDENTICAL
+================================================================================
+  FUNCTIONAL R5.1 CONTRACT STATUS                           : PASS
+  FORMAL ONE-PROCESS CANONICAL GATE                         : ENVIRONMENT-BLOCKED
+================================================================================

@@ -1,0 +1,9 @@
+CaseLab 3D R9.2B2
+
+Fix: fast Mini3D now renders BODY mounting posts in Exploded view.
+Exact OpenSCAD geometry was already correct; this patch changes only fast WebGL visibility parity.
+
+Validation:
+- focused + R9 suite: 86 passed, 4 subtests passed
+- node --check web/live_viewer.js: PASS
+- release smoke Z160: PASS

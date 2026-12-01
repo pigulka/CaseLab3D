@@ -1,0 +1,16 @@
+R9.7A production differential vs accepted R9.6N baseline
+========================================================
+CHANGED production files: 5
+  caselab_runtime/app_bootstrap_workspace.py
+  caselab_runtime/parameter_edit_history.py
+  caselab_ui/embedded_webview2.py
+  caselab_ui/preview/body_top_view_renderer.py
+  caselab_ui/preview/selected_dimension_overlay.py
+ADDED production files:   1
+  caselab_runtime/runtime_paths.py
+REMOVED production files: 0
+
+Geometry boundaries:
+  caselab_core        bit-identical
+  caselab_geometry    bit-identical
+  reference_geometry  bit-identical

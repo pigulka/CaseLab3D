@@ -1,0 +1,5 @@
+caselab_geometry: 11/11 checked
+ADDED=0 REMOVED=0 CHANGED=0
+*.scad: 6/6 checked
+ADDED=0 REMOVED=0 CHANGED=0
+IDENTICAL

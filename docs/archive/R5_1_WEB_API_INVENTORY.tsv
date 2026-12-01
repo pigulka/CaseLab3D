@@ -1,0 +1,9 @@
+category	location	state	R5.2_action
+server_entry	caselab_web_server.py	ACTIVE (no caselab_web/ package in baseline)	refactor routes behind explicit boundary/service
+frontend	web/app.js	ACTIVE	align state/event contract with backend
+command_validation	/api/command -> validate_command_payload	PUBLIC CONTRACT PRESENT	preserve
+geometry_parameter_contract	caselab_geometry.parameter_contract.prepare_geometry_params	NOT BOUND AT WEB EDGE	bind request geometry validation in R5.2
+async_stl_export	WebExportRunner(AsyncExporter) + AsyncExportJob	PUBLIC CONTRACT PRESENT	preserve/extend
+legacy_scad_export	/api/scad -> scad.write_text(generate_full_scad(...))	BYPASS = 1	route through public export boundary
+artifact_pipeline_scad	create_artifact_pipeline scad_generator=lambda ... generate_full_scad	BYPASS = 1	remove direct generator coupling
+frontend_event_stream	/api/events SSE project.model.changed/render.job.status	PRESENT	align frontend state ownership

@@ -1,0 +1,13 @@
+R9.3A3 WIZARD SAFE FULL — FIX1
+
+Naprawa:
+- Kreator 2.0 nie wywołuje już _refresh_simple_motif() przed definicją update_summary().
+- Usuwa błąd NameError przy otwieraniu Kreatora 2.0:
+  "cannot access free variable 'update_summary' where it is not associated with a value in enclosing scope".
+- Inicjalizacja PRESET/MOTYW/STYL została przeniesiona po definicji callbacku podsumowania.
+- Zachowane zabezpieczenia transakcyjne: wymóg kopii, migawka, rollback i odrzucanie NaN/Inf.
+- Launchery z poprzedniej pełnej paczki pozostają bez zmian.
+
+Testy naprawy:
+- tools/test_r9_wizard2_transaction.py
+- tools/test_r9_wizard2_open_order.py

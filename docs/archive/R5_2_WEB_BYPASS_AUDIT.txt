@@ -1,0 +1,10 @@
+R5.2 WEB ROUTE BYPASS INVENTORY
+
+handler_project_repository_save: 1 -> 0
+handler_generate_full_scad: 1 -> 0
+handler_pipeline_direct_exports: 3 -> 0
+prepare_project_repository_migrate: 1 -> 0
+render_worker_generate_full_scad: 1 -> 0
+artifact_callback_generate_full_scad: 1 -> 0
+
+TOTAL_DIRECT_BYPASSES: 8 -> 0

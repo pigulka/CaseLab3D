@@ -1,0 +1,8 @@
+CASELAB3D R8.2 FINAL PYTEST COVERAGE
+Collected tests : 316
+Passed tests    : 316/316 GREEN
+Subtests        : 190/190 GREEN
+Warnings/errors : 0 / 0 (strict filterwarnings=error)
+Execution model : deterministic clean-process partitions, every partition RC=0
+R8.2 contract   : 5/5 GREEN, RC=0
+Master guardrail: 5/5 GREEN, RC=0

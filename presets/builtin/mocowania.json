@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "category": "Mocowania",
+  "presets": {
+    "2 otwory montażowe — rozstaw 10 mm M2": {
+      "name": "2 otwory montażowe — rozstaw 10 mm M2",
+      "type": "compound",
+      "w": 16.0,
+      "h": 6.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "Otwór L",
+          "role": "left_screw",
+          "type": "circle",
+          "x": -5.0,
+          "y": 0,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 1.1,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Otwór P",
+          "role": "right_screw",
+          "type": "circle",
+          "x": 5.0,
+          "y": 0,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 1.1,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Para otworów M2 w rozstawie 10 mm.",
+      "category": "Mocowania",
+      "subcategory": "Pary otworów",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "2 otwory montażowe — rozstaw 16 mm M2": {
+      "name": "2 otwory montażowe — rozstaw 16 mm M2",
+      "type": "compound",
+      "w": 22.0,
+      "h": 6.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "Otwór L",
+          "role": "left_screw",
+          "type": "circle",
+          "x": -8.0,
+          "y": 0,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 1.1,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Otwór P",
+          "role": "right_screw",
+          "type": "circle",
+          "x": 8.0,
+          "y": 0,
+          "z": 0,
+          "w": 2.2,
+          "h": 2.2,
+          "radius": 1.1,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Para otworów M2 w rozstawie 16 mm — przydatna dla małych modułów USB-C.",
+      "category": "Mocowania",
+      "subcategory": "Pary otworów",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "2 otwory montażowe — rozstaw 20 mm M3": {
+      "name": "2 otwory montażowe — rozstaw 20 mm M3",
+      "type": "compound",
+      "w": 28.0,
+      "h": 8.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "Otwór L",
+          "role": "left_screw",
+          "type": "circle",
+          "x": -10.0,
+          "y": 0,
+          "z": 0,
+          "w": 3.4,
+          "h": 3.4,
+          "radius": 1.7,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Otwór P",
+          "role": "right_screw",
+          "type": "circle",
+          "x": 10.0,
+          "y": 0,
+          "z": 0,
+          "w": 3.4,
+          "h": 3.4,
+          "radius": 1.7,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Para otworów M3 w rozstawie 20 mm.",
+      "category": "Mocowania",
+      "subcategory": "Pary otworów",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "Otwory montażowe M3 — prostokąt 40×30": {
+      "name": "Otwory montażowe M3 — prostokąt 40×30",
+      "type": "compound",
+      "w": 46.0,
+      "h": 36.0,
+      "radius": 0.0,
+      "note": "Cztery otwory M3 w rozstawie 40×30 mm.",
+      "category": "Mocowania",
+      "subcategory": "Układy otworów",
+      "tags": [
+        "m3",
+        "mount",
+        "40x30"
+      ],
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ],
+      "library_pack": "W300 PRO",
+      "grouped": true,
+      "children": [
+        {
+          "name": "M3 -1 -1",
+          "type": "circle",
+          "x": -20.0,
+          "y": -15.0,
+          "z": 0,
+          "w": 3.2,
+          "h": 3.2,
+          "radius": 0,
+          "role": "mount",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "M3 1 -1",
+          "type": "circle",
+          "x": 20.0,
+          "y": -15.0,
+          "z": 0,
+          "w": 3.2,
+          "h": 3.2,
+          "radius": 0,
+          "role": "mount",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "M3 -1 1",
+          "type": "circle",
+          "x": -20.0,
+          "y": 15.0,
+          "z": 0,
+          "w": 3.2,
+          "h": 3.2,
+          "radius": 0,
+          "role": "mount",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "M3 1 1",
+          "type": "circle",
+          "x": 20.0,
+          "y": 15.0,
+          "z": 0,
+          "w": 3.2,
+          "h": 3.2,
+          "radius": 0,
+          "role": "mount",
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ]
+    },
+    "Otwory montażowe M2.5 — prostokąt 30×20": {
+      "name": "Otwory montażowe M2.5 — prostokąt 30×20",
+      "type": "compound",
+      "w": 35.0,
+      "h": 25.0,
+      "radius": 0.0,
+      "note": "Cztery otwory M2.5 w rozstawie 30×20 mm.",
+      "category": "Mocowania",
+      "subcategory": "Układy otworów",
+      "tags": [
+        "m2.5",
+        "mount",
+        "30x20"
+      ],
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ],
+      "library_pack": "W300 PRO",
+      "grouped": true,
+      "children": [
+        {
+          "name": "M2.5 -1 -1",
+          "type": "circle",
+          "x": -15.0,
+          "y": -10.0,
+          "z": 0,
+          "w": 2.8,
+          "h": 2.8,
+          "radius": 0,
+          "role": "mount",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "M2.5 1 -1",
+          "type": "circle",
+          "x": 15.0,
+          "y": -10.0,
+          "z": 0,
+          "w": 2.8,
+          "h": 2.8,
+          "radius": 0,
+          "role": "mount",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "M2.5 -1 1",
+          "type": "circle",
+          "x": -15.0,
+          "y": 10.0,
+          "z": 0,
+          "w": 2.8,
+          "h": 2.8,
+          "radius": 0,
+          "role": "mount",
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "M2.5 1 1",
+          "type": "circle",
+          "x": 15.0,
+          "y": 10.0,
+          "z": 0,
+          "w": 2.8,
+          "h": 2.8,
+          "radius": 0,
+          "role": "mount",
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ]
+    }
+  }
+}

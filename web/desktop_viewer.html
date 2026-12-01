@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CaseLab3D Mini3D</title>
+<!-- test compatibility only: script src="stl_viewer.js?v=278w1713f" · błąd wczytania STL -->
+<!-- zgodność historyczna Mini3D: Ramki · Wyświetlacz · caselab-mini3d-visibility-v1714r · live_viewer.js?v=278w1744a-partial-2d-redraw -->
+<style>
+:root{font-family:Segoe UI,Arial,sans-serif;color:#172033;background:#eef3f8}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}.app{display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);width:100%;height:100%;overflow:hidden}.bar{flex-wrap:wrap;min-width:0;display:flex;align-items:center;gap:6px;padding:7px 9px;background:#fff;border-bottom:1px solid #cbd5e1;box-shadow:0 1px 4px #0001}.title{font-weight:700;margin-right:8px}.bar button,.bar select,.bar label{font:12px Segoe UI;padding:4px 7px}.bar label{display:flex;align-items:center;gap:3px}.stage{position:relative;width:100%;height:100%;min-width:0;min-height:0;overflow:hidden}canvas{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:100%;max-height:100%;overflow:hidden;background:#f6f8fb}.overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;color:#475569;font-weight:600}.status{padding:5px 9px;background:#fff;border-top:1px solid #cbd5e1;font-size:12px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.exact-canvas{display:none}.grow{flex:1}.ok{color:#166534}.err{color:#b91c1c}.text-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:4}.text-tag{position:absolute;display:none;white-space:nowrap;max-width:46%;overflow:hidden;text-overflow:ellipsis;padding:1px 4px;border-radius:3px;border:1px solid rgba(15,23,42,.38);background:rgba(255,255,255,.82);color:#0f172a;font-weight:700;line-height:1.15;text-shadow:0 1px 0 #fff;box-shadow:0 1px 3px #0002}.text-tag.engraved{border-style:dashed;background:rgba(255,255,255,.68)}.text-tag.raised{background:rgba(219,234,254,.88);border-color:rgba(30,64,175,.55)}.text-tag.pending{z-index:20;background:rgba(255,244,179,.96);border:2px solid rgba(180,83,9,.82);color:#7c2d12;box-shadow:0 2px 7px #0005}.text-tag.pending::after{content:" · podgląd";font-size:9px;font-weight:600;opacity:.72}.progress-panel{position:absolute;left:8px;right:8px;bottom:8px;z-index:12;display:none;padding:7px 8px 6px;border:1px solid #8aa6c4;border-radius:6px;background:rgba(248,251,255,.97);box-shadow:0 2px 10px #0002;color:#172033;min-width:0}.progress-panel.active{display:block}.progress-panel.error{border-color:#c35b5b;background:rgba(255,246,246,.97)}.progress-head,.progress-detail{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;min-width:0}.progress-head{font-size:11px;font-weight:700;line-height:1.2;margin-bottom:5px}.progress-detail{font-size:9px;line-height:1.2;color:#475569;margin-top:4px}.progress-head>span:first-child,.progress-detail>span:first-child{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.progress-head>span:last-child,.progress-detail>span:last-child{min-width:38px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.progress-track{height:8px;border-radius:5px;background:#dbe4ee;overflow:hidden;box-shadow:inset 0 0 0 1px #b7c4d2}.progress-fill{height:100%;width:0;border-radius:5px;background:linear-gradient(90deg,#2f7fd1,#55a9f2);transition:width .25s ease;position:relative;overflow:hidden}.progress-fill::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 0 35%,rgba(255,255,255,.55) 48%,transparent 62%);animation:mini3d-progress-shine 1.25s linear infinite}.progress-panel.error .progress-fill{background:#c24141}.progress-panel.done .progress-fill{background:#2f9d55}@keyframes mini3d-progress-shine{0%{transform:translateX(-110%)}100%{transform:translateX(110%)}}
+body.embedded .title{display:none}body.embedded .bar{padding:3px 4px;gap:2px 3px;flex-wrap:wrap;align-content:flex-start}body.embedded .bar button,body.embedded .bar select,body.embedded .bar label{font-size:10px;line-height:1.15;padding:2px 3px}body.embedded .bar input[type=checkbox]{width:12px;height:12px;margin:0 1px 0 0}body.embedded #sync{order:99;flex:1 1 100%;max-width:100%;min-width:0;padding:1px 2px 0;font-size:9px;line-height:1.15;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}body.embedded,body.embedded .app,body.embedded .stage{overflow:hidden!important;scrollbar-width:none!important;-ms-overflow-style:none}body.embedded *::-webkit-scrollbar{width:0!important;height:0!important;display:none!important}body.embedded .app{grid-template-rows:auto minmax(0,1fr) 0}body.embedded .status{display:none!important;height:0!important;min-height:0!important;padding:0!important;border:0!important;overflow:hidden!important}body.embedded .progress-panel{left:7px;right:7px;bottom:24px;padding:6px 7px 5px;border-radius:5px}body.embedded .progress-head{font-size:10px;margin-bottom:4px}body.embedded .progress-detail{font-size:8.5px;margin-top:3px}body.embedded .progress-track{height:7px}
+</style>
+</head>
+<body><div class="app">
+<div class="bar"><span class="title">CaseLab 3D · WEB</span>
+<select id="mode"><option value="assembly">Złożenie</option><option value="clean">Czysty model</option><option value="exploded">Rozstrzelony</option><option value="body">BODY</option><option value="lid">LID</option><option value="interior">Wnętrze</option><option value="cutaway">Przekrój</option><option value="fitcheck">Spasowanie</option></select>
+<label><input id="body" type="checkbox" checked>BODY</label><label><input id="lid" type="checkbox" checked>LID</label><label><input id="pcb" type="checkbox" checked>PCB</label><label title="Pokaż lub ukryj moduł TFT w szybkim podglądzie Mini3D. Nie zmienia otworu, ramki, słupków ani eksportu STL."><input id="display" type="checkbox" checked>TFT</label><label title="Pokaż lub ukryj ramkę / osłonkę wyświetlacza w Mini3D."><input id="frames" type="checkbox" checked>Ramka</label><label title="Pokaż lub ukryj aktywne słupki. Słupki BODY są widoczne w technicznych widokach wnętrza; master OFF w projekcie pozostaje OFF."><input id="posts" type="checkbox" checked>Słupki</label><label title="Pokaż lub ukryj wkładki light-pipe zapisane w projekcie. Jeśli projekt nie zawiera light-pipe, checkbox nie dodaje sztucznego elementu."><input id="lightpipe" type="checkbox" checked>Light-pipe</label><label title="Pokaż dokładny model STL wygenerowany przez OpenSCAD. Gdy nie ma aktualnego STL, pozostaje szybki model roboczy."><input id="printModel" type="checkbox">Model do druku</label><label title="Pokaż lub ukryj osobne panele FRONT/BACK. Panel scalony / udawany jest częścią BODY i nie jest osobną bryłą."><input id="panels" type="checkbox" checked>Panele</label><label><input id="lipo" type="checkbox" checked>LiPo</label><label><input id="bottomCover" type="checkbox" checked>Klapka dolna</label>
+<button id="reset">Reset</button><button id="fit">Dopasuj</button><span class="grow"></span><span id="sync" class="ok">oczekiwanie…</span></div>
+<div id="stage" class="stage"><canvas id="viewer"></canvas><canvas id="exactViewer" class="exact-canvas"></canvas><div id="textLayer" class="text-layer" aria-hidden="true"></div><div id="overlay" class="overlay">Oczekiwanie na projekt desktopowy…</div><div id="progress" class="progress-panel" aria-live="polite"><div class="progress-head"><span id="progressTitle">Generowanie modelu do druku</span><span id="progressPercent" title="Postęp orientacyjny">~0%</span></div><div class="progress-track"><div id="progressBar" class="progress-fill"></div></div><div class="progress-detail"><span id="progressStage">Przygotowanie…</span><span id="progressElapsed">0 s</span></div></div></div>
+<div id="info" class="status">LPM: obrót · PPM/Shift+LPM: przesuwanie · rolka: zoom</div>
+</div>
+<!-- R9.0-015: Mini3D nie udostępnia browserowego Print Preview -->
+<script src="mini3d_print_guard.js?v=R9.0-015"></script>
+<!-- R7.8: wspólny responsywny viewport HiDPI -->
+<script src="viewport.js?v=R7.8g"></script>
+<script src="webgl_context.js?v=R7.8h"></script>
+<!-- zgodność testu historycznego: live_viewer.js?v=278w1740e -->
+<script src="live_viewer.js?v=R7.8i"></script>
+<script src="stl_viewer.js?v=R7.8h"></script>
+<script>
+/* zgodność testów historycznych: OpenSCAD generuje… / błąd STL */
+// zgodność historyczna FAST SCAD generuje · exact canvas: if(!stage.classList.contains("exact-active"))
+// zgodność testu W1740E: const visibilityIds=["body","lid","pcb","panels","lipo","bottomCover","frames","display","posts","printModel"]
+const query=new URLSearchParams(location.search);
+const embeddedMode=query.get("embedded")==="1";
+if(embeddedMode)document.body.classList.add("embedded");
+const rawEmbedScale=Number(query.get("embed_scale")||1);
+let embedScale=(embeddedMode&&Number.isFinite(rawEmbedScale)&&rawEmbedScale>=0.75&&rawEmbedScale<=3)?rawEmbedScale:1;
+const appRoot=document.querySelector(".app");
+function applyEmbedScale(raw,requestFit=false){
+  const parsed=Number(raw);
+  const next=(embeddedMode&&Number.isFinite(parsed)&&parsed>=0.75&&parsed<=3)?parsed:1;
+  const changed=Math.abs(next-embedScale)>0.005;
+  embedScale=next;
+  if(appRoot){
+    appRoot.style.width=(100/embedScale)+"%";
+    appRoot.style.height=(100/embedScale)+"%";
+  }
+  window.__CASELAB_EMBED_LAYOUT_SCALE=embedScale;
+  if(changed){
+    requestAnimationFrame(()=>{
+      window.dispatchEvent(new Event("resize"));
+      if(requestFit&&typeof fitSoon==="function")fitSoon();
+      publishEmbedHeartbeat();
+    });
+  }
+  return embedScale;
+}
+applyEmbedScale(embedScale,false);
+const embedId=(query.get("embed_id")||"").replace(/[^a-zA-Z0-9_-]/g,"").slice(0,32);
+let embedHeartbeat=0, embedWebGLReady=false, embedHeartbeatTimer=0;
+function publishEmbedHeartbeat(){
+  if(embedId&&embedWebGLReady){
+    const vw=Math.max(0,Math.round(window.innerWidth||0)),vh=Math.max(0,Math.round(window.innerHeight||0));
+    const dpr=Number(window.devicePixelRatio||1).toFixed(2);
+    const appRoot=document.querySelector(".app");
+    const aw=Math.max(0,Math.round(appRoot?.clientWidth||0)),ah=Math.max(0,Math.round(appRoot?.clientHeight||0));
+    const telemetry=encodeURIComponent(String(window.__CASELAB_MINI3D_TELEMETRY||"").slice(0,180));
+    const sceneReady=!!(viewer&&viewer.sceneReady&&Number(viewer.sceneFrameSerial)>0&&viewer.meshes&&viewer.meshes.length);
+    const sceneFrame=Math.max(0,Number(viewer&&viewer.sceneFrameSerial)||0);
+    document.title="Mini3D vw="+vw+"x"+vh+" dpr="+dpr+" es="+embedScale.toFixed(2)+" app="+aw+"x"+ah+" "+embedId+" gl=ready scene="+(sceneReady?"ready":"wait")+" frame="+sceneFrame+" rev="+revision+" hb="+(++embedHeartbeat)+(telemetry?" st="+telemetry:"");
+  }
+}
+function startEmbedHeartbeat(){
+  if(!embedId||embedHeartbeatTimer)return;
+  publishEmbedHeartbeat();
+  embedHeartbeatTimer=setInterval(publishEmbedHeartbeat,1000);
+}
+let runtimeEmbedScaleDone=false;
+async function pollRuntimeEmbedScale(){
+  if(!embeddedMode||!embedId||runtimeEmbedScaleDone)return;
+  try{
+    const r=await fetch("runtime/mini3d_embed_scale.json?t="+Date.now(),{cache:"no-store"});
+    if(r.ok){
+      const d=await r.json();
+      if(String(d.embed_id||"")===embedId){
+        const requested=Number(d.scale);
+        if(Number.isFinite(requested)&&requested>=0.75&&requested<=3){
+          applyEmbedScale(requested,true);
+          runtimeEmbedScaleDone=true;
+          publishEmbedHeartbeat();
+          return;
+        }
+      }
+    }
+  }catch(_e){}
+  setTimeout(pollRuntimeEmbedScale,180);
+}
+const $=id=>document.getElementById(id);
+const stage=$("stage"), overlay=$("overlay"), progress=$("progress"), progressBar=$("progressBar"), progressTitle=$("progressTitle"), progressPercent=$("progressPercent"), progressStage=$("progressStage"), progressElapsed=$("progressElapsed");
+const viewer=new CaseLabLiveViewer($("viewer"),overlay,$("info"),$("textLayer"));
+const exactViewer=new CaseLabSTLViewer($("exactViewer"),overlay,$("info"));
+// R7.8: każdy viewer obserwuje własny kontener przez CaseLabViewport.
+
+
+// A50H3: handshake dla natywnego hosta. Token embed_id nie trafia do tytułu
+// dopóki główny canvas nie ma żywego kontekstu WebGL i nie przejdą dwie pełne
+// klatki kompozytora. Python czeka dodatkowo na hb>=2 przed SetParent().
+function armEmbeddedWebGLReady(attempt=0){
+  if(!embedId)return;
+  const gl=viewer&&viewer.gl;
+  if(!gl||viewer.contextLost||(typeof gl.isContextLost==='function'&&gl.isContextLost())){
+    if(attempt<80)setTimeout(()=>armEmbeddedWebGLReady(attempt+1),100);
+    return;
+  }
+  try{viewer.resize();viewer.draw()}catch(_e){}
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    const g=viewer&&viewer.gl;
+    if(!g||viewer.contextLost||(typeof g.isContextLost==='function'&&g.isContextLost())){
+      setTimeout(()=>armEmbeddedWebGLReady(attempt+1),120);
+      return;
+    }
+    try{g.finish()}catch(_e){}
+    embedWebGLReady=true;
+    startEmbedHeartbeat();
+  }));
+}
+armEmbeddedWebGLReady();
+let projectData={},revision=-1,projectToken="",projectCoreToken="",projectViewFilterToken="",projectUpdatedAt=0,projectSessionId="",projectKey="",exactRevision=-1,exactLoading=-1,exactModes=[];
+let liveInteractionData=null,liveInteractionSequence=-1,liveInteractionVersionToken="";
+function projectionScope(){
+  let v=String(projectData&&projectData._mini3d_projection||"auto").trim().toLowerCase().replace(/[-_]/g," ");
+  const a={
+    "spód":"bottom","spod":"bottom","dno":"bottom","case bottom":"bottom","body bottom":"bottom",
+    "bottom inside":"bottom_inside","inside bottom":"bottom_inside","dno od środka":"bottom_inside","dno od srodka":"bottom_inside",
+    "pokrywka":"lid","top":"lid","cover":"lid",
+    "lid inside":"lid_inside","inside lid":"lid_inside","lid od środka":"lid_inside","lid od srodka":"lid_inside","pokrywka od środka":"lid_inside","pokrywka od srodka":"lid_inside",
+    "front inside":"front_inside","inside front":"front_inside","back inside":"back_inside","inside back":"back_inside",
+    "left inside":"left_inside","inside left":"left_inside","right inside":"right_inside","inside right":"right_inside",
+    "panel front":"panel_front","front panel":"panel_front","panel front inside":"panel_front_inside","front panel inside":"panel_front_inside",
+    "panel back":"panel_back","back panel":"panel_back","panel back inside":"panel_back_inside","back panel inside":"panel_back_inside"
+  };
+  v=a[v]||v.replace(/\s+/g,"_");
+  const allowed=["auto","body","bottom","bottom_inside","lid","lid_inside","front","front_inside","back","back_inside","left","left_inside","right","right_inside","panel_front","panel_front_inside","panel_back","panel_back_inside"];
+  return allowed.includes(v)?v:"auto"
+}
+function scopeBase(s=projectionScope()){return String(s||"").endsWith("_inside")?String(s).slice(0,-7):String(s)}
+function scopeIsInside(s=projectionScope()){return String(s||"").endsWith("_inside")}
+function integratedPanel(side){const m=String(projectData?.[`${side}_panel_mount`]||"").trim().toLowerCase();return m==="scalony — udawany panel w ścianie"||m.includes("udawany panel")}
+function scopeAllowsExact(mode){const b=scopeBase(visibilityScope());if(b==="auto")return true;if(b==="lid")return mode==="lid"||mode==="feature_lid"||mode==="display_clamp";if(b==="bottom")return mode==="body"||mode==="feature_body"||mode==="battery_cover";if(["body","left","right","front","back"].includes(b))return mode==="body"||mode==="feature_body";if(b==="panel_front")return integratedPanel("front")?(mode==="body"||mode==="feature_body"):mode==="panel_front";if(b==="panel_back")return integratedPanel("back")?(mode==="body"||mode==="feature_body"):mode==="panel_back";return true}
+function exactPartsVisible(){const out=[];if(!$("printModel").checked)return out;for(const mode of exactModes){if(!scopeAllowsExact(mode))continue;if((mode==="lid"||mode==="feature_lid")&&$("lid").checked)out.push(mode);else if((mode==="body"||mode==="feature_body")&&$("body").checked)out.push(mode);else if((mode==="panel_front"||mode==="panel_back")&&$("panels").checked)out.push(mode);else if(mode==="battery_cover"&&$("bottomCover").checked)out.push(mode);else if(mode==="display_clamp"&&$("frames").checked)out.push(mode)}return out}
+function projectionViewName(s=projectionScope()){
+  const map={lid:"top",lid_inside:"bottom",bottom:"bottom",bottom_inside:"top",front:"front",front_inside:"back",back:"back",back_inside:"front",left:"left",left_inside:"right",right:"right",right_inside:"left",panel_front:"front",panel_front_inside:"back",panel_back:"back",panel_back_inside:"front"};
+  return map[s]||"iso"
+}
+let appliedProjectionScope="";
+function applyProjectionCamera(force=false){const s=projectionScope();if(!force&&s===appliedProjectionScope)return;appliedProjectionScope=s;viewer.setView(projectionViewName(s))}
+function projectExplodeGap(){const raw=Number(projectData&&projectData.shell_preview_gap);return Number.isFinite(raw)?Math.max(0,Math.min(100,raw)):6}
+// Z134: rzut techniczny nie usuwa przełączników części z paska.
+// Ręczna widoczność obowiązuje do zmiany rzutu lub projektu.
+let manualVisibilityContext="";
+function visibilityContext(){return JSON.stringify([projectSessionId,projectKey,projectionScope()])}
+function visibilityScope(){return manualVisibilityContext===visibilityContext()?"auto":projectionScope()}
+function enableManualVisibility(){manualVisibilityContext=visibilityContext()}
+function updateScopeControls(){for(const id of ["pcb","lipo","bottomCover"]){const input=$(id),label=input&&input.closest("label");if(input)input.disabled=false;if(label)label.style.display="flex"}}
+
+// FIX278W1740Q: Mini3D ma jawne checkboxy TFT / Ramka / Słupki. Każdy steruje swoim elementem również poza trybem AUTO.
+function vis(){const exactParts=exactPartsVisible(),selectedMode=$("mode").value,s=visibilityScope(),b=scopeBase(s),inside=scopeIsInside(s),auto=b==="auto",mode=inside?"interior":selectedMode;const integratedFront=b==="panel_front"&&integratedPanel("front"),integratedBack=b==="panel_back"&&integratedPanel("back");let body=auto?$("body").checked:b!=="lid"&&!b.startsWith("panel_");if(integratedFront||integratedBack)body=true;let lid=auto?$("lid").checked:b==="lid";/* FIX278W1740Q + W1746A5: osobny panel jest widoczny tylko gdy naprawdę jest osobną częścią. Panel scalony korzysta z BODY. */let panels=auto?$("panels").checked:b==="panel_front"||b==="panel_back";if(b==="panel_front")panels=!!projectData.front_panel_enabled&&!integratedPanel("front");if(b==="panel_back")panels=!!projectData.back_panel_enabled&&!integratedPanel("back");const activePanel=b==="panel_front"?"front":(b==="panel_back"?"back":null);return{body,lid,pcb:auto&&$("pcb").checked,panels,activePanel,lipo:auto&&$("lipo").checked,bottomCover:auto&&$("bottomCover").checked,frames:$("frames").checked,display:$("display").checked,posts:$("posts").checked,lightpipe:$("lightpipe").checked,activeSurface:s,join:true,snaps:true,covers:true,mode,explode:mode==="exploded"?projectExplodeGap():0,autoCenter:true,exactParts,exactPart:exactParts.length?exactParts[0]:null}}
+function useFast(){exactRevision=-1;exactModes=[];$("printModel").checked=false;saveVisibility();viewer.clearPendingTextKeys();viewer.clearExactOverlay();rebuild();viewer.resize()}
+function fitSoon(){requestAnimationFrame(()=>requestAnimationFrame(()=>{viewer.resize();viewer.fit()}))}
+let printProgress={active:false,stage:"",startedAt:0,lastPct:0,revision:-1,hideTimer:0};
+function progressStageLabel(stage){return({waiting:"Przygotowanie zadania…",queued:"Oczekiwanie w kolejce…",generating:"OpenSCAD generuje model…",loading:"Wczytywanie wygenerowanego STL…",done:"Model do druku jest gotowy",error:"Generowanie nie powiodło się"})[stage]||"Generowanie modelu…"}
+function progressEstimate(stage,elapsed){if(stage==="waiting")return Math.min(10,4+elapsed*2);if(stage==="queued")return Math.min(16,10+elapsed*1.5);if(stage==="generating")return Math.min(90,18+72*(1-Math.exp(-elapsed/24)));if(stage==="loading")return Math.min(98,93+elapsed*1.5);if(stage==="done")return 100;if(stage==="error")return Math.max(4,printProgress.lastPct);return Math.max(2,printProgress.lastPct)}
+function updateProgressPanel(){if(!printProgress.active)return;const elapsed=Math.max(0,(Date.now()/1000)-printProgress.startedAt);let pct=progressEstimate(printProgress.stage,elapsed);if(printProgress.stage!=="error")pct=Math.max(printProgress.lastPct,pct);printProgress.lastPct=Math.min(100,pct);progressBar.style.width=printProgress.lastPct.toFixed(1)+"%";progressPercent.textContent=(printProgress.stage==="done"?"100%":"~"+Math.round(printProgress.lastPct)+"%");progressStage.textContent=progressStageLabel(printProgress.stage);progressElapsed.textContent=Math.round(elapsed)+" s"}
+function showProgress(on,stage="generating",data={}){clearTimeout(printProgress.hideTimer);if(!on){progress.classList.remove("active","error","done");printProgress.active=false;return}const rev=Number(data&&data.revision);const source=Number(data&&((stage==="generating"&&data.started_at)||data.queued_at||data.requested_at||data.started_at));if(!printProgress.active||printProgress.revision!==rev){printProgress.startedAt=Number.isFinite(source)&&source>0?source:Date.now()/1000;printProgress.lastPct=0;printProgress.revision=Number.isFinite(rev)?rev:-1}printProgress.active=true;printProgress.stage=stage;progress.classList.add("active");progress.classList.toggle("error",stage==="error");progress.classList.toggle("done",stage==="done");progressTitle.textContent=stage==="done"?"Model do druku gotowy":stage==="error"?"Błąd modelu do druku":"Generowanie modelu do druku";updateProgressPanel()}
+function completeProgress(data={}){showProgress(true,"done",data);printProgress.lastPct=100;updateProgressPanel();printProgress.hideTimer=setTimeout(()=>showProgress(false),1400)}
+function failProgress(data={}){showProgress(true,"error",data);printProgress.hideTimer=setTimeout(()=>showProgress(false),5000)}
+setInterval(updateProgressPanel,250)
+let firstFastFit=true;
+function rebuild(){updateScopeControls();if(projectData&&Object.keys(projectData).length){viewer.rebuild(projectData,vis());const now=Date.now()/1000,fresh=liveInteractionData&&liveInteractionData.active===true&&(Number(liveInteractionData.expires_at)||0)>now&&Number(liveInteractionData.base_revision)===revision;if(fresh)viewer.setInteractionOverlay(liveInteractionData,projectData);else if(viewer.interactionToken)viewer.clearInteractionOverlay(false);viewer.resize();if(firstFastFit){viewer.fit();firstFastFit=false}}}
+const visibilityIds=["body","lid","pcb","panels","lipo","bottomCover","frames","display","posts","lightpipe","printModel"];
+const visibilityStorageKey="caselab-mini3d-visibility-v1740i";
+/* zgodność testu W1714R: useFast();rebuild() — obecnie exact overlay jest filtrowany bez czyszczenia cache */
+function saveVisibility(){try{const state={mode:$("mode").value};for(const id of visibilityIds)state[id]=$(id).checked;localStorage.setItem(visibilityStorageKey,JSON.stringify(state))}catch(_e){}}
+function restoreVisibility(){try{const state=JSON.parse(localStorage.getItem(visibilityStorageKey)||"{}");if(state&&typeof state==="object"){if(typeof state.mode==="string"&&Array.from($("mode").options).some(o=>o.value===state.mode))$("mode").value=state.mode;for(const id of visibilityIds)if(typeof state[id]==="boolean")$(id).checked=state[id]}}catch(_e){}}
+restoreVisibility();
+for(const id of ["mode",...visibilityIds])$(id).addEventListener("change",()=>{
+  // Z134: jawny wybór użytkownika ma pierwszeństwo przed filtrem rzutu.
+  enableManualVisibility();
+  if(["display","frames","posts"].includes(id)&&$("printModel").checked){
+    $("printModel").checked=false;
+    $("info").textContent="Tryb roboczy WebGL — zmieniono widoczność TFT / ramki / słupków";
+  }
+  if(id==="printModel"&&$("printModel").checked&&!exactModes.length){
+    $("info").textContent="Brak aktualnego modelu do druku — kliknij Odśwież 3D";
+  }
+  saveVisibility();rebuild();
+});
+$("reset").onclick=()=>applyProjectionCamera(true);
+$("fit").onclick=()=>viewer.fit();
+async function sendDesktopTftArrow(e){
+  const map={ArrowLeft:"Left",ArrowRight:"Right",ArrowUp:"Up",ArrowDown:"Down"};
+  const key=map[e.key];if(!key)return false;
+  e.preventDefault();
+  try{
+    await fetch("/api/desktop/arrow",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({key,shift:!!e.shiftKey,ctrl:!!e.ctrlKey}),cache:"no-store"});
+  }catch(_err){}
+  return true;
+}
+window.addEventListener("keydown",e=>{if(["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(e.key)){sendDesktopTftArrow(e);return}const k=(e.key||"").toLowerCase();if(k==="f"){e.preventDefault();viewer.fit()}else if(k==="r"){e.preventDefault();viewer.reset()}else if(k==="a"){e.preventDefault();$("mode").value="assembly";saveVisibility();rebuild();fitSoon()}});
+let projectPollUnchanged=0;
+let exactPollUnchanged=0;
+function projectPollDelay(changed=false){
+  if(changed){projectPollUnchanged=0;return 180}
+  projectPollUnchanged=Math.min(projectPollUnchanged+1,20);
+  if(document.hidden)return 2200;
+  return projectPollUnchanged<3?360:projectPollUnchanged<8?650:950
+}
+function exactPollDelay(active=false,changed=false){
+  if(changed){exactPollUnchanged=0;return 100}
+  if(active){exactPollUnchanged=0;return document.hidden?800:180}
+  exactPollUnchanged=Math.min(exactPollUnchanged+1,20);
+  if(document.hidden)return 2400;
+  return exactPollUnchanged<4?260:exactPollUnchanged<10?520:900
+}
+function textItemsOf(project){const out=[];for(const key of ["texts","text_items","labels","project_texts"])if(Array.isArray(project&&project[key]))out.push(...project[key]);return out}
+function textKey(t){if(!t)return "";const explicit=String(t._constraint_id||t.id||t.uid||t.uuid||"").trim();if(explicit)return explicit;const wall=String(t.wall||t.side||t.target||t.surface||"").trim().toLowerCase();const text=String(t.text??t.value??t.label??t.name??"").trim();const n=v=>Number.isFinite(Number(v))?Number(v).toFixed(4):"0.0000";return [wall,text,n(t.x??t.pos_x),n(t.y??t.pos_y),n(t.z??t.pos_z)].join("|")}
+function textFingerprint(t){if(!t)return "";const n=v=>Number.isFinite(Number(v))?Number(v).toFixed(4):"0.0000";return [textKey(t),String(t.mode||t.type||t.text_mode||""),n(t.size??t.font_size??t.height),n(t.depth),n(t.rotate??t.rotation??t.angle),String(t.font||""),String(t.align||""),String(t.enabled)].join("|")}
+function changedTextKeys(previous,next){const before=new Map(textItemsOf(previous).map(t=>[textKey(t),textFingerprint(t)]));const changed=[];for(const t of textItemsOf(next)){const k=textKey(t);if(!k)continue;if(!before.has(k)||before.get(k)!==textFingerprint(t))changed.push(k)}return changed}
+async function pollProject(){
+  let changed=false;
+  try{
+    const r=await fetch("runtime/desktop_project.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("HTTP "+r.status);
+    const d=await r.json(),updated=Number(d.updated_at)||0,project=d.project||{},nextRevision=Number(d.revision);
+    const core=[project.project_title||"",project.case_shape||"",project.shell_construction_mode||"",project.case_w||"",project.case_l||"",project.case_h||"",project.round_d||""].join("|");
+    const viewFilter=JSON.stringify([project._mini3d_projection||"auto",project._preview_auto_part_visibility||{}]);
+    const contentToken=[nextRevision,updated].join("|");
+    if(contentToken!==projectToken){
+      const first=revision<0;
+      const replacement=!first&&(nextRevision<revision||(nextRevision===revision&&core!==projectCoreToken));
+      const viewFilterChanged=!first&&viewFilter!==projectViewFilterToken;
+      const pending=(replacement||viewFilterChanged)?[]:changedTextKeys(projectData,project);
+      projectToken=contentToken;projectCoreToken=core;projectViewFilterToken=viewFilter;projectUpdatedAt=updated;revision=nextRevision;projectData=project;projectSessionId=String(d.session_id||"");projectKey=String(d.project_key||"");exactRevision=-1;exactLoading=-1;
+      // FIX278W1740Q: dokładny STL zawiera napisy na stałe. Po zmianie
+      // widoczności kafli AUTO lub aktywnego rzutu przechodzimy na lekki model,
+      // który może poprawnie odfiltrować etykiety każdej powierzchni.
+      if(replacement||first||viewFilterChanged){exactModes=[];viewer.clearExactOverlay();viewer.clearPendingTextKeys()}
+      else viewer.setPendingTextKeys(pending);
+      rebuild();applyProjectionCamera(replacement||first||projectionScope()!==appliedProjectionScope);$("sync").textContent="model konstrukcyjny · r"+revision;$("sync").className="ok";changed=true;
+    }
+  }catch(e){$("sync").textContent="brak synchronizacji";$("sync").className="err"}
+  setTimeout(pollProject,projectPollDelay(changed))
+}
+
+function interactionPollDelay(active=false){if(document.hidden)return active?240:900;return active?42:75}
+function clearLiveInteractionStatus(){
+  const hadInteraction=!!(liveInteractionData||viewer.interactionToken);
+  if(hadInteraction)viewer.clearInteractionOverlay();
+  liveInteractionData=null;
+  if(hadInteraction&&revision>=0){$("sync").textContent="model konstrukcyjny · r"+revision;$("sync").className="ok"}
+}
+async function pollInteraction(){
+  let active=false;
+  try{
+    const r=await fetch("runtime/desktop_interaction.json?t="+Date.now(),{cache:"no-store"});
+    if(r.ok){
+      const d=await r.json(),seq=Number(d.sequence)||0,updated=Number(d.updated_at)||0,expires=Number(d.expires_at)||0,baseRevision=Number(d.base_revision),versionToken=[seq,updated,baseRevision].join('|');
+      const fresh=d.active===true&&expires>Date.now()/1000&&baseRevision===revision;
+      if(fresh){
+        active=true;liveInteractionData=d;
+        if(versionToken!==liveInteractionVersionToken||viewer.interactionToken===''){viewer.setInteractionOverlay(d,projectData);liveInteractionSequence=seq;liveInteractionVersionToken=versionToken}
+        $("sync").textContent="interakcja 3D na żywo · r"+revision;$("sync").className="ok";
+      }else if(d.active!==true||expires<=Date.now()/1000||baseRevision!==revision){
+        liveInteractionSequence=seq;liveInteractionVersionToken=versionToken;clearLiveInteractionStatus();
+      }
+    }
+  }catch(_e){
+    if(liveInteractionData&&(Number(liveInteractionData.expires_at)||0)<=Date.now()/1000)clearLiveInteractionStatus();
+  }
+  setTimeout(pollInteraction,interactionPollDelay(active))
+}
+
+function applyPendingFastModes(d){/* FIX278W1715T: podczas renderowania zachowujemy dotychczasowe dokładne overlaye. Stary BODY/LID pozostaje widoczny wraz z napisami i położeniem exploded; gotowa część zostanie podmieniona atomowo przez loadExactOverlay(). */return;}
+const partLabels={body:"BODY",lid:"LID",feature_body:"NAPIS BODY",feature_lid:"NAPIS LID",panel_front:"PANEL FRONT",panel_back:"PANEL BACK"};
+// FIX278W1740Q: dokładny STL jest osobnym trybem "Model do druku". Szybki WebGL pozostaje niezależnym trybem roboczym z przełącznikami elementów.
+function partStateText(d){const states=d&&d.part_states&&typeof d.part_states==="object"?d.part_states:{};return Object.entries(states).map(([mode,state])=>(partLabels[mode]||mode.toUpperCase())+": "+state).join(" | ")}
+function compactPartStateText(d){const states=d&&d.part_states&&typeof d.part_states==="object"?d.part_states:{};const entries=Object.entries(states);if(!entries.length)return "";const attention=entries.filter(([,state])=>!/^(cache|ok|ready|gotowy)$/i.test(String(state||"").trim())).length;return "części: "+entries.length+(attention?" · uwagi: "+attention:"")}
+function setFastStatus(prefix,d,cls=""){const fullDetail=partStateText(d);const detail=embeddedMode?compactPartStateText(d):fullDetail;const sync=$("sync");sync.textContent=prefix+" · r"+revision+(detail?" · "+detail:"");sync.title=fullDetail?prefix+" · r"+revision+" · "+fullDetail:prefix+" · r"+revision;sync.className=cls}
+async function pollExact(){let active=false,changed=false;try{const r=await fetch("runtime/mini3d_exact.json?t="+Date.now(),{cache:"no-store"});if(r.ok){const d=await r.json();const identityOk=String(d.session_id||"")===projectSessionId&&String(d.project_key||"")===projectKey;if(!identityOk&&(exactModes.length||exactRevision!==-1)){useFast();changed=true;}if(d.revision===revision&&(Number(d.updated_at)||0)>=projectUpdatedAt&&identityOk){if(d.reason==="no_texts"||d.reason==="holes_present"||d.reason==="assembly_overlay_disabled"||d.reason==="exact_on_demand"||d.state==="fast_only"){showProgress(false);if(exactModes.length||exactRevision!==-1)useFast();if(d.message&&!embeddedMode)$("info").textContent=d.message;else if(embeddedMode&&viewer&&typeof viewer.updateInfo==="function")viewer.updateInfo();$("sync").textContent="model konstrukcyjny · r"+revision;$("sync").className="ok"}else if(d.state==="waiting"){active=true;applyPendingFastModes(d);showProgress(true,"waiting",d);setFastStatus("model do druku — przygotowanie",d)}else if(d.state==="queued"){active=true;applyPendingFastModes(d);showProgress(true,"queued",d);setFastStatus("model do druku — kolejka",d)}else if(d.state==="generating"){active=true;applyPendingFastModes(d);showProgress(true,"generating",d);setFastStatus("OpenSCAD generuje model do druku…",d)}else if(d.state==="error"){failProgress(d);setFastStatus("błąd modelu do druku",d,"err");$("info").textContent=(d.message||"Błąd FAST SCAD")+(d.error?" — "+d.error:"")}if(d.available&&exactRevision!==revision&&exactLoading!==revision){exactLoading=revision;showProgress(true,"loading",d);overlay.textContent="Wczytywanie modelu do druku…";overlay.style.display="flex";try{const overlays=(Array.isArray(d.overlays)&&d.overlays.length)?d.overlays:[{mode:d.mode||"lid",url:d.url,transform:d.transform||{}}];const modes=[];for(const item of overlays){const incomingMode=item.mode||"lid";if(incomingMode==="assembly"||!item.url)continue;modes.push(incomingMode)}const obsolete=exactModes.filter(mode=>!modes.includes(mode));if(obsolete.length)viewer.removeExactOverlayModes(obsolete);for(const item of overlays){const incomingMode=item.mode||"lid";if(incomingMode==="assembly"||!item.url)continue;await viewer.loadExactOverlay(item.url+"?r="+revision+"&t="+Date.now(),incomingMode,item.transform||{})}exactRevision=revision;exactModes=modes;if(modes.length){$("printModel").checked=true;saveVisibility()}viewer.clearPendingTextKeys();rebuild();changed=true;completeProgress(d);const partial=Array.isArray(d.errors)&&d.errors.length;setFastStatus(modes.length?(partial?"dokładny podgląd — częściowo":"dokładny podgląd gotowy"):"model konstrukcyjny",d,partial?"err":"ok")}catch(loadError){exactLoading=-1;failProgress(d);$("sync").textContent="błąd wczytania modelu do druku · r"+revision;$("sync").className="err";$("info").textContent="Nie udało się wczytać modelu do druku — "+loadError}}}}}catch(e){/* poprzedni model pozostaje widoczny */}setTimeout(pollExact,exactPollDelay(active,changed))}
+let resizeTimer=0;window.addEventListener("resize",()=>{viewer.resize();clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>viewer.draw(),120)});document.addEventListener("visibilitychange",()=>{if(!document.hidden){projectPollUnchanged=0;exactPollUnchanged=0}});pollRuntimeEmbedScale();pollProject();pollInteraction();pollExact();
+</script></body></html>

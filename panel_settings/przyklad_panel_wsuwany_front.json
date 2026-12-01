@@ -1,0 +1,28 @@
+{
+  "_type": "CaseLab3D_panel_settings",
+  "_version": "FIX77",
+  "_side": "front_back",
+  "settings": {
+    "front_panel_enabled": true,
+    "front_panel_mount": "wsuwany od góry",
+    "front_panel_w": 60,
+    "front_panel_h": 22,
+    "front_panel_z": 14,
+    "front_panel_x": 0,
+    "back_panel_enabled": false,
+    "back_panel_mount": "wpuszczany od przodu",
+    "panel_th": 3.0,
+    "panel_recess_depth": 3.4,
+    "panel_clearance": 0.25,
+    "panel_pocket_clearance": 0.15,
+    "panel_corner_r": 2.0,
+    "panel_body_cut_margin": 3.0,
+    "panel_rail_w": 3.0,
+    "panel_rail_d": 1.6,
+    "panel_guide_top_clearance": 0.8,
+    "panel_slide_lid_lock": false,
+    "panel_slide_lock_w": 18.0,
+    "panel_slide_lock_d": 4.0,
+    "panel_slide_lock_h": 2.0
+  }
+}

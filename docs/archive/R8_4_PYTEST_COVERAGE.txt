@@ -1,0 +1,11 @@
+R8.4 final deterministic pytest coverage
+==========================================
+R1-R4 partition                  : 157/157 GREEN + 33 subtests, RC=0
+R5/R6 (excluding R6.1 benchmark): 47/47 GREEN, RC=0
+R7 pre-7.8                       : 43/43 GREEN + 139 subtests, RC=0
+R7.8 + Z                         : 54/54 GREEN + 26 subtests, RC=0
+R8 contracts                     : 15/15 GREEN, RC=0
+R6.1 benchmark tests             : 5/5 GREEN, each clean-process RC=0
+----------------------------------------------------------
+TOTAL                             : 321/321 GREEN
+SUBTESTS                          : 198/198 GREEN

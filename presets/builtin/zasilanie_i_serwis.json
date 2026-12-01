@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "category": "Zasilanie i serwis",
+  "presets": {
+    "XT30 panel — okno 14×8": {
+      "name": "XT30 panel — okno 14×8",
+      "type": "rounded",
+      "w": 14.0,
+      "h": 8.0,
+      "radius": 1.5,
+      "note": "Punkt startowy pod panelowe mocowanie XT30.",
+      "category": "Zasilanie i serwis",
+      "subcategory": "Złącza dużego prądu",
+      "tags": [
+        "xt30",
+        "lipo",
+        "power"
+      ],
+      "recommended_walls": [
+        "front",
+        "back"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "XT60 panel — okno 17×10": {
+      "name": "XT60 panel — okno 17×10",
+      "type": "rounded",
+      "w": 17.0,
+      "h": 10.0,
+      "radius": 1.8,
+      "note": "Punkt startowy pod panelowe mocowanie XT60.",
+      "category": "Zasilanie i serwis",
+      "subcategory": "Złącza dużego prądu",
+      "tags": [
+        "xt60",
+        "lipo",
+        "power"
+      ],
+      "recommended_walls": [
+        "front",
+        "back"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "Anderson Powerpole — okno 17×8": {
+      "name": "Anderson Powerpole — okno 17×8",
+      "type": "rounded",
+      "w": 17.0,
+      "h": 8.0,
+      "radius": 1.0,
+      "note": "Okno startowe dla pojedynczej pary Anderson Powerpole.",
+      "category": "Zasilanie i serwis",
+      "subcategory": "Złącza dużego prądu",
+      "tags": [
+        "anderson",
+        "powerpole",
+        "power"
+      ],
+      "recommended_walls": [
+        "front",
+        "back"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "IEC C8 — gniazdo ósemka 22×12": {
+      "name": "IEC C8 — gniazdo ósemka 22×12",
+      "type": "rounded",
+      "w": 22.0,
+      "h": 12.0,
+      "radius": 2.0,
+      "note": "Otwór startowy pod panelowe IEC C8.",
+      "category": "Zasilanie i serwis",
+      "subcategory": "IEC",
+      "tags": [
+        "iec",
+        "c8",
+        "230v"
+      ],
+      "recommended_walls": [
+        "back"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "MicroSD — szczelina 15×3": {
+      "name": "MicroSD — szczelina 15×3",
+      "type": "rounded",
+      "w": 15.0,
+      "h": 3.0,
+      "radius": 1.0,
+      "note": "Szczelina dostępu do karty microSD; dodaj miejsce na chwyt palca.",
+      "category": "Zasilanie i serwis",
+      "subcategory": "Karty pamięci",
+      "tags": [
+        "microsd",
+        "tf",
+        "karta"
+      ],
+      "recommended_walls": [
+        "front",
+        "back",
+        "side"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "SIM / Nano-SIM — szczelina 14×2.5": {
+      "name": "SIM / Nano-SIM — szczelina 14×2.5",
+      "type": "rounded",
+      "w": 14.0,
+      "h": 2.5,
+      "radius": 0.8,
+      "note": "Szczelina serwisowa pod tackę lub gniazdo SIM.",
+      "category": "Zasilanie i serwis",
+      "subcategory": "Karty pamięci",
+      "tags": [
+        "sim",
+        "nano-sim",
+        "gsm"
+      ],
+      "recommended_walls": [
+        "front",
+        "back"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "Bezpiecznik panelowy 5×20 — korpus 13 mm": {
+      "name": "Bezpiecznik panelowy 5×20 — korpus 13 mm",
+      "type": "circle",
+      "w": 13.2,
+      "h": 13.2,
+      "radius": 0.0,
+      "note": "Otwór pod popularny panelowy uchwyt bezpiecznika 5×20 mm.",
+      "category": "Zasilanie i serwis",
+      "subcategory": "Bezpieczniki",
+      "tags": [
+        "fuse",
+        "bezpiecznik",
+        "5x20"
+      ],
+      "recommended_walls": [
+        "front",
+        "back"
+      ],
+      "library_pack": "W300 PRO"
+    },
+    "Przycisk RESET wpuszczony — 3 mm": {
+      "name": "Przycisk RESET wpuszczony — 3 mm",
+      "type": "circle",
+      "w": 3.2,
+      "h": 3.2,
+      "radius": 0.0,
+      "note": "Mały dostęp serwisowy do przycisku RESET, naciskany cienkim trzpieniem.",
+      "category": "Zasilanie i serwis",
+      "subcategory": "Serwis / reset",
+      "tags": [
+        "reset",
+        "service",
+        "boot"
+      ],
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid"
+      ],
+      "library_pack": "W300 PRO"
+    }
+  }
+}

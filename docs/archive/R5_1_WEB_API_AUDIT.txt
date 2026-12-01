@@ -1,0 +1,42 @@
+CASELAB3D R5.1 — WEB API STATIC / CONTRACT AUDIT
+Baseline: R4.4 / Z160
+Baseline SHA256: 4b1fc12f489194f73bc2e920c3099337c16be6bd11acf414da88c6949b5076cc
+
+LAYOUT
+- Expected plan name: caselab_web/
+- Actual R4.4 implementation: caselab_web_server.py (monolithic HTTP/SSE server)
+- Frontend: web/app.js
+- Conclusion: no production relocation is performed in R5.1; this is an R5.2 concern.
+
+SERVER BOUNDARY — ALREADY ALIGNED
+- /api/command -> validate_command_payload -> ProjectCommandGateway -> SharedCoreAPI / ProjectController
+- /api/core and /api/core/status -> SharedCoreAPI
+- render worker -> WebExportRunner(AsyncExporter) -> execute_export(AsyncExportJob)
+- ScadEngineProcessRunner and ExportFileSystemPort are used through public exporter contracts.
+- SSE /api/events publishes project.model.changed / render.job.status events.
+
+REAL HTTP CONTRACTS FROZEN BY tools/test_r5_1_web_api_contract.py
+1. GET /api/core/status: JSON schema, api_version=1.0, operations list, tkinter_free=true.
+2. POST /api/command invalid payload: HTTP 400 validation_error and session fingerprint unchanged.
+3. POST /api/scad invalid geometry: real prepare_geometry_params validation maps to HTTP 400 through a headless test adapter.
+4. WebExportRunner is an AsyncExporter subclass and uses public execute_export().
+5. Exact legacy bypass inventory is frozen for R5.2.
+
+LEGACY BYPASSES / R5.2 DEBT (PRODUCTION LEFT READ-ONLY)
+- /api/save: 1 direct ProjectRepository().save_project_dict(...) call.
+- /api/scad: 1 direct scad.write_text(generate_full_scad(...)) path.
+- create_artifact_pipeline: 1 direct generate_full_scad callback.
+- artifact HTTP routes: 3 direct ExportArtifactPipeline export method calls.
+- caselab_web_server.py has 0 direct imports of caselab_geometry.parameter_contract.
+  Validation is reached indirectly through the desktop SCAD generation path; R5.2 should establish an explicit web/core boundary.
+
+FRONTEND STATE
+- Shared mutation gateway exists: fetch('/api/command', ...).
+- Shared event gateway exists: EventSource('/api/events').
+- Route-specific calls still exist for save/scad/render/export/project-center operations.
+- These are diagnostic inputs for R5.2/R5.3, not changes in R5.1.
+
+PRODUCTION MUTATION POLICY
+- R5.1 production changes: 0
+- Test infrastructure changes: 2 existing test files updated for canonical count/helper guard.
+- New contract file: tools/test_r5_1_web_api_contract.py

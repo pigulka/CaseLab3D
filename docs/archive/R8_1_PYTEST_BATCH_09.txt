@@ -1,0 +1,6 @@
+..                                                                       [100%]
+2 passed in 0.06s
+
+RC=0
+ELAPSED=1.151
+COUNT=2

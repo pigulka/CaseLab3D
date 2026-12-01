@@ -1,0 +1,658 @@
+FFFFF                                                                    [100%]
+=================================== FAILURES ===================================
+_ R83FastPresetManagementContract.test_compound_fan_preset_is_one_transaction_with_single_instance_identity _
+
+self = <test_r8_3_fast_preset_management_contract.R83FastPresetManagementContract testMethod=test_compound_fan_preset_is_one_transaction_with_single_instance_identity>
+
+    def test_compound_fan_preset_is_one_transaction_with_single_instance_identity(self) -> None:
+        project = sample_project()
+>       applied = self.api.dispatch_command({
+            "project": project,
+            "command": "preset.fast_apply",
+            "payload": {"key": "fan_20", "wall": "back", "placement_intent": "center", "margin": 2.0},
+            "source": "r8.3-contract",
+        })["result"]
+
+tools/test_r8_3_fast_preset_management_contract.py:131: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+caselab_core/shared_api.py:172: in dispatch_command
+    result = dispatcher.execute(CommandEnvelope(command=command, payload=payload, source=source))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <caselab_core.command_dispatcher.ProjectCommandDispatcher object at 0x7fe2f6274590>
+envelope = CommandEnvelope(command='preset.fast_apply', payload={'key': 'fan_20', 'wall': 'back', 'placement_intent': 'center', 'margin': 2.0}, source='r8.3-contract')
+
+    def execute(self, envelope: CommandEnvelope) -> CommandResult:
+        if not isinstance(envelope, CommandEnvelope):
+            raise TypeError("execute() wymaga CommandEnvelope")
+        name = str(envelope.command)
+        if name not in command_names():
+>           raise KeyError(f"Nieznana komenda Shared Command Contract: {name}")
+E           KeyError: 'Nieznana komenda Shared Command Contract: preset.fast_apply'
+
+caselab_core/command_dispatcher.py:136: KeyError
+_ R83FastPresetManagementContract.test_fast_apply_uses_placement_engine_and_undo_redo_is_atomic _
+
+self = <test_r8_3_fast_preset_management_contract.R83FastPresetManagementContract testMethod=test_fast_apply_uses_placement_engine_and_undo_redo_is_atomic>
+
+    def test_fast_apply_uses_placement_engine_and_undo_redo_is_atomic(self) -> None:
+        project = sample_project()
+>       applied = self.api.dispatch_command({
+            "project": project,
+            "command": "preset.fast_apply",
+            "payload": {"key": "usb_c", "wall": "front", "placement_intent": "center", "margin": 2.0},
+            "source": "r8.3-contract",
+        })["result"]
+
+tools/test_r8_3_fast_preset_management_contract.py:106: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+caselab_core/shared_api.py:172: in dispatch_command
+    result = dispatcher.execute(CommandEnvelope(command=command, payload=payload, source=source))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <caselab_core.command_dispatcher.ProjectCommandDispatcher object at 0x7fe2f6356990>
+envelope = CommandEnvelope(command='preset.fast_apply', payload={'key': 'usb_c', 'wall': 'front', 'placement_intent': 'center', 'margin': 2.0}, source='r8.3-contract')
+
+    def execute(self, envelope: CommandEnvelope) -> CommandResult:
+        if not isinstance(envelope, CommandEnvelope):
+            raise TypeError("execute() wymaga CommandEnvelope")
+        name = str(envelope.command)
+        if name not in command_names():
+>           raise KeyError(f"Nieznana komenda Shared Command Contract: {name}")
+E           KeyError: 'Nieznana komenda Shared Command Contract: preset.fast_apply'
+
+caselab_core/command_dispatcher.py:136: KeyError
+_ R83FastPresetManagementContract.test_fast_catalog_exposes_canonical_connector_display_and_ventilation_presets _
+
+self = <test_r8_3_fast_preset_management_contract.R83FastPresetManagementContract testMethod=test_fast_catalog_exposes_canonical_connector_display_and_ventilation_presets>
+
+    def test_fast_catalog_exposes_canonical_connector_display_and_ventilation_presets(self) -> None:
+>       response = self.api.dispatch({"operation": "fast_preset_catalog", "project": sample_project()})
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tools/test_r8_3_fast_preset_management_contract.py:54: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <caselab_core.shared_api.SharedCoreAPI object at 0x7fe2f60c8690>
+request = {'operation': 'fast_preset_catalog', 'project': {'_project_constraints': [], '_type': 'CaseLab3D_project', 'bottom': 2.0, 'case_h': 40.0, ...}}
+
+    def dispatch(self, request: Mapping[str, Any]) -> dict[str, Any]:
+        if not isinstance(request, Mapping):
+            raise TypeError("Żądanie API musi być obiektem JSON.")
+        operation = str(request.get("operation") or "status")
+        if operation == "status":
+            return {"ok": True, **self.capabilities()}
+        if operation == "normalize_project":
+            return {"ok": True, "project": self.normalize_project(request.get("project") or {})}
+        if operation == "validate_project":
+            return {"ok": True, "report": self.validate_project(request.get("project") or {})}
+        if operation == "preset_catalog":
+            return {"ok": True, "catalog": self.preset_catalog()}
+        if operation == "instantiate_preset":
+            return {"ok": True, "preset": self.instantiate_preset(str(request.get("name") or ""), request.get("overrides"))}
+        if operation == "generate_scad":
+            return {"ok": True, "result": self.generate_scad(request.get("project") or {}, str(request.get("mode") or "assembly"))}
+        if operation == "command_status":
+            return {"ok": True, "stats": self.controller.commands.stats(), "history": self.controller.commands.history()[-50:]}
+        if operation == "dispatch_command":
+            return self.dispatch_command(request)
+        if operation == "advanced_geometry_status":
+            return {"ok": True, "status": advanced_geometry_status(self.normalize_project(request.get("project") or {}))}
+        if operation == "placement_suggest":
+            project = self.normalize_project(request.get("project") or {})
+            return {"ok": True, **self.controller.placement_suggestions(
+                project,
+                target=request.get("target") or {},
+                intents=request.get("intents"),
+                margin=request.get("margin"),
+            )}
+>       raise ValueError(f"Nieznana operacja wspólnego API: {operation}")
+E       ValueError: Nieznana operacja wspólnego API: fast_preset_catalog
+
+caselab_core/shared_api.py:217: ValueError
+_____ R83FastPresetManagementContract.test_node_fast_preset_panel_contract _____
+
+self = <test_r8_3_fast_preset_management_contract.R83FastPresetManagementContract testMethod=test_node_fast_preset_panel_contract>
+
+    def test_node_fast_preset_panel_contract(self) -> None:
+        result = subprocess.run(
+            ["node", str(NODE)], cwd=ROOT, capture_output=True, text=True,
+            encoding="utf-8", errors="replace", timeout=30,
+        )
+>       self.assertEqual(0, result.returncode, result.stdout + result.stderr)
+E       AssertionError: 0 != 1 : node:assert:801
+E           throw err;
+E           ^
+E       
+E       AssertionError [ERR_ASSERTION]: The input did not match the regular expression /id="fastPresetPanel"/. Input:
+E       
+E       '<!doctype html>\n' +
+E         '<html lang="pl">\n' +
+E         '<head>\n' +
+E         '  <meta charset="utf-8">\n' +
+E         '  <meta name="viewport" content="width=device-width,initial-scale=1">\n' +
+E         '  <title>CaseLab 3D Web Local — Z160 — jeden TFT + podzielone okno BODY/LID</title>\n' +
+E         '  <link rel="stylesheet" href="style.css?v=Z160">\n' +
+E         '</head>\n' +
+E         '<body>\n' +
+E         '<header class="app-titlebar"><div class="brand"><div class="app-icon">CL</div><div><h1>CaseLab 3D</h1><span id="buildVersion">Z160 — jeden TFT + podzielone okno BODY/LID</span></div></div><div id="status">Łączenie…</div></header>\n' +
+E         '<nav class="menubar" aria-label="Menu programu">\n' +
+E         '<button type="button" data-menu-action="file">Plik</button>\n' +
+E         '<button type="button" data-menu-action="project">Projekt</button>\n' +
+E         '<button type="button" data-menu-action="view">Widok</button>\n' +
+E         '<button type="button" data-menu-action="tools">Narzędzia</button>\n' +
+E         '<button type="button" data-menu-action="export">Eksport</button>\n' +
+E         '<button type="button" data-menu-action="help">Pomoc</button>\n' +
+E         '</nav>\n' +
+E         '<div id="menuPopup" class="menu-popup" hidden></div>\n' +
+E         '<div class="quickbar" aria-label="Pasek szybkich poleceń">\n' +
+E         '  <button class="quick primary" data-command="new"><span>+</span>Nowy</button>\n' +
+E         '  <button class="quick" data-command="save"><span>▣</span>Zapisz</button>\n' +
+E         '  <button class="quick" data-command="json"><span>⇩</span>JSON</button>\n' +
+E         '  <button class="quick" id="projectCenterBtn" title="Centrum projektów i szablonów"><span>▦</span>Centrum</button>\n' +
+E         '  <button class="quick" id="engineeringCenterBtn" title="Drzewo sceny, kontrola projektu i migawki"><span>⚙</span>Inżynieria</button>\n' +
+E         '  <button class="quick" id="inspectorBtn" title="Inspektor wybranego elementu (Ctrl+Shift+P)"><span>▤</span>Inspektor</button>\n' +
+E         '  <i></i>\n' +
+E         '  <button class="quick" id="undoBtn" title="Cofnij (Ctrl+Z)" disabled><span>↶</span>Cofnij</button>\n' +
+E         '  <button class="quick" id="redoBtn" title="Ponów (Ctrl+Y)" disabled><span>↷</span>Ponów</button>\n' +
+E         '  <button class="quick" id="restoreAutosaveBtn" title="Przywróć automatyczną kopię"><span>✱</span>Autosave</button>\n' +
+E         '  <i></i>\n' +
+E         '  <button class="quick" data-command="clean"><span>◫</span>Czysty model</button>\n' +
+E         '  <button class="quick" data-command="fit"><span>◉</span>Spasowanie</button>\n' +
+E         '  <button class="quick" data-command="exploded"><span>↗</span>Rozstrzelony</button>\n' +
+E         '  <i></i>\n' +
+E         '  <button class="quick accent" data-command="stl"><span>⬇</span>Eksport STL</button>\n' +
+E         '</div>\n' +
+E         '<div class="workspace-strip">\n' +
+E         '  <div class="workspace-tabs" role="tablist" aria-label="Obszary programu">\n' +
+E         '    <button type="button" class="workspace-tab active" data-workspace="all">Wszystko</button>\n' +
+E         '    <button type="button" class="workspace-tab" data-workspace="case">Obudowa</button>\n' +
+E         '    <button type="button" class="workspace-tab" data-workspace="construction">Konstrukcja</button>\n' +
+E         '    <button type="button" class="workspace-tab" data-workspace="panels">Panele</button>\n' +
+E         '    <button type="button" class="workspace-tab" data-workspace="electronics">Elektronika</button>\n' +
+E         '    <button type="button" class="workspace-tab" data-workspace="tft">Wyświetlacze</button>\n' +
+E         '<button type="button" class="workspace-tab" data-workspace="lidparts">LID / LiPo</button>\n' +
+E         '    <button type="button" class="workspace-tab" data-workspace="advanced" id="advancedGeometry">Zaawansowane</button>\n' +
+E         '    <button type="button" class="workspace-tab" data-workspace="preview">Podgląd</button>\n' +
+E         '    <button type="button" class="workspace-tab" data-workspace="export">Eksport</button>\n' +
+E         '  </div>\n' +
+E         '  <label class="parameter-search"><span>Znajdź ustawienie</span><input id="parameterSearch" type="search" autocomplete="off" placeholder="np. panel, PCB, wysokość…"><button type="button" id="clearParameterSearch" title="Wyczyść">×</button></label>\n' +
+E         '</div>\n' +
+E         '<main>\n' +
+E         '  <aside id="leftSidebar">\n' +
+E         '    <section data-group="project"><h2><span>Projekt</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+E         '      <label>Nazwa<input id="name" value="Nowy projekt"></label>\n' +
+E         '      <div class="buttons"><button id="newBtn">Nowy</button><button id="saveBtn">Zapisz</button><button id="downloadJsonBtn">Pobierz JSON</button></div>\n' +
+E         '      <label>Otwórz pełny projekt CaseLab<input id="jsonFile" type="file" accept=".json,.caselab.json"></label><p id="projectMode" class="hint">Tryb: nowy projekt WWW</p>\n' +
+E         '    </section>\n' +
+E         '    <section data-group="case"><h2><span>Obudowa</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+E         '      <div class="grid">\n' +
+E         '        <label>Szerokość W [mm]<input data-num id="case_w" value="70"></label>\n' +
+E         '        <label>Długość L [mm]<input data-num id="case_l" value="90"></label>\n' +
+E         '        <label>Wysokość H [mm]<input data-num id="case_h" value="30"></label>\n' +
+E         '        <label>Ścianki [mm]<input data-num id="wall" value="2"></label>\n' +
+E         '        <label>Ściana FRONT [mm]<input data-num id="wall_front" value="2"></label><label>Ściana BACK [mm]<input data-num id="wall_back" value="2"></label><label>Ściana LEFT [mm]<input data-num id="wall_left" value="2"></label><label>Ściana RIGHT [mm]<input data-num id="wall_right" value="2"></label><label>Dno [mm]<input data-num id="bottom" value="2"></label>\n' +
+E         '        <label>Dach LID [mm]<input data-num id="lid_th" value="2"></label>\n' +
+E         '        <label>Promień narożników [mm]<input data-num id="corner_r" value="4"></label>\n' +
+E         '      </div>\n' +
+E         '      <div id="dimensionUxToolbar" class="buttons dimension-ux-toolbar">\n' +
+E         '        <span id="dimensionStepHint" class="hint">Strzałki: krok pola · Shift: ×5 · Alt: ÷10 · Enter: zapisz · Esc: cofnij wpis</span>\n' +
+E         '        <button type="button" data-wall-preset="1.2" title="3 linie przy dyszy 0,4 mm">Ścianki 1,2</button>\n' +
+E         '        <button type="button" data-wall-preset="1.6" title="4 linie przy dyszy 0,4 mm">Ścianki 1,6</button>\n' +
+E         '        <button type="button" data-wall-preset="2.0" title="5 linii przy dyszy 0,4 mm">Ścianki 2,0</button>\n' +
+E         '        <button type="button" data-wall-preset="2.4" title="6 linii przy dyszy 0,4 mm">Ścianki 2,4</button>\n' +
+E         '      </div>\n' +
+E         '    </section>\n' +
+E         '    <section data-group="construction"><h2><span>Podział BODY / LID</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+E         '      <div class="grid">\n' +
+E         '        <label>Linia podziału Z [mm]<input data-num id="shell_split_z" value="18.3"></label>\n' +
+E         '        <label class="check"><input id="shell_joint_enabled" type="checkbox" checked> Pióro i rowek</label>\n' +
+E         '        <label>Wysokość pióra [mm]<input data-num id="shell_joint_h" value="2"></label>\n' +
+E         '        <label>Grubość pióra [mm]<input data-num id="shell_joint_th" value="1.2"></label>\n' +
+E         '        <label>Łączny luz połączenia X/Y [mm]<input data-num id="shell_joint_clearance" value="0.3"></label>\n' +
+E         '        <label class="check"><input id="shell_snap_enabled" type="checkbox" checked> Zatrzaski BODY/LID</label>\n' +
+E         '        <label>Średnica zatrzasku [mm]<input data-num id="shell_snap_d" value="1.6"></label>\n' +
+E         '        <label>Występ zatrzasku [mm]<input data-num id="shell_snap_projection" value="0.45"></label>\n' +
+E         '        <label>Luz zatrzasku [mm]<input data-num id="shell_snap_clearance" value="0.2"></label>\n' +
+E         '      </div>\n' +
+E         '    </section>\n' +
+E         '    <section data-group="advanced"><h2><span>Preset Catalog / Compound</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+E         '      <label>Szukaj presetu<input id="advancedPresetSearch" type="search" placeholder="FAN, USB, OLED, motyw…"></label>\n' +
+E         '      <label>Preset<select id="advancedPresetCatalog"></select></label>\n' +
+E         '      <div class="grid">\n' +
+E         '        <label>Ściana<select id="advancedPresetWall"><option value="front">FRONT</option><option value="back">BACK</option><option value="left">LEFT</option><option value="right">RIGHT</option><option value="lid">LID</option><option value="bottom">BOTTOM</option></select></label>\n' +
+E         '        <label>X [mm]<input data-num id="advancedPresetX" value="0"></label><label>Y [mm]<input data-num id="advancedPresetY" value="0"></label><label>Z [mm]<input data-num id="advancedPresetZ" value="20"></label>\n' +
+E         '      </div>\n' +
+E         '      <div class="buttons"><button type="button" id="advancedPresetApply">Dodaj preset</button><button type="button" id="advancedPresetFan40">FAN 40 — compound</button></div>\n' +
+E         '      <p id="advancedPresetInfo" class="hint">Katalog jest pobierany z tego samego PresetService co Desktop.</p>\n' +
+E         '    </section>\n' +
+E         '    <section data-group="advanced"><h2><span>Wallpaper / RIVETED Theme Kits</span><button type="button" class="section-toggle">▾</button></h2>\n' +
+E         '      <div class="grid">\n' +
+E         '        <label>Ściana<select id="wallpaperWall"><option value="lid">LID</option><option value="front">FRONT</option><option value="back">BACK</option><option value="left">LEFT</option><option value="right">RIGHT</option><option value="bottom">BOTTOM</option></select></label>\n' +
+E         '        <label>Wzór<select id="wallpaperPattern"><option>HEX MESH</option><option>DIAMOND PLATE</option><option>RIVETED METAL — FRAME HEAVY</option><option>RIVETED METAL — CRATE ARMOR</option></select></label>\n' +
+E         '        <label>Tryb<select id="wallpaperMode"><option value="recess">recess</option><option value="raised">raised</option><option value="cut">cut</option><option value="mixed">mixed</option></select></label>\n' +
+E         '        <label>Głębokość [mm]<input data-num id="wallpaperDepth" value="0.45"></label><label>Margines [mm]<input data-num id="wallpaperMargin" value="4"></label><label>Clearance [mm]<input data-num id="wallpaperClearance" value="1.5"></label>\n' +
+E         '        <label>Gęstość<select id="wallpaperDensity"><option>Rzadka</option><option selected>Średnia</option><option>Gęsta</option></select></label><label>Kąt [°]<input data-num id="wallpaperAngle" value="35"></label>\n' +
+E         '        <label>Rivet Ø [mm]<input data-num id="wallpaperRivetDiameter" value="2.6"></label><label>Rivet pitch [mm]<input data-num id="wallpaperRivetPitch" value="14"></label><label>Rivet profile<select id="wallpaperRivetProfile"><option>DOME</option><option>FLAT</option><option>COUNTERSUNK</option></select></label>\n' +
+E         '        <label>Rivet head H [mm]<input data-num id="wallpaperRivetHeadHeight" value="0.62"></label><label>Seam W [mm]<input data-num id="wallpaperSeamWidt'... 50069 more characters
+E       
+E           at Object.<anonymous> (/mnt/data/r8_3_work/CaseLab3D_Z160_R8_2_SMART_PLACEMENT/tools/test_r8_3_fast_preset_management_contract.js:25:8)
+E           at Module._compile (node:internal/modules/cjs/loader:1730:14)
+E           at Object..js (node:internal/modules/cjs/loader:1895:10)
+E           at Module.load (node:internal/modules/cjs/loader:1465:32)
+E           at Function._load (node:internal/modules/cjs/loader:1282:12)
+E           at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+E           at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+E           at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+E           at node:internal/main/run_main_module:36:49 {
+E         generatedMessage: true,
+E         code: 'ERR_ASSERTION',
+E         actual: '<!doctype html>\n' +
+E           '<html lang="pl">\n' +
+E           '<head>\n' +
+E           '  <meta charset="utf-8">\n' +
+E           '  <meta name="viewport" content="width=device-width,initial-scale=1">\n' +
+E           '  <title>CaseLab 3D Web Local — Z160 — jeden TFT + podzielone okno BODY/LID</title>\n' +
+E           '  <link rel="stylesheet" href="style.css?v=Z160">\n' +
+E           '</head>\n' +
+E           '<body>\n' +
+E           '<header class="app-titlebar"><div class="brand"><div class="app-icon">CL</div><div><h1>CaseLab 3D</h1><span id="buildVersion">Z160 — jeden TFT + podzielone okno BODY/LID</span></div></div><div id="status">Łączenie…</div></header>\n' +
+E           '<nav class="menubar" aria-label="Menu programu">\n' +
+E           '<button type="button" data-menu-action="file">Plik</button>\n' +
+E           '<button type="button" data-menu-action="project">Projekt</button>\n' +
+E           '<button type="button" data-menu-action="view">Widok</button>\n' +
+E           '<button type="button" data-menu-action="tools">Narzędzia</button>\n' +
+E           '<button type="button" data-menu-action="export">Eksport</button>\n' +
+E           '<button type="button" data-menu-action="help">Pomoc</button>\n' +
+E           '</nav>\n' +
+E           '<div id="menuPopup" class="menu-popup" hidden></div>\n' +
+E           '<div class="quickbar" aria-label="Pasek szybkich poleceń">\n' +
+E           '  <button class="quick primary" data-command="new"><span>+</span>Nowy</button>\n' +
+E           '  <button class="quick" data-command="save"><span>▣</span>Zapisz</button>\n' +
+E           '  <button class="quick" data-command="json"><span>⇩</span>JSON</button>\n' +
+E           '  <button class="quick" id="projectCenterBtn" title="Centrum projektów i szablonów"><span>▦</span>Centrum</button>\n' +
+E           '  <button class="quick" id="engineeringCenterBtn" title="Drzewo sceny, kontrola projektu i migawki"><span>⚙</span>Inżynieria</button>\n' +
+E           '  <button class="quick" id="inspectorBtn" title="Inspektor wybranego elementu (Ctrl+Shift+P)"><span>▤</span>Inspektor</button>\n' +
+E           '  <i></i>\n' +
+E           '  <button class="quick" id="undoBtn" title="Cofnij (Ctrl+Z)" disabled><span>↶</span>Cofnij</button>\n' +
+E           '  <button class="quick" id="redoBtn" title="Ponów (Ctrl+Y)" disabled><span>↷</span>Ponów</button>\n' +
+E           '  <button class="quick" id="restoreAutosaveBtn" title="Przywróć automatyczną kopię"><span>✱</span>Autosave</button>\n' +
+E           '  <i></i>\n' +
+E           '  <button class="quick" data-command="clean"><span>◫</span>Czysty model</button>\n' +
+E           '  <button class="quick" data-command="fit"><span>◉</span>Spasowanie</button>\n' +
+E           '  <button class="quick" data-command="exploded"><span>↗</span>Rozstrzelony</button>\n' +
+E           '  <i></i>\n' +
+E           '  <button class="quick accent" data-command="stl"><span>⬇</span>Eksport STL</button>\n' +
+E           '</div>\n' +
+E           '<div class="workspace-strip">\n' +
+E           '  <div class="workspace-tabs" role="tablist" aria-label="Obszary programu">\n' +
+E           '    <button type="button" class="workspace-tab active" data-workspace="all">Wszystko</button>\n' +
+E           '    <button type="button" class="workspace-tab" data-workspace="case">Obudowa</button>\n' +
+E           '    <button type="button" class="workspace-tab" data-workspace="construction">Konstrukcja</button>\n' +
+E           '    <button type="button" class="workspace-tab" data-workspace="panels">Panele</button>\n' +
+E           '    <button type="button" class="workspace-tab" data-workspace="electronics">Elektronika</button>\n' +
+E           '    <button type="button" class="workspace-tab" data-workspace="tft">Wyświetlacze</button>\n' +
+E           '<button type="button" class="workspace-tab" data-workspace="lidparts">LID / LiPo</button>\n' +
+E           '    <button type="button" class="workspace-tab" data-workspace="advanced" id="advancedGeometry">Zaawansowane</button>\n' +
+E           '    <button type="button" class="workspace-tab" data-workspace="preview">Podgląd</button>\n' +
+E           '    <button type="button" class="workspace-tab" data-workspace="export">Eksport</button>\n' +
+E           '  </div>\n' +
+E           '  <label class="parameter-search"><span>Znajdź ustawienie</span><input id="parameterSearch" type="search" autocomplete="off" placeholder="np. panel, PCB, wysokość…"><button type="button" id="clearParameterSearch" title="Wyczyść">×</button></label>\n' +
+E           '</div>\n' +
+E           '<main>\n' +
+E           '  <aside id="leftSidebar">\n' +
+E           '    <section data-group="project"><h2><span>Projekt</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+E           '      <label>Nazwa<input id="name" value="Nowy projekt"></label>\n' +
+E           '      <div class="buttons"><button id="newBtn">Nowy</button><button id="saveBtn">Zapisz</button><button id="downloadJsonBtn">Pobierz JSON</button></div>\n' +
+E           '      <label>Otwórz pełny projekt CaseLab<input id="jsonFile" type="file" accept=".json,.caselab.json"></label><p id="projectMode" class="hint">Tryb: nowy projekt WWW</p>\n' +
+E           '    </section>\n' +
+E           '    <section data-group="case"><h2><span>Obudowa</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+E           '      <div class="grid">\n' +
+E           '        <label>Szerokość W [mm]<input data-num id="case_w" value="70"></label>\n' +
+E           '        <label>Długość L [mm]<input data-num id="case_l" value="90"></label>\n' +
+E           '        <label>Wysokość H [mm]<input data-num id="case_h" value="30"></label>\n' +
+E           '        <label>Ścianki [mm]<input data-num id="wall" value="2"></label>\n' +
+E           '        <label>Ściana FRONT [mm]<input data-num id="wall_front" value="2"></label><label>Ściana BACK [mm]<input data-num id="wall_back" value="2"></label><label>Ściana LEFT [mm]<input data-num id="wall_left" value="2"></label><label>Ściana RIGHT [mm]<input data-num id="wall_right" value="2"></label><label>Dno [mm]<input data-num id="bottom" value="2"></label>\n' +
+E           '        <label>Dach LID [mm]<input data-num id="lid_th" value="2"></label>\n' +
+E           '        <label>Promień narożników [mm]<input data-num id="corner_r" value="4"></label>\n' +
+E           '      </div>\n' +
+E           '      <div id="dimensionUxToolbar" class="buttons dimension-ux-toolbar">\n' +
+E           '        <span id="dimensionStepHint" class="hint">Strzałki: krok pola · Shift: ×5 · Alt: ÷10 · Enter: zapisz · Esc: cofnij wpis</span>\n' +
+E           '        <button type="button" data-wall-preset="1.2" title="3 linie przy dyszy 0,4 mm">Ścianki 1,2</button>\n' +
+E           '        <button type="button" data-wall-preset="1.6" title="4 linie przy dyszy 0,4 mm">Ścianki 1,6</button>\n' +
+E           '        <button type="button" data-wall-preset="2.0" title="5 linii przy dyszy 0,4 mm">Ścianki 2,0</button>\n' +
+E           '        <button type="button" data-wall-preset="2.4" title="6 linii przy dyszy 0,4 mm">Ścianki 2,4</button>\n' +
+E           '      </div>\n' +
+E           '    </section>\n' +
+E           '    <section data-group="construction"><h2><span>Podział BODY / LID</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+E           '      <div class="grid">\n' +
+E           '        <label>Linia podziału Z [mm]<input data-num id="shell_split_z" value="18.3"></label>\n' +
+E           '        <label class="check"><input id="shell_joint_enabled" type="checkbox" checked> Pióro i rowek</label>\n' +
+E           '        <label>Wysokość pióra [mm]<input data-num id="shell_joint_h" value="2"></label>\n' +
+E           '        <label>Grubość pióra [mm]<input data-num id="shell_joint_th" value="1.2"></label>\n' +
+E           '        <label>Łączny luz połączenia X/Y [mm]<input data-num id="shell_joint_clearance" value="0.3"></label>\n' +
+E           '        <label class="check"><input id="shell_snap_enabled" type="checkbox" checked> Zatrzaski BODY/LID</label>\n' +
+E           '        <label>Średnica zatrzasku [mm]<input data-num id="shell_snap_d" value="1.6"></label>\n' +
+E           '        <label>Występ zatrzasku [mm]<input data-num id="shell_snap_projection" value="0.45"></label>\n' +
+E           '        <label>Luz zatrzasku [mm]<input data-num id="shell_snap_clearance" value="0.2"></label>\n' +
+E           '      </div>\n' +
+E           '    </section>\n' +
+E           '    <section data-group="advanced"><h2><span>Preset Catalog / Compound</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+E           '      <label>Szukaj presetu<input id="advancedPresetSearch" type="search" placeholder="FAN, USB, OLED, motyw…"></label>\n' +
+E           '      <label>Preset<select id="advancedPresetCatalog"></select></label>\n' +
+E           '      <div class="grid">\n' +
+E           '        <label>Ściana<select id="advancedPresetWall"><option value="front">FRONT</option><option value="back">BACK</option><option value="left">LEFT</option><option value="right">RIGHT</option><option value="lid">LID</option><option value="bottom">BOTTOM</option></select></label>\n' +
+E           '        <label>X [mm]<input data-num id="advancedPresetX" value="0"></label><label>Y [mm]<input data-num id="advancedPresetY" value="0"></label><label>Z [mm]<input data-num id="advancedPresetZ" value="20"></label>\n' +
+E           '      </div>\n' +
+E           '      <div class="buttons"><button type="button" id="advancedPresetApply">Dodaj preset</button><button type="button" id="advancedPresetFan40">FAN 40 — compound</button></div>\n' +
+E           '      <p id="advancedPresetInfo" class="hint">Katalog jest pobierany z tego samego PresetService co Desktop.</p>\n' +
+E           '    </section>\n' +
+E           '    <section data-group="advanced"><h2><span>Wallpaper / RIVETED Theme Kits</span><button type="button" class="section-toggle">▾</button></h2>\n' +
+E           '      <div class="grid">\n' +
+E           '        <label>Ściana<select id="wallpaperWall"><option value="lid">LID</option><option value="front">FRONT</option><option value="back">BACK</option><option value="left">LEFT</option><option value="right">RIGHT</option><option value="bottom">BOTTOM</option></select></label>\n' +
+E           '        <label>Wzór<select id="wallpaperPattern"><option>HEX MESH</option><option>DIAMOND PLATE</option><option>RIVETED METAL — FRAME HEAVY</option><option>RIVETED METAL — CRATE ARMOR</option></select></label>\n' +
+E           '        <label>Tryb<select id="wallpaperMode"><option value="recess">recess</option><option value="raised">raised</option><option value="cut">cut</option><option value="mixed">mixed</option></select></label>\n' +
+E           '        <label>Głębokość [mm]<input data-num id="wallpaperDepth" value="0.45"></label><label>Margines [mm]<input data-num id="wallpaperMargin" value="4"></label><label>Clearance [mm]<input data-num id="wallpaperClearance" value="1.5"></label>\n' +
+E           '        <label>Gęstość<select id="wallpaperDensity"><option>Rzadka</option><option selected>Średnia</option><option>Gęsta</option></select></label><label>Kąt [°]<input data-num id="wallpaperAngle" value="35"></label>\n' +
+E           '        <label>Rivet Ø [mm]<input data-num id="wallpaperRivetDiameter" value="2.6"></label><label>Rivet pitch [mm]<input data-num id="wallpaperRivetPitch" value="14"></label><label>Rivet profile<select id="wallpaperRivetProfile"><option>DOME</option><option>FLAT</option><option>COUNTERSUNK</option></select></label>\n' +
+E           '        <label>Rivet head H [mm]<input data-num id="wallpaperRivetHeadHeight" value="0.62"></label><label>Seam W [mm]<input data-num id="wallpaperSeamWidt'... 50069 more characters,
+E         expected: /id="fastPresetPanel"/,
+E         operator: 'match'
+E       }
+E       
+E       Node.js v22.16.0
+
+tools/test_r8_3_fast_preset_management_contract.py:154: AssertionError
+_ R83FastPresetManagementContract.test_user_preset_save_validation_and_project_catalog_roundtrip _
+
+self = <test_r8_3_fast_preset_management_contract.R83FastPresetManagementContract testMethod=test_user_preset_save_validation_and_project_catalog_roundtrip>
+
+    def test_user_preset_save_validation_and_project_catalog_roundtrip(self) -> None:
+        project = sample_project()
+>       saved = self.api.dispatch_command({
+            "project": project,
+            "command": "preset.user_save",
+            "payload": {
+                "key": "my_service_port",
+                "definition": {
+                    "name": "Mój port serwisowy",
+                    "type": "rounded",
+                    "w": 18.0,
+                    "h": 8.0,
+                    "radius": 1.5,
+                    "category": "USER",
+                    "recommended_walls": ["front", "back"],
+                    "default_snap": "center",
+                },
+            },
+            "source": "r8.3-contract",
+        })["result"]
+
+tools/test_r8_3_fast_preset_management_contract.py:68: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+caselab_core/shared_api.py:172: in dispatch_command
+    result = dispatcher.execute(CommandEnvelope(command=command, payload=payload, source=source))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <caselab_core.command_dispatcher.ProjectCommandDispatcher object at 0x7fe2f677ed50>
+envelope = CommandEnvelope(command='preset.user_save', payload={'key': 'my_service_port', 'definition': {'name': 'Mój port serwis...': 1.5, 'category': 'USER', 'recommended_walls': ['front', 'back'], 'default_snap': 'center'}}, source='r8.3-contract')
+
+    def execute(self, envelope: CommandEnvelope) -> CommandResult:
+        if not isinstance(envelope, CommandEnvelope):
+            raise TypeError("execute() wymaga CommandEnvelope")
+        name = str(envelope.command)
+        if name not in command_names():
+>           raise KeyError(f"Nieznana komenda Shared Command Contract: {name}")
+E           KeyError: 'Nieznana komenda Shared Command Contract: preset.user_save'
+
+caselab_core/command_dispatcher.py:136: KeyError
+=========================== short test summary info ============================
+FAILED tools/test_r8_3_fast_preset_management_contract.py::R83FastPresetManagementContract::test_compound_fan_preset_is_one_transaction_with_single_instance_identity - KeyError: 'Nieznana komenda Shared Command Contract: preset.fast_apply'
+FAILED tools/test_r8_3_fast_preset_management_contract.py::R83FastPresetManagementContract::test_fast_apply_uses_placement_engine_and_undo_redo_is_atomic - KeyError: 'Nieznana komenda Shared Command Contract: preset.fast_apply'
+FAILED tools/test_r8_3_fast_preset_management_contract.py::R83FastPresetManagementContract::test_fast_catalog_exposes_canonical_connector_display_and_ventilation_presets - ValueError: Nieznana operacja wspólnego API: fast_preset_catalog
+FAILED tools/test_r8_3_fast_preset_management_contract.py::R83FastPresetManagementContract::test_node_fast_preset_panel_contract - AssertionError: 0 != 1 : node:assert:801
+    throw err;
+    ^
+
+AssertionError [ERR_ASSERTION]: The input did not match the regular expression /id="fastPresetPanel"/. Input:
+
+'<!doctype html>\n' +
+  '<html lang="pl">\n' +
+  '<head>\n' +
+  '  <meta charset="utf-8">\n' +
+  '  <meta name="viewport" content="width=device-width,initial-scale=1">\n' +
+  '  <title>CaseLab 3D Web Local — Z160 — jeden TFT + podzielone okno BODY/LID</title>\n' +
+  '  <link rel="stylesheet" href="style.css?v=Z160">\n' +
+  '</head>\n' +
+  '<body>\n' +
+  '<header class="app-titlebar"><div class="brand"><div class="app-icon">CL</div><div><h1>CaseLab 3D</h1><span id="buildVersion">Z160 — jeden TFT + podzielone okno BODY/LID</span></div></div><div id="status">Łączenie…</div></header>\n' +
+  '<nav class="menubar" aria-label="Menu programu">\n' +
+  '<button type="button" data-menu-action="file">Plik</button>\n' +
+  '<button type="button" data-menu-action="project">Projekt</button>\n' +
+  '<button type="button" data-menu-action="view">Widok</button>\n' +
+  '<button type="button" data-menu-action="tools">Narzędzia</button>\n' +
+  '<button type="button" data-menu-action="export">Eksport</button>\n' +
+  '<button type="button" data-menu-action="help">Pomoc</button>\n' +
+  '</nav>\n' +
+  '<div id="menuPopup" class="menu-popup" hidden></div>\n' +
+  '<div class="quickbar" aria-label="Pasek szybkich poleceń">\n' +
+  '  <button class="quick primary" data-command="new"><span>+</span>Nowy</button>\n' +
+  '  <button class="quick" data-command="save"><span>▣</span>Zapisz</button>\n' +
+  '  <button class="quick" data-command="json"><span>⇩</span>JSON</button>\n' +
+  '  <button class="quick" id="projectCenterBtn" title="Centrum projektów i szablonów"><span>▦</span>Centrum</button>\n' +
+  '  <button class="quick" id="engineeringCenterBtn" title="Drzewo sceny, kontrola projektu i migawki"><span>⚙</span>Inżynieria</button>\n' +
+  '  <button class="quick" id="inspectorBtn" title="Inspektor wybranego elementu (Ctrl+Shift+P)"><span>▤</span>Inspektor</button>\n' +
+  '  <i></i>\n' +
+  '  <button class="quick" id="undoBtn" title="Cofnij (Ctrl+Z)" disabled><span>↶</span>Cofnij</button>\n' +
+  '  <button class="quick" id="redoBtn" title="Ponów (Ctrl+Y)" disabled><span>↷</span>Ponów</button>\n' +
+  '  <button class="quick" id="restoreAutosaveBtn" title="Przywróć automatyczną kopię"><span>✱</span>Autosave</button>\n' +
+  '  <i></i>\n' +
+  '  <button class="quick" data-command="clean"><span>◫</span>Czysty model</button>\n' +
+  '  <button class="quick" data-command="fit"><span>◉</span>Spasowanie</button>\n' +
+  '  <button class="quick" data-command="exploded"><span>↗</span>Rozstrzelony</button>\n' +
+  '  <i></i>\n' +
+  '  <button class="quick accent" data-command="stl"><span>⬇</span>Eksport STL</button>\n' +
+  '</div>\n' +
+  '<div class="workspace-strip">\n' +
+  '  <div class="workspace-tabs" role="tablist" aria-label="Obszary programu">\n' +
+  '    <button type="button" class="workspace-tab active" data-workspace="all">Wszystko</button>\n' +
+  '    <button type="button" class="workspace-tab" data-workspace="case">Obudowa</button>\n' +
+  '    <button type="button" class="workspace-tab" data-workspace="construction">Konstrukcja</button>\n' +
+  '    <button type="button" class="workspace-tab" data-workspace="panels">Panele</button>\n' +
+  '    <button type="button" class="workspace-tab" data-workspace="electronics">Elektronika</button>\n' +
+  '    <button type="button" class="workspace-tab" data-workspace="tft">Wyświetlacze</button>\n' +
+  '<button type="button" class="workspace-tab" data-workspace="lidparts">LID / LiPo</button>\n' +
+  '    <button type="button" class="workspace-tab" data-workspace="advanced" id="advancedGeometry">Zaawansowane</button>\n' +
+  '    <button type="button" class="workspace-tab" data-workspace="preview">Podgląd</button>\n' +
+  '    <button type="button" class="workspace-tab" data-workspace="export">Eksport</button>\n' +
+  '  </div>\n' +
+  '  <label class="parameter-search"><span>Znajdź ustawienie</span><input id="parameterSearch" type="search" autocomplete="off" placeholder="np. panel, PCB, wysokość…"><button type="button" id="clearParameterSearch" title="Wyczyść">×</button></label>\n' +
+  '</div>\n' +
+  '<main>\n' +
+  '  <aside id="leftSidebar">\n' +
+  '    <section data-group="project"><h2><span>Projekt</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+  '      <label>Nazwa<input id="name" value="Nowy projekt"></label>\n' +
+  '      <div class="buttons"><button id="newBtn">Nowy</button><button id="saveBtn">Zapisz</button><button id="downloadJsonBtn">Pobierz JSON</button></div>\n' +
+  '      <label>Otwórz pełny projekt CaseLab<input id="jsonFile" type="file" accept=".json,.caselab.json"></label><p id="projectMode" class="hint">Tryb: nowy projekt WWW</p>\n' +
+  '    </section>\n' +
+  '    <section data-group="case"><h2><span>Obudowa</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+  '      <div class="grid">\n' +
+  '        <label>Szerokość W [mm]<input data-num id="case_w" value="70"></label>\n' +
+  '        <label>Długość L [mm]<input data-num id="case_l" value="90"></label>\n' +
+  '        <label>Wysokość H [mm]<input data-num id="case_h" value="30"></label>\n' +
+  '        <label>Ścianki [mm]<input data-num id="wall" value="2"></label>\n' +
+  '        <label>Ściana FRONT [mm]<input data-num id="wall_front" value="2"></label><label>Ściana BACK [mm]<input data-num id="wall_back" value="2"></label><label>Ściana LEFT [mm]<input data-num id="wall_left" value="2"></label><label>Ściana RIGHT [mm]<input data-num id="wall_right" value="2"></label><label>Dno [mm]<input data-num id="bottom" value="2"></label>\n' +
+  '        <label>Dach LID [mm]<input data-num id="lid_th" value="2"></label>\n' +
+  '        <label>Promień narożników [mm]<input data-num id="corner_r" value="4"></label>\n' +
+  '      </div>\n' +
+  '      <div id="dimensionUxToolbar" class="buttons dimension-ux-toolbar">\n' +
+  '        <span id="dimensionStepHint" class="hint">Strzałki: krok pola · Shift: ×5 · Alt: ÷10 · Enter: zapisz · Esc: cofnij wpis</span>\n' +
+  '        <button type="button" data-wall-preset="1.2" title="3 linie przy dyszy 0,4 mm">Ścianki 1,2</button>\n' +
+  '        <button type="button" data-wall-preset="1.6" title="4 linie przy dyszy 0,4 mm">Ścianki 1,6</button>\n' +
+  '        <button type="button" data-wall-preset="2.0" title="5 linii przy dyszy 0,4 mm">Ścianki 2,0</button>\n' +
+  '        <button type="button" data-wall-preset="2.4" title="6 linii przy dyszy 0,4 mm">Ścianki 2,4</button>\n' +
+  '      </div>\n' +
+  '    </section>\n' +
+  '    <section data-group="construction"><h2><span>Podział BODY / LID</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+  '      <div class="grid">\n' +
+  '        <label>Linia podziału Z [mm]<input data-num id="shell_split_z" value="18.3"></label>\n' +
+  '        <label class="check"><input id="shell_joint_enabled" type="checkbox" checked> Pióro i rowek</label>\n' +
+  '        <label>Wysokość pióra [mm]<input data-num id="shell_joint_h" value="2"></label>\n' +
+  '        <label>Grubość pióra [mm]<input data-num id="shell_joint_th" value="1.2"></label>\n' +
+  '        <label>Łączny luz połączenia X/Y [mm]<input data-num id="shell_joint_clearance" value="0.3"></label>\n' +
+  '        <label class="check"><input id="shell_snap_enabled" type="checkbox" checked> Zatrzaski BODY/LID</label>\n' +
+  '        <label>Średnica zatrzasku [mm]<input data-num id="shell_snap_d" value="1.6"></label>\n' +
+  '        <label>Występ zatrzasku [mm]<input data-num id="shell_snap_projection" value="0.45"></label>\n' +
+  '        <label>Luz zatrzasku [mm]<input data-num id="shell_snap_clearance" value="0.2"></label>\n' +
+  '      </div>\n' +
+  '    </section>\n' +
+  '    <section data-group="advanced"><h2><span>Preset Catalog / Compound</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+  '      <label>Szukaj presetu<input id="advancedPresetSearch" type="search" placeholder="FAN, USB, OLED, motyw…"></label>\n' +
+  '      <label>Preset<select id="advancedPresetCatalog"></select></label>\n' +
+  '      <div class="grid">\n' +
+  '        <label>Ściana<select id="advancedPresetWall"><option value="front">FRONT</option><option value="back">BACK</option><option value="left">LEFT</option><option value="right">RIGHT</option><option value="lid">LID</option><option value="bottom">BOTTOM</option></select></label>\n' +
+  '        <label>X [mm]<input data-num id="advancedPresetX" value="0"></label><label>Y [mm]<input data-num id="advancedPresetY" value="0"></label><label>Z [mm]<input data-num id="advancedPresetZ" value="20"></label>\n' +
+  '      </div>\n' +
+  '      <div class="buttons"><button type="button" id="advancedPresetApply">Dodaj preset</button><button type="button" id="advancedPresetFan40">FAN 40 — compound</button></div>\n' +
+  '      <p id="advancedPresetInfo" class="hint">Katalog jest pobierany z tego samego PresetService co Desktop.</p>\n' +
+  '    </section>\n' +
+  '    <section data-group="advanced"><h2><span>Wallpaper / RIVETED Theme Kits</span><button type="button" class="section-toggle">▾</button></h2>\n' +
+  '      <div class="grid">\n' +
+  '        <label>Ściana<select id="wallpaperWall"><option value="lid">LID</option><option value="front">FRONT</option><option value="back">BACK</option><option value="left">LEFT</option><option value="right">RIGHT</option><option value="bottom">BOTTOM</option></select></label>\n' +
+  '        <label>Wzór<select id="wallpaperPattern"><option>HEX MESH</option><option>DIAMOND PLATE</option><option>RIVETED METAL — FRAME HEAVY</option><option>RIVETED METAL — CRATE ARMOR</option></select></label>\n' +
+  '        <label>Tryb<select id="wallpaperMode"><option value="recess">recess</option><option value="raised">raised</option><option value="cut">cut</option><option value="mixed">mixed</option></select></label>\n' +
+  '        <label>Głębokość [mm]<input data-num id="wallpaperDepth" value="0.45"></label><label>Margines [mm]<input data-num id="wallpaperMargin" value="4"></label><label>Clearance [mm]<input data-num id="wallpaperClearance" value="1.5"></label>\n' +
+  '        <label>Gęstość<select id="wallpaperDensity"><option>Rzadka</option><option selected>Średnia</option><option>Gęsta</option></select></label><label>Kąt [°]<input data-num id="wallpaperAngle" value="35"></label>\n' +
+  '        <label>Rivet Ø [mm]<input data-num id="wallpaperRivetDiameter" value="2.6"></label><label>Rivet pitch [mm]<input data-num id="wallpaperRivetPitch" value="14"></label><label>Rivet profile<select id="wallpaperRivetProfile"><option>DOME</option><option>FLAT</option><option>COUNTERSUNK</option></select></label>\n' +
+  '        <label>Rivet head H [mm]<input data-num id="wallpaperRivetHeadHeight" value="0.62"></label><label>Seam W [mm]<input data-num id="wallpaperSeamWidt'... 50069 more characters
+
+    at Object.<anonymous> (/mnt/data/r8_3_work/CaseLab3D_Z160_R8_2_SMART_PLACEMENT/tools/test_r8_3_fast_preset_management_contract.js:25:8)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '<!doctype html>\n' +
+    '<html lang="pl">\n' +
+    '<head>\n' +
+    '  <meta charset="utf-8">\n' +
+    '  <meta name="viewport" content="width=device-width,initial-scale=1">\n' +
+    '  <title>CaseLab 3D Web Local — Z160 — jeden TFT + podzielone okno BODY/LID</title>\n' +
+    '  <link rel="stylesheet" href="style.css?v=Z160">\n' +
+    '</head>\n' +
+    '<body>\n' +
+    '<header class="app-titlebar"><div class="brand"><div class="app-icon">CL</div><div><h1>CaseLab 3D</h1><span id="buildVersion">Z160 — jeden TFT + podzielone okno BODY/LID</span></div></div><div id="status">Łączenie…</div></header>\n' +
+    '<nav class="menubar" aria-label="Menu programu">\n' +
+    '<button type="button" data-menu-action="file">Plik</button>\n' +
+    '<button type="button" data-menu-action="project">Projekt</button>\n' +
+    '<button type="button" data-menu-action="view">Widok</button>\n' +
+    '<button type="button" data-menu-action="tools">Narzędzia</button>\n' +
+    '<button type="button" data-menu-action="export">Eksport</button>\n' +
+    '<button type="button" data-menu-action="help">Pomoc</button>\n' +
+    '</nav>\n' +
+    '<div id="menuPopup" class="menu-popup" hidden></div>\n' +
+    '<div class="quickbar" aria-label="Pasek szybkich poleceń">\n' +
+    '  <button class="quick primary" data-command="new"><span>+</span>Nowy</button>\n' +
+    '  <button class="quick" data-command="save"><span>▣</span>Zapisz</button>\n' +
+    '  <button class="quick" data-command="json"><span>⇩</span>JSON</button>\n' +
+    '  <button class="quick" id="projectCenterBtn" title="Centrum projektów i szablonów"><span>▦</span>Centrum</button>\n' +
+    '  <button class="quick" id="engineeringCenterBtn" title="Drzewo sceny, kontrola projektu i migawki"><span>⚙</span>Inżynieria</button>\n' +
+    '  <button class="quick" id="inspectorBtn" title="Inspektor wybranego elementu (Ctrl+Shift+P)"><span>▤</span>Inspektor</button>\n' +
+    '  <i></i>\n' +
+    '  <button class="quick" id="undoBtn" title="Cofnij (Ctrl+Z)" disabled><span>↶</span>Cofnij</button>\n' +
+    '  <button class="quick" id="redoBtn" title="Ponów (Ctrl+Y)" disabled><span>↷</span>Ponów</button>\n' +
+    '  <button class="quick" id="restoreAutosaveBtn" title="Przywróć automatyczną kopię"><span>✱</span>Autosave</button>\n' +
+    '  <i></i>\n' +
+    '  <button class="quick" data-command="clean"><span>◫</span>Czysty model</button>\n' +
+    '  <button class="quick" data-command="fit"><span>◉</span>Spasowanie</button>\n' +
+    '  <button class="quick" data-command="exploded"><span>↗</span>Rozstrzelony</button>\n' +
+    '  <i></i>\n' +
+    '  <button class="quick accent" data-command="stl"><span>⬇</span>Eksport STL</button>\n' +
+    '</div>\n' +
+    '<div class="workspace-strip">\n' +
+    '  <div class="workspace-tabs" role="tablist" aria-label="Obszary programu">\n' +
+    '    <button type="button" class="workspace-tab active" data-workspace="all">Wszystko</button>\n' +
+    '    <button type="button" class="workspace-tab" data-workspace="case">Obudowa</button>\n' +
+    '    <button type="button" class="workspace-tab" data-workspace="construction">Konstrukcja</button>\n' +
+    '    <button type="button" class="workspace-tab" data-workspace="panels">Panele</button>\n' +
+    '    <button type="button" class="workspace-tab" data-workspace="electronics">Elektronika</button>\n' +
+    '    <button type="button" class="workspace-tab" data-workspace="tft">Wyświetlacze</button>\n' +
+    '<button type="button" class="workspace-tab" data-workspace="lidparts">LID / LiPo</button>\n' +
+    '    <button type="button" class="workspace-tab" data-workspace="advanced" id="advancedGeometry">Zaawansowane</button>\n' +
+    '    <button type="button" class="workspace-tab" data-workspace="preview">Podgląd</button>\n' +
+    '    <button type="button" class="workspace-tab" data-workspace="export">Eksport</button>\n' +
+    '  </div>\n' +
+    '  <label class="parameter-search"><span>Znajdź ustawienie</span><input id="parameterSearch" type="search" autocomplete="off" placeholder="np. panel, PCB, wysokość…"><button type="button" id="clearParameterSearch" title="Wyczyść">×</button></label>\n' +
+    '</div>\n' +
+    '<main>\n' +
+    '  <aside id="leftSidebar">\n' +
+    '    <section data-group="project"><h2><span>Projekt</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+    '      <label>Nazwa<input id="name" value="Nowy projekt"></label>\n' +
+    '      <div class="buttons"><button id="newBtn">Nowy</button><button id="saveBtn">Zapisz</button><button id="downloadJsonBtn">Pobierz JSON</button></div>\n' +
+    '      <label>Otwórz pełny projekt CaseLab<input id="jsonFile" type="file" accept=".json,.caselab.json"></label><p id="projectMode" class="hint">Tryb: nowy projekt WWW</p>\n' +
+    '    </section>\n' +
+    '    <section data-group="case"><h2><span>Obudowa</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+    '      <div class="grid">\n' +
+    '        <label>Szerokość W [mm]<input data-num id="case_w" value="70"></label>\n' +
+    '        <label>Długość L [mm]<input data-num id="case_l" value="90"></label>\n' +
+    '        <label>Wysokość H [mm]<input data-num id="case_h" value="30"></label>\n' +
+    '        <label>Ścianki [mm]<input data-num id="wall" value="2"></label>\n' +
+    '        <label>Ściana FRONT [mm]<input data-num id="wall_front" value="2"></label><label>Ściana BACK [mm]<input data-num id="wall_back" value="2"></label><label>Ściana LEFT [mm]<input data-num id="wall_left" value="2"></label><label>Ściana RIGHT [mm]<input data-num id="wall_right" value="2"></label><label>Dno [mm]<input data-num id="bottom" value="2"></label>\n' +
+    '        <label>Dach LID [mm]<input data-num id="lid_th" value="2"></label>\n' +
+    '        <label>Promień narożników [mm]<input data-num id="corner_r" value="4"></label>\n' +
+    '      </div>\n' +
+    '      <div id="dimensionUxToolbar" class="buttons dimension-ux-toolbar">\n' +
+    '        <span id="dimensionStepHint" class="hint">Strzałki: krok pola · Shift: ×5 · Alt: ÷10 · Enter: zapisz · Esc: cofnij wpis</span>\n' +
+    '        <button type="button" data-wall-preset="1.2" title="3 linie przy dyszy 0,4 mm">Ścianki 1,2</button>\n' +
+    '        <button type="button" data-wall-preset="1.6" title="4 linie przy dyszy 0,4 mm">Ścianki 1,6</button>\n' +
+    '        <button type="button" data-wall-preset="2.0" title="5 linii przy dyszy 0,4 mm">Ścianki 2,0</button>\n' +
+    '        <button type="button" data-wall-preset="2.4" title="6 linii przy dyszy 0,4 mm">Ścianki 2,4</button>\n' +
+    '      </div>\n' +
+    '    </section>\n' +
+    '    <section data-group="construction"><h2><span>Podział BODY / LID</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+    '      <div class="grid">\n' +
+    '        <label>Linia podziału Z [mm]<input data-num id="shell_split_z" value="18.3"></label>\n' +
+    '        <label class="check"><input id="shell_joint_enabled" type="checkbox" checked> Pióro i rowek</label>\n' +
+    '        <label>Wysokość pióra [mm]<input data-num id="shell_joint_h" value="2"></label>\n' +
+    '        <label>Grubość pióra [mm]<input data-num id="shell_joint_th" value="1.2"></label>\n' +
+    '        <label>Łączny luz połączenia X/Y [mm]<input data-num id="shell_joint_clearance" value="0.3"></label>\n' +
+    '        <label class="check"><input id="shell_snap_enabled" type="checkbox" checked> Zatrzaski BODY/LID</label>\n' +
+    '        <label>Średnica zatrzasku [mm]<input data-num id="shell_snap_d" value="1.6"></label>\n' +
+    '        <label>Występ zatrzasku [mm]<input data-num id="shell_snap_projection" value="0.45"></label>\n' +
+    '        <label>Luz zatrzasku [mm]<input data-num id="shell_snap_clearance" value="0.2"></label>\n' +
+    '      </div>\n' +
+    '    </section>\n' +
+    '    <section data-group="advanced"><h2><span>Preset Catalog / Compound</span><button type="button" class="section-toggle" aria-label="Zwiń sekcję">▾</button></h2>\n' +
+    '      <label>Szukaj presetu<input id="advancedPresetSearch" type="search" placeholder="FAN, USB, OLED, motyw…"></label>\n' +
+    '      <label>Preset<select id="advancedPresetCatalog"></select></label>\n' +
+    '      <div class="grid">\n' +
+    '        <label>Ściana<select id="advancedPresetWall"><option value="front">FRONT</option><option value="back">BACK</option><option value="left">LEFT</option><option value="right">RIGHT</option><option value="lid">LID</option><option value="bottom">BOTTOM</option></select></label>\n' +
+    '        <label>X [mm]<input data-num id="advancedPresetX" value="0"></label><label>Y [mm]<input data-num id="advancedPresetY" value="0"></label><label>Z [mm]<input data-num id="advancedPresetZ" value="20"></label>\n' +
+    '      </div>\n' +
+    '      <div class="buttons"><button type="button" id="advancedPresetApply">Dodaj preset</button><button type="button" id="advancedPresetFan40">FAN 40 — compound</button></div>\n' +
+    '      <p id="advancedPresetInfo" class="hint">Katalog jest pobierany z tego samego PresetService co Desktop.</p>\n' +
+    '    </section>\n' +
+    '    <section data-group="advanced"><h2><span>Wallpaper / RIVETED Theme Kits</span><button type="button" class="section-toggle">▾</button></h2>\n' +
+    '      <div class="grid">\n' +
+    '        <label>Ściana<select id="wallpaperWall"><option value="lid">LID</option><option value="front">FRONT</option><option value="back">BACK</option><option value="left">LEFT</option><option value="right">RIGHT</option><option value="bottom">BOTTOM</option></select></label>\n' +
+    '        <label>Wzór<select id="wallpaperPattern"><option>HEX MESH</option><option>DIAMOND PLATE</option><option>RIVETED METAL — FRAME HEAVY</option><option>RIVETED METAL — CRATE ARMOR</option></select></label>\n' +
+    '        <label>Tryb<select id="wallpaperMode"><option value="recess">recess</option><option value="raised">raised</option><option value="cut">cut</option><option value="mixed">mixed</option></select></label>\n' +
+    '        <label>Głębokość [mm]<input data-num id="wallpaperDepth" value="0.45"></label><label>Margines [mm]<input data-num id="wallpaperMargin" value="4"></label><label>Clearance [mm]<input data-num id="wallpaperClearance" value="1.5"></label>\n' +
+    '        <label>Gęstość<select id="wallpaperDensity"><option>Rzadka</option><option selected>Średnia</option><option>Gęsta</option></select></label><label>Kąt [°]<input data-num id="wallpaperAngle" value="35"></label>\n' +
+    '        <label>Rivet Ø [mm]<input data-num id="wallpaperRivetDiameter" value="2.6"></label><label>Rivet pitch [mm]<input data-num id="wallpaperRivetPitch" value="14"></label><label>Rivet profile<select id="wallpaperRivetProfile"><option>DOME</option><option>FLAT</option><option>COUNTERSUNK</option></select></label>\n' +
+    '        <label>Rivet head H [mm]<input data-num id="wallpaperRivetHeadHeight" value="0.62"></label><label>Seam W [mm]<input data-num id="wallpaperSeamWidt'... 50069 more characters,
+  expected: /id="fastPresetPanel"/,
+  operator: 'match'
+}
+
+Node.js v22.16.0
+FAILED tools/test_r8_3_fast_preset_management_contract.py::R83FastPresetManagementContract::test_user_preset_save_validation_and_project_catalog_roundtrip - KeyError: 'Nieznana komenda Shared Command Contract: preset.user_save'
+5 failed in 0.30s

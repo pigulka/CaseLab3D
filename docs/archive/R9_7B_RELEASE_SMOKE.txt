@@ -1,0 +1,445 @@
+CaseLab3D Z160 — ONE TFT + SPLIT BODY/LID WINDOW PREVIEW — test wydania
+OK   wersja Z160
+OK   launcher Z160
+OK   plik istnieje: URUCHOM_CASELAB.bat
+OK   URUCHOM_CASELAB.bat: wskazuje launcher Z160
+OK   URUCHOM_CASELAB.bat: brak starego launchera Z69
+OK   plik istnieje: URUCHOM_CASELAB_DIAGNOSTYKA.bat
+OK   URUCHOM_CASELAB_DIAGNOSTYKA.bat: wskazuje launcher Z160
+OK   URUCHOM_CASELAB_DIAGNOSTYKA.bat: brak starego launchera Z69
+OK   plik istnieje: BUILD_CASELAB3D_EXE.bat
+OK   BUILD_CASELAB3D_EXE.bat: wskazuje launcher Z160
+OK   BUILD_CASELAB3D_EXE.bat: brak starego launchera Z69
+OK   plik istnieje: TESTUJ_CASELAB.bat
+OK   TESTUJ_CASELAB.bat: etykieta Z160
+OK   plik istnieje: START_CASELAB_WEB.bat
+OK   START_CASELAB_WEB.bat: build Z160
+OK   skladnia kluczowych modulow
+OK   plik istnieje: BUILD_CASELAB3D_EXE.bat
+OK   EXE pakuje reference_geometry
+OK   plik istnieje: BUILD_CASELAB3D_EXE.bat
+OK   EXE ma aktualna nazwe CaseLab3D_Z160
+OK   plik istnieje: caselab3d_config.json
+OK   Z120 konfiguracja semantycznie wskazuje lokalny katalog output
+OK   Z120 wzgledny output trafia obok programu, nie do caselab_runtime
+OK   plik istnieje: caselab_runtime/app_bootstrap_workspace.py
+OK   plik istnieje: caselab_ui/tabs/case_lid_tabs.py
+OK   plik istnieje: caselab_ui/tab_navigation_bar.py
+OK   plik istnieje: caselab_runtime/preview_interaction_parts/navigation_fields.py
+OK   Z120 tworzy osobna zakladke TFT
+OK   Z120 ma zgodny fallback dla starszych integracji UI
+OK   Z120 kontrolki TFT nie sa juz osadzone w zakladce Pokrywka
+OK   Z120/R9 Studio nawigacja pokazuje TFT jako Wyświetlacz w Elektronice
+OK   Z120 klikniecie elementu wyswietlacza prowadzi do zakladki TFT
+OK   plik istnieje: caselab_runtime/preview_selection/visibility_context.py
+OK   plik istnieje: caselab_ui/preview/interaction_controller.py
+OK   plik istnieje: caselab_runtime/preview_interaction_parts/drag_snap.py
+OK   plik istnieje: caselab_ui/preview/lid_inside_tft_zero_overlay.py
+OK   Z120 kontrakt pozycji obejmuje lid_inside_tft_zero_pocket
+OK   Z120 kontrakt pozycji obejmuje lid_inside_usb_pocket
+OK   Z120 kontrakt pozycji obejmuje lid_display_bezel
+OK   Z120 nawigacja klikniecia korzysta ze wspolnego kontraktu X/Y
+OK   Z120 strzalki korzystaja ze wspolnego kontraktu X/Y
+OK   plik istnieje: caselab_app/controller_delegates.py
+OK   R9.4 kontrakt CaseLabApp deleguje DISPLAY: normalize_preview_display_target
+OK   R9.4 kontrakt CaseLabApp deleguje DISPLAY: get_preview_display_position_fields
+OK   R9.4 kontrakt CaseLabApp deleguje DISPLAY: get_preview_display_target_label
+OK   plik istnieje: caselab_runtime/app_bootstrap_workspace.py
+OK   plik istnieje: caselab_ui/preview_panel.py
+OK   R9.4B usunieto eksperymentalny polling fizycznych strzalek D6/D7
+OK   R9.4B kontroler ruchu nie ma starej sciezki Win32/deduplikatora
+OK   R9.4B start instaluje router Tk i bezpieczny bridge Mini3D
+OK   R9.4B Sketch nie dubluje bindów strzalek na Canvasie
+OK   R9.4C wykonawca ruchu ma jawny marker zamrozonego kontraktu
+OK   R9.4C delegaty DISPLAY maja jawny marker zamrozonego kontraktu
+OK   R9.4C test regresyjny interakcji jest w paczce
+OK   R9.4C projekt Future1 do regresji jest w paczce
+OK   R9.7A test zamrozenia UI jest w paczce
+OK   R9.7A manifest zamrozonego UI jest w paczce
+OK   Z120 clamp kieszeni 0 stopni uzywa jej rzeczywistego obrysu
+OK   Z120 clamp bezel uzywa obrysu zewnetrznego
+OK   Z120 hitbox kieszeni 0 stopni respektuje trwala blokade
+OK   plik istnieje: tools/z115_variant_geometry_test.py
+OK   Z120 test wariantow nie zawiera prywatnej sciezki użytkownika
+OK   Z120 test wariantow ma projekt kontrolny w paczce
+OK   Z120 test wariantow automatycznie wykrywa OpenSCAD
+OK   Z120 build EXE usuwa runtime Mini3D z kopii web przed pakowaniem
+OK   plik istnieje: caselab_runtime/surface_elements/hole_editor.py
+OK   Z120 ma wspolna akcje lista otworow -> rzut 2D
+OK   Z120 klik listy ustawia zaznaczenie CAD i projekcje powierzchni
+OK   Z120 TreeviewSelect wywoluje nawigacje do 2D
+OK   Z120 funkcjonalnie wybiera otwor LID INSIDE i przechodzi do jego rzutu 2D
+OK   Z120 funkcjonalnie obsluguje pseudo-panel BACK
+OK   Z120 TreeviewSelect nie clampuje i nie mutuje modelu otworu
+OK   Z120 klik listy wybiera BACK bez cichej zmiany wspolrzednych otworu
+OK   Z121 wielozaznaczenie listy korzysta z aktywnego wiersza Treeview.focus
+OK   Z121 Ctrl/Shift otwiera ostatnio aktywny wiersz, nie pierwszy stary wybor
+OK   Z121 programowe zaznaczenie otworu trzyma guard do after_idle
+OK   Z121 guard pozostaje aktywny po selection_set do kolejki idle
+OK   Z121 guard jest zwalniany dopiero w after_idle
+OK   Z123 wspolny helper aktywnego indeksu otworu jest uzywany przez edycje
+OK   Z123 Aktualizuj zapisuje aktywny focus, nie pierwszy stary wybor
+OK   Z123 zmiana sciany dotyczy aktywnego focus, nie pierwszego starego wybor
+OK   Z123 helper selection 0,2 + focus 2 zwraca indeks 2
+OK   plik istnieje: caselab_runtime/preview_interaction_parts/selection_actions.py
+OK   Z124 Canvas selection nie clampuje ani nie mutuje modelu
+OK   Z124 Canvas selection laduje dane read-only
+OK   plik istnieje: caselab_runtime/parameter_edit_history.py
+OK   Z124 zapis projektu domyka formularz do aktywnego edytora
+OK   plik istnieje: caselab_runtime/surface_elements/hole_presets.py
+OK   Z124 panel informacji deleguje do wspolnego aktywnego indeksu
+OK   plik istnieje: caselab_runtime/surface_elements/surface_context.py
+OK   Z124 kontekst powierzchni uzywa aktywnego otworu, nie pierwszego zaznaczonego
+OK   Z124 wspolne czyszczenie obejmuje stabilna tozsamosc
+OK   Z124 po reorderze aktywny B jest odnaleziony po tozsamosci jako indeks 0
+OK   Z124 ukrycie aktywnego otworu czysci liste formularz Canvas i capture
+OK   Z124 brak aktywnego edytora ignoruje stary focus/tozsamosc po zmianie projektu
+OK   plik istnieje: caselab_runtime/preview_interaction_parts/multi_selection_commands.py
+OK   Z124 klikniecie innego typu obiektu uniewaznia identity i capture otworu
+OK   Z125 programowa aktywacja B przejmuje stabilna tozsamosc B
+OK   Z125 refresh po programowej aktywacji nie wraca do poprzedniego A
+OK   Z125 refresh przy aktywnym nie-otworze uniewaznia tylko warstwe active-hole
+OK   plik istnieje: caselab_runtime/surface_elements/hole_presets.py
+OK   Z125 wspolny helper programowej aktywacji aktualizuje identity przed dalszym refreshem
+OK   plik istnieje: caselab_runtime/preview_selection/element_info.py
+OK   plik istnieje: caselab_runtime/preview_selection/alignment_tools.py
+OK   plik istnieje: caselab_runtime/preview_selection/clipboard_toolbar.py
+OK   plik istnieje: caselab_runtime/preview_selection/multi_selection.py
+OK   plik istnieje: caselab_runtime/parameter_edit_history.py
+OK   plik istnieje: caselab_ui/tabs/holes_tab.py
+OK   plik istnieje: caselab_ui/preset_library_editor.py
+OK   Z125 glowne sciezki programowej aktywacji sa podlaczone do stabilnej tozsamosci
+OK   Z126 fallback lifecycle przejmuje jawny cel C bez powrotu do A
+OK   Z126 refresh czysci aktywny otwor po przeniesieniu poza filtr
+OK   Z126 select_hole_index nie odtwarza identity dla niewidocznego IID
+OK   Z126 helper klawiatury nie reaktywuje otworu ukrytego filtrem
+OK   plik istnieje: caselab_runtime/surface_elements/hole_editor.py
+OK   Z126 identity przechowuje indeks z chwili aktywacji
+OK   plik istnieje: caselab_ui/tabs/hardware_tabs.py
+OK   Z126 dodawanie presetu przejmuje identity przed refreshem
+OK   Z127 usuniecie aktywnego B nie aktywuje sasiada C na dawnym indeksie
+OK   Z127 live edit zachowuje identity/metadane i uruchamia logike sztywnej grupy
+OK   Z127 live edit pozostawia ten sam aktywny otwor po refreshu
+OK   plik istnieje: caselab_runtime/surface_elements/hole_presets.py
+OK   Z128 kopia lustrzana używa deepcopy zamiast płytkiej kopii słownika
+OK   Z128 kopia lustrzana nadaje nowe identity _core/group/preset instance
+OK   Z128 cała partia kopii jest identyfikowana przed dołączeniem do modelu
+OK   Z129 Undo/Redo odtwarza aktywny otwor po core_id mimo nowej referencji i indeksu
+OK   Z130 formularz i strzalki wskazuja odtworzony B zamiast starego indeksu 1
+OK   Z130 prawdziwy setter formularza pokazuje dane bez clamp i bez zmiany modelu
+OK   Z129 Undo/Redo czysci aktywny stan gdy otworu nie ma w migawce
+OK   Z129 filtr nadal blokuje odtworzenie niewidocznego aktywnego otworu
+OK   plik istnieje: caselab_ui/preview/single_projection_renderer.py
+OK   Z120 pojedynczy rzut BOTTOM uzywa aktualnego source, nie niezdefiniowanego hole
+OK   Z120 serwer web bezpiecznie drukuje etykiety przy Windows cp1250
+OK   Z104 obecny klucz projektu ma pierwszenstwo przed defaultem
+OK   Z104 brakujacy LID INSIDE nie dziedziczy poprzedniego projektu
+OK   Z104 brakujacy USB depth bierze wartosc startowa
+OK   Z104 resolver nie mutuje starego projektu i nie maskuje migracji
+OK   Z104 brak sekcji tilting resetuje ruchomy TFT do OFF
+OK   Z104 brak sekcji tilting przywraca kat bazowy 35 stopni
+OK   plik istnieje: caselab_runtime/project_parameters.py
+OK   Z104 apply_params uzywa migawki domyslnych Entry
+OK   plik istnieje: caselab_runtime/app_bootstrap_workspace.py
+OK   Z104 bootstrap zapisuje migawke startowych Entry
+OK   plik istnieje: caselab_runtime/project_persistence.py
+OK   Z104 po Otworz projekt wymusza nowa rewizje Mini3D
+OK   Z104 force po zmianie projektu nie uruchamia exact OpenSCAD
+OK   Z104 pierwszy FAST sync publikuje rewizje 1
+OK   Z104 identyczny zwykly sync jest pomijany
+OK   Z104 wymuszony sync identycznego payloadu tworzy nowa rewizje
+OK   Z105 kontrola: zwykly zakres exact nadal respektuje rzut LID
+OK   Z105 pelne reczne zlozenie obejmuje BODY LID i klapke LiPo
+OK   plik istnieje: caselab_ui/desktop_web_viewer.py
+OK   Z105 Odśwież 3D wymusza zakres assembly niezaleznie od 2D
+OK   Z105 cache akceptuje zgodny hash i rozmiar STL
+OK   Z105 cache odrzuca STL o innym rozmiarze niz zapisany
+OK   Z105 cache odrzuca inny hash SCAD
+OK   Z105 fingerprint cache zmienia sie po podmianie openscad.exe
+OK   Z105 cache exact jest zwiazany z fingerprintem OpenSCAD
+OK   Z101 PCB OFF pozostaje skonfigurowana referencja
+OK   Z101 LiPo OFF pozostaje skonfigurowana referencja
+OK   Z101 klapka dolna OFF pozostaje skonfigurowana referencja
+OK   Z101 brak PCB nie tworzy sztucznej referencji
+OK   Z101 brak LiPo nie tworzy sztucznej referencji
+OK   Z101 brak klapki nie tworzy sztucznej referencji
+OK   plik istnieje: caselab_ui/preview/body_top_view_renderer.py
+OK   Z101 główny 2D używa stanu referencji PCB
+OK   Z101 główny 2D używa stanu referencji LiPo
+OK   Z101 2D jawnie oznacza elementy OFF/REF
+OK   Z101 aktywna kieszeń LiPo ma osiągalną gałąź rysowania
+OK   plik istnieje: web/live_viewer.js
+OK   Z103 ruchomy TFT ma osobny stan widocznosci ekranu
+OK   Z103 ruchomy TFT ma osobny stan widocznosci ramki
+OK   Z103 ramka i TFT sa osobnymi kategoriami geometrii
+OK   Z103 obrys 0 stopni i zawias naleza do Ramki
+OK   Z103 szybki TFT startuje gdy widoczny jest TFT lub Ramka
+OK   Z101 Mini3D rozdziela configured/enabled
+OK   Z101 Mini3D raportuje PCB OFF
+OK   Z101 Mini3D raportuje LiPo OFF
+OK   Z101 Mini3D raportuje klapkę OFF
+OK   Z101 referencje 3D mają osobne obrysy
+OK   Z101 boxWire wspiera jawny test glebi
+OK   Z101 PCB/LiPo OFF maja obrysy z testem glebi
+OK   Z103 PCB/LiPo OFF sa pelnymi brylami bez artefaktow alpha
+OK   Z101 status nie nazywa fizycznych bryl rentgenowskimi referencjami
+OK   Z101 pasek Mini3D jawnie opisuje elementy podgladowe OFF
+OK   plik istnieje: web/desktop_viewer.html
+OK   Z101 Mini3D ma kompletna sekcje CSS
+OK   R7.8 Mini3D ma jeden live_viewer.js po responsywnym viewport.js
+OK   Z101 Mini3D inicjalizuje oba renderery
+OK   Z101 brak uszkodzonego taga Z99
+OK   plik istnieje: web/index.html
+OK   R7.8 web laduje responsywny viewport przed swiezym live_viewer.js
+OK   Z107 TEST3 aktualnie nie jest zgodny z SAFE Z46
+OK   Z107 TEST3 wymaga proceduralnego fallbacku USB-C
+OK   Z107 TEST3 zachowuje fizyczna wnęke USB-C
+OK   Z107 stan projektu TEST3 pozostaje jawnie OFF przed generowaniem
+OK   plik istnieje: caselab_runtime/project_parameters.py
+OK   Z107 loader nie mutuje checkboxa projektu tylko z powodu fallbacku
+OK   plik istnieje: caselab_geometry/scad_generation.py
+OK   plik istnieje: PRZYKLAD_PELNEGO_PROJEKTU_CASELAB.json
+OK   Z107 TEST3 half_upper ma fizyczna proceduralna wnęke mimo zapisanej flagi OFF
+OK   Z107 generator nie mutuje slownika projektu podczas fallbacku
+OK   Z107 powrot do podpisu SAFE Z46 automatycznie wylacza fallback proceduralny
+OK   Z107 po powrocie do SAFE half_upper uzywa referencji zamiast drugiej kieszeni proceduralnej
+OK   Z107 backend przekazuje efektywny stan USB-C do Mini3D
+OK   Z107 szybki Mini3D buduje fizyczna wnęke USB-C
+OK   plik istnieje: caselab_ui/preview/lid_inside_usb_overlay.py
+OK   Z107 2D rozpoznaje fallback niezaleznie od zapisanego checkboxa
+OK   plik istnieje: caselab_ui/tabs/case_lid_tabs.py
+OK   Z107 UI nie opisuje proceduralnego TEST3 jako Dokladny Z46
+OK   Z108 kontrola: zwykly LID moze miec korpus wymiarowo zgodny z Z46
+OK   Z108 zwykly LID bez ruchomego TFT nie kwalifikuje sie do SAFE Z46
+OK   Z108 adaptable nie przemyca SAFE Z46 do projektu bez ruchomego TFT
+OK   Z108 helper referencji zwraca None dla zwyklej pokrywy
+OK   Z108 zwykly LID nie dostaje sztucznej wnęki USB-C w Mini3D
+OK   Z108 exact zwyklego LID nie importuje mechanicznego STL Z46
+OK   Z108 FAST USB-C uzywa rzeczywistych plaszczyzn host BACK/side
+OK   Z108 FAST USB-C pokazuje fizyczny kanal przewodow w lewej sciance
+OK   Z108 FAST przekazuje grubosci scian do modelu wnęki
+OK   Z109 wejscie do edytora zachowuje fizyczna wnęke USB-C przy zmianie źródła geometrii
+OK   Z109 promocja obejmuje SAFE Z46 oraz fallback TEST3, nie tylko fallback
+OK   Z109 przed edycja SAFE Z46 jest aktywne i niesie fizyczna wnęke USB-C
+OK   Z109 po wlaczeniu edytora SAFE Z46 nie jest raportowane jako aktywne źródło
+OK   Z109 bez promocji checkboxa edytor nie udaje wnęki, której exact nie zbuduje
+OK   Z109 promocja jawnego checkboxa zachowuje wnęke po przejsciu na proceduralny LID
+OK   plik istnieje: PRZYKLAD_PELNEGO_PROJEKTU_CASELAB.json
+OK   Z109 exact w edytorze bez promocji ma proceduralny LID i USB-C OFF — zgodnie z helperem
+OK   Z109 po promocji exact proceduralny zachowuje USB-C ON
+OK   Z112 podpis geometrii TEST3 wybiera BACK-FLUSH half_upper
+OK   Z112 nieaktywny parametr USB nie wyłącza poprawnego BACK-FLUSH half_upper
+OK   Z112 half_upper bez edytora nadal używa poprawnej bryły przy tych samych wymiarach
+OK   Z112 właściwy tor eksportu half_upper kopiuje BACK-FLUSH STL bajt w bajt w trybie exact
+OK   Z112 adapter I/O paczki kopiuje BACK-FLUSH STL 1:1
+OK   Z112 BACK-FLUSH STL TEST3 jest spakowany w reference_geometry
+OK   Z114 wzorzec ma dokladnie 4652 trojkaty jak dostarczony Z110
+OK   Z114 wszystkie wierzcholki sa identyczne z dostarczonym STL Z110
+OK   Z114 bbox wzorca jest zgodny z TEST3_Z110_half_upper_GOTOWY_DO_DRUKU
+OK   Z114 wzorzec Z110 jest jedna zamknieta siatka manifold
+OK   Z112 produkcyjny half_upper TEST3 importuje BACK-FLUSH wzorzec 1:1
+OK   Z113 poboczny drift BACK/joint/USB nie wyłącza poprawnego half_upper TEST3
+OK   plik istnieje: PRZYKLAD_PELNEGO_PROJEKTU_CASELAB.json
+OK   Z113 po drift sesji half_upper nadal używa zatwierdzonego BACK-FLUSH STL
+OK   Z114 drift edytowalnej wneki 0 stopni i USB-C nie wylacza wzorca Z110
+OK   plik istnieje: PRZYKLAD_PELNEGO_PROJEKTU_CASELAB.json
+OK   Z114 aktualny TEST3 generuje tylko import zatwierdzonego half_upper
+OK   Z114 zmiana wymiaru modulu TFT wyłącza wzorzec i wraca do generatora
+OK   plik istnieje: PRZYKLAD_PELNEGO_PROJEKTU_CASELAB.json
+OK   Z114 zmieniony modul TFT nie używa nieaktualnego wzorca Z110
+OK   Z115 wlaczony edytor wyłącza staly wzorzec Z110
+OK   plik istnieje: PRZYKLAD_PELNEGO_PROJEKTU_CASELAB.json
+OK   Z115 proceduralny half_upper otrzymuje nowe położenie USB-C
+OK   Z115 wariant bez wnęki USB-C pozostaje rzeczywiście bez wnęki
+OK   Z115 późne dodatki zachowują rowek BODY-LID i wycięcia pseudo-paneli
+OK   Z115 zawiera dokładny test STL wariantów i profilu składania
+OK   plik istnieje: caselab_ui/desktop_web_viewer.py
+OK   Z103 kolejność exact obejmuje docisk TFT i klapkę LiPo
+OK   Z103 aktywna klapka LiPo trafia do manifestu exact
+OK   Z103 aktywny docisk TFT trafia do manifestu exact
+OK   Z103 exact ma transformacje montażowe części pomocniczych
+OK   Z103 checkbox Klapka dolna filtruje exact battery_cover
+OK   Z103 checkbox Ramka filtruje exact display_clampPASS Z131: CaseLabApp -> kontrolery -> identity/wybor/klawiatura/czyszczenie
+PASS Z132: W/H, średnica/promień, zapis, ponowna edycja, snapshot, prostokąt, konflikt
+PASS Z133: typ rect/circle, edycja po zmianie typu, czyszczenie, brak zapisu przy zmianie typu
+[WEB] Port 8820 niedostępny: port zajęty
+[WEB] Port 8821 niedostępny: port zajęty
+[WEB] Port 8822 niedostępny: port zajęty
+[WEB] Port 8823 niedostępny: port zajęty
+[WEB] Port 8824 niedostępny: port zajęty
+[WEB] Port 8825 niedostępny: port zajęty
+[WEB] Port 8826 niedostępny: port zajęty
+[WEB] Port 8827 niedostępny: port zajęty
+[WEB] Port 8828 niedostępny: port zajęty
+[WEB] Port 8829 niedostępny: port zajęty
+[WEB] "GET /api/default-project HTTP/1.1" 200 -
+[WEB] Port 65535 niedostępny: blocked
+[WEB] Port 34073 niedostępny: [Errno 98] Address already in use
+[WEB] "POST /api/save HTTP/1.1" 200 -
+[WEB] "POST /api/save HTTP/1.1" 400 -
+[WEB] "POST /api/save HTTP/1.1" 400 -
+[WEB] "GET /api/render/status/6758814ba8634c72b5d93442c2b4eb55 HTTP/1.1" 200 -
+[WEB] "POST /api/render/cancel HTTP/1.1" 200 -
+Z157 display export contract PASS
+Z158 text alias merge + full SCAD generation PASS
+Z160 exact OpenSCAD: split TFT window changes BOTH half_lower and half_upper STL PASS
+Z159 text BODY/LID split parity PASS
+Z160 split display preview: one physical TFT + clipped BODY/LID window PASS
+PASS Z134: dostępne kontrolki, ręczna widoczność FAST/STL, zmiana rzutu/projektu
+PASS Z137: izolacja projektów, ściany, TFT roundtrip, walidacja, blokady, stabilne ID, kopie
+PASS Z137/R7.4: formularz otworu wysyła hole.update; normalizacja średnicy i metadanych należy do core
+PASS Z138: niezależne moduły, otwory/kieszenie, edycja, usuwanie, blokady, JSON, 12 dodatkowych ekranów, wnęka i brak czarnej maski TFT
+PASS Z139: odświeżanie formularza po Undo/load, reset wyboru, kolejność, metadane, ochrona zmienionych otworów, pozycja modułu w LID i wnęce
+PASS Z139: przejęcie wymiarów z otworów bez zmiany geometrii; odmowa niespójnej kieszeni
+Z151: walls, metadata, locks, perspective, GPU drag, batched keyboard commit and cancel PASS
+Z150: drag preview uses existing GPU buffers, immediate paint, zero rebuild PASS
+Z150 GPU category transform, isolated MVP and zero-rebuild preview PASS
+Z150 primary TFT: group move, locks and zero-rebuild GPU preview PASS
+Z151 keyboard nudge: GPU-only repeats, one final commit, HUD and cancel PASS
+Z152 display direct edit: highlight, bounds, axis lock and center snap PASS
+Z153 immediate display lock/unlock, preserved draft and 3D move gate PASS
+Z154 single-click selection, orbit threshold and list/form synchronization PASS
+Z155 display window auto-fit PASS
+Z157 display split halves + window-only cut PASS
+
+OK   Z103 szybka klapka znika po zaladowaniu exact battery_cover
+OK   Z103 szybki docisk znika po zaladowaniu exact display_clamp
+OK   Z103 docisk TFT ma tylko jedna lekka bryle w widoku technicznym
+OK   Z103 usunieto dawna zduplikowana galaz docisku TFT
+OK   Z103 dynamicznie wykrywa obie aktywne części pomocnicze
+OK   Z103 battery_cover trafia do rzeczywistego X/Y i gniazda BOTTOM
+OK   Z103 display_clamp trafia pod LID na końcu słupków
+OK   plik istnieje: caselab_runtime/project_parameters.py
+OK   Z71 usunieto bledna nieistniejaca zmienna enabled_var
+OK   plik istnieje: caselab_core/tilting_display_assembly.py
+OK   USB-C ma niezalezne kotwienie
+OK   exact TFT respektuje resolved panel W z 2D
+OK   exact TFT respektuje resolved panel H z 2D
+OK   Z74 fizyczna kuweta jest niezalezna od parametric OFF
+OK   Z98 boss TFT ma rozsuniete powierzchnie CSG o 0.01 mm
+OK   exact TFT nie zmniejsza resolved panel W=60 mm
+OK   exact TFT nie zmniejsza resolved panel H=52 mm
+OK   SCAD zapisuje zrodlo resolved W=60 mm
+OK   SCAD zapisuje zrodlo resolved H=52 mm
+OK   Z71 HARD SYNC X=0 przy parametric OFF
+OK   Z71 HARD SYNC Y=15 przy parametric OFF
+OK   Z74 fizyczna kuweta W=56.8 mm przy parametric OFF
+OK   Z74 fizyczna kuweta H=47.2 mm przy parametric OFF
+OK   Z74 fizyczna kuweta X=0 przy parametric OFF
+OK   Z74 fizyczna kuweta Y=15 przy parametric OFF
+OK   Z78 klapka jest szersza od kuwety 0 stopni
+OK   Z78 klapka jest wyzsza od kuwety 0 stopni
+OK   Z78 TEST3 klapka W wraca do mechaniki Z64 ok. 61.6 mm
+OK   Z78 TEST3 klapka H wraca do mechaniki Z64 ok. 49.6 mm
+OK   Z78 TEST3 ramka dociskowa W ok. 60.0 mm
+OK   Z78 TEST3 ramka dociskowa H ok. 48.0 mm
+OK   plik istnieje: caselab_ui/preview/lid_top_view_renderer.py
+OK   plik istnieje: caselab_ui/preview/single_projection_renderer.py
+OK   Z78 LID 2D nie skleja klapki z kuweta 0 stopni
+OK   Z78 LID 2D używa położenia klapki TFT
+OK   Z78 rzut pojedynczy nie skleja klapki z kuweta 0 stopni
+OK   plik istnieje: caselab_ui/embedded_webview2.py
+OK   Mini3D nie uruchamia Edge w trybie Guest
+OK   Mini3D ma izolowany staly profil
+OK   watchdog kontroluje tozsamosc strony Mini3D
+OK   watchdog kontroluje osadzenie HWND w host Tk
+OK   watchdog kontroluje realny obraz compositora Mini3D
+OK   R9.3B1 pierwszy etap visual recovery jest miękkim repaintem
+OK   Z69 re-embed ma twardy deadline 2.5 s
+OK   Z69 reload ma twardy deadline 7 s
+OK   Z69 recovery kontynuuje po utracie foreground
+OK   recovery etap 1 = soft repaint bez reembed
+OK   recovery etap 2 = reembed mimo braku foreground
+OK   recovery etap 3 = reload mimo braku foreground
+OK   recovery etap 4 = restart mimo braku foreground
+OK   log zapisuje odroczone sondy podczas recovery
+OK   plik istnieje: caselab_ui/desktop_web_viewer.py
+OK   manifest exact ma tozsamosc sesji i projektu
+OK   plik istnieje: web/desktop_viewer.html
+OK   viewer odrzuca obcy/stary overlay exact
+OK   Z76 rozpoznaje zgodny podpis SAFE Z46
+OK   Z76 74 x 92.4 nie jest surowym Z46 1:1
+OK   Z76 74 x 92.4 kwalifikuje sie do SAFE adaptive
+OK   Z76 adaptive jest dostepny dla Mini3D/exportu
+OK   Z89 TEST3 nie używa SAFE adaptive przy innym przekroju/ścianach
+OK   Z89 TEST3 przechodzi na parametryczny LID/H8
+OK   Z76 tworzy adaptowany STL SAFE
+OK   Z76 adaptowany LID ma bbox W=74.0
+OK   Z76 adaptowany LID ma bbox L=92.4
+OK   Z76 adaptacja zachowuje liczbe trojkatow SAFE Z46
+OK   Z76 rdzen TFT/USB-C pozostaje 1:1
+OK   plik istnieje: PRZYKLAD_PELNEGO_PROJEKTU_CASELAB.json
+OK   Z76 LID 74 x 92.4 importuje SAFE adaptive zamiast proceduralnego zawiasu
+OK   Z76 zgodny projekt nadal używa oryginalnego SAFE Z46
+OK   Z76 inna wnęka TFT nie jest rozciagana z SAFE
+OK   plik istnieje: caselab_ui/desktop_web_viewer.py
+OK   Z76 Mini3D merge obsluguje original + adaptive SAFE
+OK   Z76 Mini3D scala klapke z tym samym adaptowanym LID
+OK   SAFE Z46 bez zmian
+OK   Z80 migruje tylko H7 -> H8 dla linii po H8
+OK   Z80 efektywny zawias H8/flush
+OK   Z80 nie zmienia presetu ani wymiarow TFT
+OK   Z80 TFT 1.8 nie podszywa sie pod rdzen Z46
+OK   Z80 TFT 1.8 nie uzywa SAFE/adaptive Z46
+OK   plik istnieje: caselab_geometry/scad_generation.py
+OK   Z81 BACK clearance kończy się na wewnętrznym licu
+OK   Z81 BACK clearance nie przecina zewnętrznej skóry
+OK   Z81 dolna granica clearance śledzi górę pseudo-panelu
+OK   Z81 projekt użytkownika zachowuje 1.94 mm skóry BACK
+OK   Z84 pełne schowanie ucha: top=1.900 <= 1.901 mm
+OK   Z84 skóra nad uszami = 0.30 mm
+OK   Z84 luz ucho-skóra >=0.20 mm: 0.200
+OK   Z84 jawne schowanie osi 0.50 mm
+OK   Z84 jawna skóra 0.30 mm nad uszami
+OK   Z84 kieszeń ucha nie przebija góry LID
+OK   Z85 gniazdo ramion zachowuje zewnętrzną skórę LID
+OK   Z85 gniazdo frontowej krawędzi zachowuje zewnętrzną skórę LID
+OK   Z85 ograniczony pionowo relief ramion
+OK   Z85 ograniczony pionowo relief frontu
+OK   plik istnieje: caselab_core/tilting_display_assembly.py
+OK   plik istnieje: caselab_geometry/scad_generation.py
+OK   Z88 obwiednia frontu używa tylko skrajnych pozycji 0/45
+OK   Z88 usunięto 10-próbkową obwiednię CSG
+OK   Z88 hull pozostaje ograniczony pod skórą LID
+OK   Z88 LID zachowuje bazowy i końcowy przelot bolca
+OK   Z88 half_upper zachowuje bazowy i końcowy przelot bolca
+OK   Z90 brak pola RIDGE w starym projekcie jawnie oznacza RIDGE=0
+OK   Z90 stary projekt dostaje bezpieczną głębokość gniazda 0.65 mm
+OK   Z90 stary projekt dostaje neutralny inset RIDGE 0.00 mm
+OK   Z90 jawnie zapisany RIDGE=1 pozostaje bez zmian
+OK   Z92 przywraca otwor TFT automatycznie wylaczony przez Z91
+OK   Z92 usuwa tylko marker migracji Z91
+OK   Z93 legacy TFT: kieszen 0° Y synchronizowana z klapka
+OK   Z93 legacy TFT: brak wymiarow referencyjnych Z46 dla malego TFT
+OK   Z93 legacy TFT: wykrycie utrwalonego defaultu Z46
+OK   Z93 legacy TFT: resync Y kieszeni 0° do TFT
+OK   Z93 legacy TFT: resync W kieszeni 0°
+OK   Z93 legacy TFT: resync H kieszeni 0°
+OK   Z93 legacy TFT: nie nadpisuje swiadomie zmienionej kieszeni
+OK   plik istnieje: caselab_ui/preview/lid_top_view_renderer.py
+OK   Z93 2D: elementy LID pod klapka sa wyciszane
+OK   plik istnieje: caselab_ui/preview/lid_inside_tft_zero_overlay.py
+OK   Z93 2D: skrocona etykieta kieszeni 0° od zewnatrz
+OK   Z95 wykrywa aktywny legacy TFT z defaultem Z46
+OK   Z95 kanoniczne X/Y kieszeni 0 stopni = 0/0 dla Future1 legacy
+OK   Z95 kanoniczne W/H kieszeni 0 stopni = 49.7/37.7
+OK   Z95 nie nadpisuje recznie zmienionej kieszeni 0 stopni
+OK   plik istnieje: caselab_runtime/project_parameters.py
+OK   Z96 read_params: ten sam kanon trafia do params i zablokowanego GUI
+OK   plik istnieje: caselab_ui/preview/lid_inside_tft_zero_overlay.py
+OK   Z95 2D nie ma prywatnego fallbacku/migracji
+OK   Z95 2D czyta bezposrednio kanoniczne pola params
+OK   plik istnieje: caselab_ui/tabs/case_lid_tabs.py
+OK   Z95 workflow TAK/LID/RUCHOMY aktualizuje prawdziwe pola GUI
+OK   plik istnieje: caselab_ui/tabs/case_lid_tabs.py
+OK   plik istnieje: caselab_runtime/project_parameters.py
+OK   Z96 setter UI zapisuje do disabled i przywraca blokadę
+OK   Z96 apply_params wymusza kanoniczną kieszeń 0 stopni w zablokowanych polach
+OK   plik istnieje: caselab_ui/tabs/case_lid_tabs.py
+OK   Z97 live refresh TFT 2D
+OK   Z97 trace kąta TFT
+OK   Z97 lekki debounce 2D
+OK   Z98 OpenSCAD renderuje realny STL klapki TFT
+OK   Z98 STL klapki zawiera rzeczywista siatke
+OK   Z98 STL klapki jest manifold/watertight (bledne krawedzie=0)
+OK - Z160 test wydania zakonczony powodzeniem.

@@ -1,0 +1,79 @@
+{
+  "release": "R9.7J",
+  "base_release": "R9.7I",
+  "purpose": "Rare-path NameError hardening for export dialogs, project reports, preview overlays and tooltips",
+  "changed_vs_r97i": [
+    "caselab_runtime/export_execution_parts/export_presets.py",
+    "caselab_runtime/export_execution_parts/png_generation.py",
+    "caselab_runtime/export_execution_parts/process_validation.py",
+    "caselab_runtime/export_execution_parts/stl_selection.py",
+    "caselab_runtime/preview_tools_overlays.py",
+    "caselab_runtime/print_package.py",
+    "caselab_runtime/project_reports.py",
+    "caselab_ui/preview/lid_top_view_renderer.py",
+    "caselab_ui/preview/selected_dimension_overlay.py",
+    "caselab_ui/tooltips.py"
+  ],
+  "files": {
+    "caselab_runtime/export_execution_parts/export_presets.py": {
+      "sha256": "80621b59a960ea38bf40aaad8af2469e2a839ad04acf04a2c60de1b136c7522f",
+      "size": 97405,
+      "base_sha256": "633234303fd7225248b425cdd98fd7ab584b0e3166758706b041789de94f6684",
+      "base_size": 97292
+    },
+    "caselab_runtime/export_execution_parts/png_generation.py": {
+      "sha256": "9c576e230c6bfe7f10e3a02e50cc81830793b136e372db99883046645fd6291c",
+      "size": 14649,
+      "base_sha256": "fe71b45aafea26d81e70364b13c6f9968dc8d075e98f2caf30270a0cc2f2a2ce",
+      "base_size": 14531
+    },
+    "caselab_runtime/export_execution_parts/process_validation.py": {
+      "sha256": "d638f101972601cdc10cb9ac0fe3f687df0ca915270a5f2d392227625ef034ec",
+      "size": 22647,
+      "base_sha256": "d44008bb168e1cab56efdc90c96d285c922954e65bdf5cc45aca107dafef2243",
+      "base_size": 22537
+    },
+    "caselab_runtime/export_execution_parts/stl_selection.py": {
+      "sha256": "315cfa9ef617e1a2732b900650341206a8b321ca130374575b792403c5d0ded0",
+      "size": 75062,
+      "base_sha256": "4dcca4e086db7f7d2e683e02497dd90f844c1295136a0196a0bafa5e1c02ea5a",
+      "base_size": 75085
+    },
+    "caselab_runtime/preview_tools_overlays.py": {
+      "sha256": "0b44f3c8fce3345dc9dd5150c895adb98e560197c59d73a85e2132330d915b96",
+      "size": 60163,
+      "base_sha256": "79e2d8d022494b6dade15f309f33a4aeaa17412c414aeedc6ad82f94146f2df6",
+      "base_size": 60145
+    },
+    "caselab_runtime/print_package.py": {
+      "sha256": "2be782332645e24e98b397647318fa2c1d82572fa6c89b17efe558210b8565fa",
+      "size": 71803,
+      "base_sha256": "fe8227dcc7243f846aebefb09c33cf40b59d617d30fd92a5c5e8de37d35f0793",
+      "base_size": 71813
+    },
+    "caselab_runtime/project_reports.py": {
+      "sha256": "0a6e288759443820601d2d955a7363fd10ff8ab95cb91ab71ceabb840a62c585",
+      "size": 63885,
+      "base_sha256": "b8532e9261f05648077bea36c4d748380ac801228625d678d9acd085a50105d3",
+      "base_size": 63837
+    },
+    "caselab_ui/preview/lid_top_view_renderer.py": {
+      "sha256": "2eff83c5086a837831f53fbc9b8cf0532da6a91c2afe2bb896c5fb4ddc3aed47",
+      "size": 47770,
+      "base_sha256": "cbffcd225b9665f84270b27136847aca9c37d912d60cf3c31d50bb7e508d0f18",
+      "base_size": 47535
+    },
+    "caselab_ui/preview/selected_dimension_overlay.py": {
+      "sha256": "26ce2cb7464f20fe7e6e3e5467dd6cefcce8859ca89b8ab2a18a1197f705c244",
+      "size": 42878,
+      "base_sha256": "ffec4544b7a72babb6c36cf22b7f5a344560aa46b6a0c0584654bf4ec637b526",
+      "base_size": 42930
+    },
+    "caselab_ui/tooltips.py": {
+      "sha256": "fc1bb5de6f83bb91c2564e2a9181a6a7cd05ef6e5d4b10c984c3538485a2abb5",
+      "size": 46750,
+      "base_sha256": "e71e88ab501f308e291c01946d050fa27883f9dace6505d5b5dbc92f8a805f5a",
+      "base_size": 46757
+    }
+  }
+}

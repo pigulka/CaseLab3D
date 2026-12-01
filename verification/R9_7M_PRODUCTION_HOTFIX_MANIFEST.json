@@ -1,0 +1,16 @@
+{
+  "release": "R9.7M",
+  "base_release": "R9.7L",
+  "purpose": "Fix explicit APP_VERSION_LABEL namespace in audit report generation used by print package preparation",
+  "changed_vs_r97l": [
+    "caselab_runtime/project_audit.py"
+  ],
+  "files": {
+    "caselab_runtime/project_audit.py": {
+      "sha256": "9eb0c2660a7349369e6d3a6d9414cfb61315334e688530a0e90199ac0100c7d0",
+      "size": 224976,
+      "base_sha256": "9b82b55ed65e0d11b46ac22e883db48af5d598ff33fec0aa9e0469e39bd01c26",
+      "base_size": 224920
+    }
+  }
+}

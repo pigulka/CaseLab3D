@@ -1,0 +1,25 @@
+================================================================================
+ CASELAB3D R6.1 PERFORMANCE & MEMORY BENCHMARK ACCEPTANCE MATRIX
+================================================================================
+ [BASELINE] R5.4 SHA256                              : cc143cd0a7873f33085950d362be4cdb03c55971fe85ec9f0fff8ab3f09182a9
+ [COLLECTION] pytest nodes                           : 296
+ [R1-R4]                                             : 157/157 GREEN + 33 subtests (RC=0)
+ [R5/R6 legacy/R7.2-R7.7]                            : 80/80 GREEN + 127 subtests (RC=0)
+ [POST-R7.7/Z]                                       : 54/54 GREEN + 26 subtests (RC=0)
+ [R6.1 BENCHMARK CONTRACT]                           : 5/5 GREEN (isolated RC=0 each)
+ TOTAL COVERAGE                                      : 296/296 GREEN + 186/186 subtests
+--------------------------------------------------------------------------------
+ [PATCH_PARAMS SharedCoreAPI mean]                   : 18.487163 ms/op (1000 ops)
+ [PATCH_PARAMS dispatcher mean]                      : 11.556436 ms/op
+ [PARAMETER CONTRACT median]                         : 0.811693 ms/op
+ [SNAPSHOT+JSON mean]                                : 2.236268 ms/op
+ [SCAD WARM mean]                                    : 25.986586 ms (324609 bytes)
+ [MEMORY peak RSS delta]                             : 1040384 bytes (0.992 MiB)
+ [MEMORY Python peak]                                : 2767541 bytes (2.639 MiB)
+--------------------------------------------------------------------------------
+ [MASTER GUARDRAIL]                                  : 5/5 GREEN
+ [PY_COMPILE]                                        : 348/348 OK
+ [NODE CHECK]                                        : PASS
+ [RELEASE SMOKE]                                     : Z160 PASS (RC=0)
+ [PRODUCTION READ-ONLY]                              : 289/289 BIT-IDENTICAL; 0 changed/add/remove
+================================================================================

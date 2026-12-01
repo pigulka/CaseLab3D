@@ -1,0 +1,12 @@
+CASELAB3D R8.2 TDD RED EVIDENCE
+Initial R8.1 baseline before production modification:
+  tools/test_r8_2_smart_placement_contract.py : 0/5 GREEN, 5/5 RED
+
+Missing capabilities identified by RED contract:
+  1. caselab_core/placement_engine.py
+  2. read-only placement_suggest operation
+  3. transactional placement.apply command
+  4. ProjectController/Core coordinate resolution and collision validation
+  5. Web smart-placement toolbar / snapping guides / intent flow
+
+Production code was modified only after this RED state was confirmed.

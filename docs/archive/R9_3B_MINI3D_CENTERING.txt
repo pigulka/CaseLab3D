@@ -1,0 +1,1 @@
+R9.3A7 Mini3D centering: PASS

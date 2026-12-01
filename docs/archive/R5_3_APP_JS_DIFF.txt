@@ -1,0 +1,80 @@
+--- /mnt/data/r5_3_baseline/CaseLab3D_Z160_R5_2_WEB_ROUTE_DECOUPLING/web/app.js	2026-09-24 22:47:00.000000000 +0000
++++ web/app.js	2026-09-25 15:40:11.720723099 +0000
+@@ -10,11 +10,14 @@
+ ids.push(...extraProjectFields);
+ const fieldDefaults=Object.fromEntries(ids.map(id=>{const e=document.getElementById(id);return [id,e.type==='checkbox'?e.checked:e.value]}));
+ const changedFields=new Set();
+-ids.forEach(id=>{const e=document.getElementById(id);for(const event of ['input','change'])e.addEventListener(event,()=>changedFields.add(id));});
++// R5.3: input tworzy wyłącznie lokalny draft podglądu. Dopiero change commit
++// przechodzi przez Shared Command API i zostaje zastąpiony snapshotem backendu.
++ids.forEach(id=>{const e=document.getElementById(id);e.addEventListener('input',()=>changedFields.add(id));e.addEventListener('change',()=>{changedFields.add(id);commitProjectField(id).catch(error=>notify(error.message,true))})});
+ 
+ const canvas=document.getElementById('preview'),ctx=canvas.getContext('2d');
+ let scale=1,panX=0,panY=0,drag=false,lastX=0,lastY=0;
+ let loadedProject={};
++function authoritativeProjectSnapshot(){return structuredClone(loadedProject||{})}
+ function project(){
+   const p=structuredClone(loadedProject||{});
+   if(p._project_edit_locked)return p;
+@@ -24,6 +27,32 @@
+   if('tilting_display_enabled' in p)p.lid_mode=p.tilting_display_enabled?'tilting_tft':'classic';
+   return p
+ }
++const PROJECT_PARAM_RESERVED=new Set(['holes','texts','text_items','constraints','_project_constraints','displays']);
++function projectParamChanges(before,after){
++  const a=before||{},b=after||{},changes={};
++  for(const key of new Set([...Object.keys(a),...Object.keys(b)])){
++    if(PROJECT_PARAM_RESERVED.has(key)||!(key in b))continue;
++    if(JSON.stringify(a[key])!==JSON.stringify(b[key]))changes[key]=structuredClone(b[key]);
++  }
++  return changes;
++}
++function projectFieldChanges(id){
++  const draft=project(),changes={};
++  if(id in draft)changes[id]=structuredClone(draft[id]);
++  const aliases={pcb_enabled:'pcb_board_enabled',pcb_w:'pcb_board_w',pcb_l:'pcb_board_l',pcb_x:'pcb_board_x',pcb_y:'pcb_board_y',pcb_z:'pcb_board_z',pcb_th:'pcb_board_th'};
++  const alias=aliases[id];if(alias&&alias in draft)changes[alias]=structuredClone(draft[alias]);
++  if(id==='tilting_display_enabled'&&'lid_mode' in draft)changes.lid_mode=draft.lid_mode;
++  return changes;
++}
++async function commitProjectField(id){
++  if(!ids.includes(id))return null;
++  if(loadedProject?._project_edit_locked){apply(authoritativeProjectSnapshot());return null}
++  const changes=projectFieldChanges(id);
++  if(!Object.keys(changes).length)return null;
++  try{return await sendProjectCommand('project.patch_params',{changes})}
++  catch(error){apply(authoritativeProjectSnapshot());throw error}
++}
++
+ function apply(source){
+   const p=CaseLabIntegrity.project(source);
+   const aliases={pcb_enabled:'pcb_board_enabled',pcb_w:'pcb_board_w',pcb_l:'pcb_board_l',pcb_x:'pcb_board_x',pcb_y:'pcb_board_y',pcb_z:'pcb_board_z',pcb_th:'pcb_board_th'};
+@@ -158,7 +187,7 @@
+     response=await fetch('/api/command',{
+       method:'POST',
+       headers:{'Content-Type':'application/json'},
+-      body:JSON.stringify({project:project(),command,payload,source:'web-ui'})
++      body:JSON.stringify({project:authoritativeProjectSnapshot(),command,payload,source:'web-ui'})
+     });
+   }catch(error){
+     throw new Error('Brak odpowiedzi Command Gateway: '+error.message);
+@@ -772,7 +801,18 @@
+ const inspectorObject=document.getElementById('inspectorObject'),inspectorFields=document.getElementById('inspectorFields'),inspectorReadout=document.getElementById('inspectorReadout'),inspectorAlignButtons=document.getElementById('inspectorAlignButtons'),inspectorNudge=document.getElementById('inspectorNudge');
+ function inspectorValue(p,key){let v=p[key];if((v===undefined||v===null||v==='')&&inspectorAliases[key])v=p[inspectorAliases[key]];const n=Number(v);return Number.isFinite(n)?n:0}
+ function inspectorSetValue(p,key,value){p[key]=Number(value);const alias=inspectorAliases[key];if(alias)p[alias]=Number(value)}
+-function inspectorCommit(mutator,label='Zmiana w inspektorze'){try{const p=project();mutator(p);historyApplying=true;apply(p);historyApplying=false;pushHistory(label,true);scheduleAutosave();renderInspector();runEngineeringValidation();renderRepairProcedures();notify(label)}catch(error){historyApplying=false;console.error('Inspector commit error',error);const err=document.getElementById('inspectorError');if(err){err.hidden=false;err.textContent='Nie udało się zastosować zmiany: '+(error?.message||error)}notify('Nie udało się zastosować zmiany inspektora.',true)}}
++async function inspectorCommit(mutator,label='Zmiana w inspektorze'){
++  try{
++    const before=authoritativeProjectSnapshot(),candidate=structuredClone(before);mutator(candidate);
++    const changes=projectParamChanges(before,candidate);if(!Object.keys(changes).length)return null;
++    const result=await sendProjectCommand('project.patch_params',{changes});
++    pushHistory(label,true);renderInspector();runEngineeringValidation();renderRepairProcedures();notify(label);return result
++  }catch(error){
++    historyApplying=false;apply(authoritativeProjectSnapshot());console.error('Inspector commit error',error);
++    const err=document.getElementById('inspectorError');if(err){err.hidden=false;err.textContent='Nie udało się zastosować zmiany: '+(error?.message||error)}
++    notify('Nie udało się zastosować zmiany inspektora.',true);return null
++  }
++}
+ function inspectorGeometry(key,p=project()){
+   const W=inspectorValue(p,'case_w'),L=inspectorValue(p,'case_l'),H=inspectorValue(p,'case_h');
+   if(key==='body'||key==='lid')return{x:0,y:0,z:key==='body'?inspectorValue(p,'split_z')/2:(inspectorValue(p,'split_z')+H)/2,w:W,l:L,h:key==='body'?inspectorValue(p,'split_z'):H-inspectorValue(p,'split_z')};

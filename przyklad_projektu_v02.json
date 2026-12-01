@@ -1,0 +1,60 @@
+{
+  "case_w": 80.0,
+  "case_l": 120.0,
+  "case_h": 35.0,
+  "bottom": 2.4,
+  "lid_th": 2.4,
+  "corner_r": 7.0,
+  "clearance": 0.25,
+  "screw_hole_d": 2.8,
+  "screw_head_d": 6.0,
+  "post_d": 7.0,
+  "post_h": 10.0,
+  "post_offset": 10.0,
+  "lid_gap": 0.2,
+  "screw_type": "M3",
+  "fn": 64,
+  "holes": [
+    {
+      "name": "USB-C",
+      "wall": "front",
+      "x": 0,
+      "y": 0,
+      "z": 10,
+      "w": 12,
+      "h": 6,
+      "enabled": true,
+      "type": "rounded",
+      "radius": 2.5
+    },
+    {
+      "name": "przycisk",
+      "wall": "right",
+      "x": 0,
+      "y": -25,
+      "z": 15,
+      "w": 10,
+      "h": 6,
+      "enabled": true,
+      "type": "rect",
+      "radius": 0
+    },
+    {
+      "name": "okno OLED",
+      "wall": "lid",
+      "x": 0,
+      "y": 10,
+      "z": 0,
+      "w": 28,
+      "h": 15,
+      "enabled": true,
+      "type": "rect",
+      "radius": 0
+    }
+  ],
+  "wall_front": 2.4,
+  "wall_back": 2.8,
+  "wall_left": 2.4,
+  "wall_right": 2.4,
+  "corner_style": "round"
+}

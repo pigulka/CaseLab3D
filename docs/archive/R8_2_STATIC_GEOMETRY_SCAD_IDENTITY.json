@@ -1,0 +1,90 @@
+{
+  "summary": "17/17 BIT-IDENTICAL",
+  "files": {
+    "caselab_geometry/__init__.py": {
+      "expected": "5a911bff9ca893942d319d67de8c14b1614fec4e9fc37086f5c0b1cc3e80261c",
+      "observed": "5a911bff9ca893942d319d67de8c14b1614fec4e9fc37086f5c0b1cc3e80261c",
+      "identical": true
+    },
+    "caselab_geometry/cantilever_snap_planner.py": {
+      "expected": "afed34cb89eaccd1accbe53bf449e35ce034408f823244efda8c4db0624afd7e",
+      "observed": "afed34cb89eaccd1accbe53bf449e35ce034408f823244efda8c4db0624afd7e",
+      "identical": true
+    },
+    "caselab_geometry/hole_shapes.py": {
+      "expected": "cf51095187ebf5b40b01c0b78b03cd7c66a19bab941e0bbb2c841f07fff22472",
+      "observed": "cf51095187ebf5b40b01c0b78b03cd7c66a19bab941e0bbb2c841f07fff22472",
+      "identical": true
+    },
+    "caselab_geometry/lightpipe_insert.py": {
+      "expected": "fc609723099f503e15d098da4e7200df3a3459b80047a1efb0f98cfa0d1b45fb",
+      "observed": "fc609723099f503e15d098da4e7200df3a3459b80047a1efb0f98cfa0d1b45fb",
+      "identical": true
+    },
+    "caselab_geometry/parameter_contract.py": {
+      "expected": "eb3ad7ccd204f7739d13b4a0e410d7e876568eb2544867d9b9e1744aa683a41a",
+      "observed": "eb3ad7ccd204f7739d13b4a0e410d7e876568eb2544867d9b9e1744aa683a41a",
+      "identical": true
+    },
+    "caselab_geometry/rigid_ridge_snap.py": {
+      "expected": "d512a9cb8800584233c5e0a0b6a6e77383917686c0c35dbae9eaea57b703fca3",
+      "observed": "d512a9cb8800584233c5e0a0b6a6e77383917686c0c35dbae9eaea57b703fca3",
+      "identical": true
+    },
+    "caselab_geometry/round_switch_fit.py": {
+      "expected": "6ee3e08dccce49d827de14b05b2c055ac0f9d5d605711202b2b5488b94be40ca",
+      "observed": "6ee3e08dccce49d827de14b05b2c055ac0f9d5d605711202b2b5488b94be40ca",
+      "identical": true
+    },
+    "caselab_geometry/scad_context.py": {
+      "expected": "7ab2a9a9038b1349a2226b17b86911e0a99417882d2fe48ad59a3ab5a8f2215b",
+      "observed": "7ab2a9a9038b1349a2226b17b86911e0a99417882d2fe48ad59a3ab5a8f2215b",
+      "identical": true
+    },
+    "caselab_geometry/scad_generation.py": {
+      "expected": "061fbb31290e43965d4fa5c0e694c82431f2cc4bbb463aa599190af4deefac4f",
+      "observed": "061fbb31290e43965d4fa5c0e694c82431f2cc4bbb463aa599190af4deefac4f",
+      "identical": true
+    },
+    "caselab_geometry/scad_holes.py": {
+      "expected": "5067d3857f59733b1617f4b8d038226b89998374ca122db1e770de6dde1d9002",
+      "observed": "5067d3857f59733b1617f4b8d038226b89998374ca122db1e770de6dde1d9002",
+      "identical": true
+    },
+    "caselab_geometry/scad_texts.py": {
+      "expected": "f4a180c5cd795458d3f481eb526715c1a365af2be5c5f3383a5adb71a09c445a",
+      "observed": "f4a180c5cd795458d3f481eb526715c1a365af2be5c5f3383a5adb71a09c445a",
+      "identical": true
+    },
+    "output/obudowa_v02.scad": {
+      "expected": "63813cc45e2df5a71356ab6ca549f559e244d84e4a5d0af14ca0feea59e346b8",
+      "observed": "63813cc45e2df5a71356ab6ca549f559e244d84e4a5d0af14ca0feea59e346b8",
+      "identical": true
+    },
+    "verification_variants/01_base_parametric.scad": {
+      "expected": "1818994bf633db7bc35bca80ce20d2599a8bf9fd38a9863fa564106a764a5d36",
+      "observed": "1818994bf633db7bc35bca80ce20d2599a8bf9fd38a9863fa564106a764a5d36",
+      "identical": true
+    },
+    "verification_variants/02_tft_moved.scad": {
+      "expected": "44ad9ffc3b6ca8f1ea0a1fb66828cd884e9c865777b8606eac24f249f61ea238",
+      "observed": "44ad9ffc3b6ca8f1ea0a1fb66828cd884e9c865777b8606eac24f249f61ea238",
+      "identical": true
+    },
+    "verification_variants/03_tft_resized.scad": {
+      "expected": "125951efce7df295a0ac6b477bd3040e73abdb64525fb53646f07ff6cba6a970",
+      "observed": "125951efce7df295a0ac6b477bd3040e73abdb64525fb53646f07ff6cba6a970",
+      "identical": true
+    },
+    "web/runtime/mini3d_exact_body_r6.scad": {
+      "expected": "031bca4588ff3223c8c130faab83a3fa8700e9e4e98030c32199535d3dba322c",
+      "observed": "031bca4588ff3223c8c130faab83a3fa8700e9e4e98030c32199535d3dba322c",
+      "identical": true
+    },
+    "web/runtime/mini3d_exact_lid_r6.scad": {
+      "expected": "829d2500297aa352ad68fefba0a9325558eeca4e0a8331b16ca77b38904f9819",
+      "observed": "829d2500297aa352ad68fefba0a9325558eeca4e0a8331b16ca77b38904f9819",
+      "identical": true
+    }
+  }
+}

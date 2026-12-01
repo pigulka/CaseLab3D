@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "baseline_r8_3_sha256": "5a0f7c4013e660512c0876c10d0dc2cd7b721160b3ac16fe493113b483d5927a",
+  "same_environment_1000_patch_params": {
+    "R6.4": {
+      "shared_core_mean_ms": 3.597896959981881,
+      "dispatcher_mean_ms": 2.560908426064998,
+      "shared_core_overhead_ms": 1.0369885339168832
+    },
+    "R8.3": {
+      "shared_core_mean_ms": 4.440307982946251,
+      "dispatcher_mean_ms": 2.628304918984213,
+      "shared_core_overhead_ms": 1.8120030639620381
+    },
+    "R8.4P1": {
+      "shared_core_mean_ms": 3.485589512019942,
+      "dispatcher_mean_ms": 2.679311404037435,
+      "shared_core_overhead_ms": 0.8062781079825072
+    },
+    "r8_3_regression_vs_r6_4_pct": 23.413984122786346,
+    "r8_4p1_improvement_vs_r8_3_pct": 21.501176823613722,
+    "r8_4p1_vs_r6_4_pct": -3.1214748285205096,
+    "overhead_reduction_r8_3_to_r8_4p1_pct": 55.50349091466001
+  },
+  "validation_microbenchmark": {
+    "parity_cases": 45,
+    "old_validation_ms_per_op": 0.8489301173998683,
+    "fast_validation_ms_per_op": 0.0055376807998982255,
+    "speedup_x": 153.30065926072706
+  },
+  "freeze_probe": {
+    "shared_core_mean_ms": 3.38496811090954,
+    "dispatcher_mean_ms": 2.530602902879764,
+    "shared_core_overhead_ms": 0.8543652080297761,
+    "r6_1_to_current_speedup_x": 5.461547290925366,
+    "r6_1_to_current_reduction_pct": 81.69017044562537,
+    "python_peak_bytes": 2778405,
+    "rss_peak_delta_bytes": 1056768,
+    "async_submit_ms": 0.032400002965005115,
+    "async_prepare_ms": 24.35606099970755,
+    "async_prepare_off_caller_thread": true,
+    "all_checks_pass": true
+  }
+}

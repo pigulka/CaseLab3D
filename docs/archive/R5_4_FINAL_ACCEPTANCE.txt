@@ -1,0 +1,29 @@
+================================================================================
+     CASELAB3D R5.4 WEB BLOCK FREEZE ACCEPTANCE MATRIX
+================================================================================
+  [INPUT BASELINE] R5.3 SHA256                           : f5b784f47cebb453145eac65f9a4dd0ee373a9b4ac806bbb23c3a468f88c79bb
+  [COLLECTION] Pytest nodes                              : 291
+  [PARTITION 1] R1 - R4                                  : 157/157 GREEN + 33 subtests (RC=0)
+  [PARTITION 2] R5 - R7.7                                :  80/80  GREEN + 127 subtests (RC=0)
+  [PARTITION 3] Post-R7.7 / Z                            :  54/54  GREEN + 26 subtests (RC=0)
+  [TOTAL COVERAGE]                                       : 291/291 GREEN + 186/186 subtests
+  [WARNINGS POLICY] filterwarnings = error               : 0 WARNINGS / 0 ERRORS
+  ------------------------------------------------------------------------------
+  [R5 WEB BOUNDARY SUITE]                                : 30/30 GREEN (RC=0)
+  [R5.2 + R5.3 FREEZE CONTRACT]                          : 10/10 GREEN (RC=0)
+  [WEB BYPASS SCANNER]                                   : 0 VIOLATIONS
+  [PRODUCTION READ-ONLY]                                 : 283 FILES / 0 CHANGED
+================================================================================
+  [MASTER GUARDRAIL]                                     : 5/5 GREEN (RC=0)
+  [COMPILATION] py_compile                               : 347/347 OK
+  [FRONTEND CHECK] node --check web/app.js               : PASS (RC=0)
+  [NODE MOCK CONTRACT]                                    : PASS (RC=0)
+  [RELEASE SMOKE] release_smoke_test.py                  : Z160 PASS (RC=0)
+  [STATIC GEOMETRY & SCAD]                               : 17/17 BIT-IDENTICAL
+  [GENERATED DYNAMIC SCAD]                               : 10/10 BIT-IDENTICAL
+================================================================================
+  [SINGLE-PROCESS NOTE] Full python -m pytest             : NOT GREEN; known lifecycle timeout reproduced
+  [ACCEPTANCE STRATEGY] Deterministic disjoint partitions : PASS / 100% node coverage
+================================================================================
+  DECISION                                                : R5.4 PASS / R5 BLOCK CLOSED
+================================================================================

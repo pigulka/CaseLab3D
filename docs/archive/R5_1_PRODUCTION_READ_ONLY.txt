@@ -1,0 +1,10 @@
+R5.1 PRODUCTION READ-ONLY VERIFICATION
+
+BEFORE / AFTER SHA256:
+609feb142fc9255b772018905b64704e3f1658b3dd0e5705d6625cab213e9da6  caselab_web_server.py
+4a33c3e1a6aee0947bc1252edbaa640f244a5fbbffa25efd50fd483af94c0e67  web/app.js
+eb3ad7ccd204f7739d13b4a0e410d7e876568eb2544867d9b9e1744aa683a41a  caselab_geometry/parameter_contract.py
+8d8eb4ef1eaa58199cba9a46fda1470f1030ce8388e33fed03706cada3427fa2  caselab_core/async_exporter.py
+
+DIFF: NONE
+RESULT: PASS

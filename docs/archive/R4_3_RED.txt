@@ -1,0 +1,160 @@
+FFFFF                                                                    [100%]
+=================================== FAILURES ===================================
+____ TestR43WizardHardwareDecoupling.test_01_public_replace_boundary_exists ____
+
+self = <test_r4_3_wizards_hardware_decoupling.TestR43WizardHardwareDecoupling testMethod=test_01_public_replace_boundary_exists>
+
+    def test_01_public_replace_boundary_exists(self):
+>       self.assertTrue(callable(getattr(ProjectController, "replace_model_collection", None)))
+E       AssertionError: False is not true
+
+tools/test_r4_3_wizards_hardware_decoupling.py:70: AssertionError
+_ TestR43WizardHardwareDecoupling.test_02_replace_preserves_identity_and_emits_one_event _
+
+self = <test_r4_3_wizards_hardware_decoupling.TestR43WizardHardwareDecoupling testMethod=test_02_replace_preserves_identity_and_emits_one_event>
+
+    def test_02_replace_preserves_identity_and_emits_one_event(self):
+        c = controller()
+        app = App(holes=[{"name": "A", "x": 1.0}, {"name": "B", "x": 2.0}])
+        c.bind(app)
+        identity = id(app.holes)
+        seen = []
+        token = c.events.subscribe("project.model.changed", seen.append, weak=False)
+        try:
+>           result = c.replace_model_collection(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+                "holes",
+                [{"name": "A", "x": 10.0}, {"name": "C", "x": 3.0}],
+                app=app,
+                source="R4.3:test",
+            )
+E           AttributeError: 'ProjectController' object has no attribute 'replace_model_collection'
+
+tools/test_r4_3_wizards_hardware_decoupling.py:80: AttributeError
+_ TestR43WizardHardwareDecoupling.test_03_replace_noop_is_silent_and_deterministic _
+
+self = <test_r4_3_wizards_hardware_decoupling.TestR43WizardHardwareDecoupling testMethod=test_03_replace_noop_is_silent_and_deterministic>
+
+    def test_03_replace_noop_is_silent_and_deterministic(self):
+        c = controller()
+        source = [{"name": "A", "x": 1.0}, {"name": "B", "x": 2.0}]
+        app = App(holes=copy.deepcopy(source))
+        c.bind(app)
+        before_revision = c.core.state.revision
+>       result = c.replace_model_collection("holes", copy.deepcopy(source), app=app, source="R4.3:test")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'ProjectController' object has no attribute 'replace_model_collection'
+
+tools/test_r4_3_wizards_hardware_decoupling.py:102: AttributeError
+_ TestR43WizardHardwareDecoupling.test_04_remaining_hardware_tabs_do_not_mutate_self_holes_directly _
+
+self = <test_r4_3_wizards_hardware_decoupling.TestR43WizardHardwareDecoupling testMethod=test_04_remaining_hardware_tabs_do_not_mutate_self_holes_directly>
+
+    def test_04_remaining_hardware_tabs_do_not_mutate_self_holes_directly(self):
+>       self.assertEqual(_direct_hole_mutations(HW, "self"), [])
+E       AssertionError: Lists differ: [(5587, 'subscript'), (5636, 'subscript'),[490 chars]nd')] != []
+E       
+E       First list contains 26 additional elements.
+E       First extra element 0:
+E       (5587, 'subscript')
+E       
+E       + []
+E       - [(5587, 'subscript'),
+E       -  (5636, 'subscript'),
+E       -  (5740, 'subscript'),
+E       -  (5929, 'subscript'),
+E       -  (6184, 'subscript'),
+E       -  (6553, 'subscript'),
+E       -  (6579, 'subscript'),
+E       -  (6621, 'subscript'),
+E       -  (6695, 'subscript'),
+E       -  (6702, 'subscript'),
+E       -  (6732, 'subscript'),
+E       -  (6825, 'subscript'),
+E       -  (6874, 'subscript'),
+E       -  (6927, 'subscript'),
+E       -  (6958, 'subscript'),
+E       -  (7072, 'subscript'),
+E       -  (7084, 'subscript'),
+E       -  (7333, 'append'),
+E       -  (7484, 'append'),
+E       -  (7722, 'subscript'),
+E       -  (7793, 'subscript'),
+E       -  (7798, 'subscript'),
+E       -  (7819, 'subscript'),
+E       -  (8638, 'subscript'),
+E       -  (8908, 'subscript'),
+E       -  (8936, 'append')]
+
+tools/test_r4_3_wizards_hardware_decoupling.py:111: AssertionError
+_ TestR43WizardHardwareDecoupling.test_05_wizards_do_not_bypass_controller_for_holes_or_texts _
+
+self = <test_r4_3_wizards_hardware_decoupling.TestR43WizardHardwareDecoupling testMethod=test_05_wizards_do_not_bypass_controller_for_holes_or_texts>
+
+    def test_05_wizards_do_not_bypass_controller_for_holes_or_texts(self):
+        offenders = []
+        for path in WIZARDS:
+            offenders.extend((path.name, line, kind) for line, kind in _direct_hole_mutations(path, "app"))
+            text = path.read_text(encoding="utf-8")
+            for needle in (
+                "app.project_core.replace_holes(",
+                "app.project_core.replace_texts(",
+                "app.holes[:] =",
+            ):
+                if needle in text:
+                    offenders.append((path.name, 0, needle))
+>       self.assertEqual(offenders, [])
+E       AssertionError: Lists differ: [('new_case_wizard.py', 1892, 'append'), ([1440 chars] =')] != []
+E       
+E       First list contains 32 additional elements.
+E       First extra element 0:
+E       ('new_case_wizard.py', 1892, 'append')
+E       
+E       Diff is 1588 characters long. Set self.maxDiff to None to see it.
+
+tools/test_r4_3_wizards_hardware_decoupling.py:125: AssertionError
+=========================== short test summary info ============================
+FAILED tools/test_r4_3_wizards_hardware_decoupling.py::TestR43WizardHardwareDecoupling::test_01_public_replace_boundary_exists - AssertionError: False is not true
+FAILED tools/test_r4_3_wizards_hardware_decoupling.py::TestR43WizardHardwareDecoupling::test_02_replace_preserves_identity_and_emits_one_event - AttributeError: 'ProjectController' object has no attribute 'replace_model_collection'
+FAILED tools/test_r4_3_wizards_hardware_decoupling.py::TestR43WizardHardwareDecoupling::test_03_replace_noop_is_silent_and_deterministic - AttributeError: 'ProjectController' object has no attribute 'replace_model_collection'
+FAILED tools/test_r4_3_wizards_hardware_decoupling.py::TestR43WizardHardwareDecoupling::test_04_remaining_hardware_tabs_do_not_mutate_self_holes_directly - AssertionError: Lists differ: [(5587, 'subscript'), (5636, 'subscript'),[490 chars]nd')] != []
+
+First list contains 26 additional elements.
+First extra element 0:
+(5587, 'subscript')
+
++ []
+- [(5587, 'subscript'),
+-  (5636, 'subscript'),
+-  (5740, 'subscript'),
+-  (5929, 'subscript'),
+-  (6184, 'subscript'),
+-  (6553, 'subscript'),
+-  (6579, 'subscript'),
+-  (6621, 'subscript'),
+-  (6695, 'subscript'),
+-  (6702, 'subscript'),
+-  (6732, 'subscript'),
+-  (6825, 'subscript'),
+-  (6874, 'subscript'),
+-  (6927, 'subscript'),
+-  (6958, 'subscript'),
+-  (7072, 'subscript'),
+-  (7084, 'subscript'),
+-  (7333, 'append'),
+-  (7484, 'append'),
+-  (7722, 'subscript'),
+-  (7793, 'subscript'),
+-  (7798, 'subscript'),
+-  (7819, 'subscript'),
+-  (8638, 'subscript'),
+-  (8908, 'subscript'),
+-  (8936, 'append')]
+FAILED tools/test_r4_3_wizards_hardware_decoupling.py::TestR43WizardHardwareDecoupling::test_05_wizards_do_not_bypass_controller_for_holes_or_texts - AssertionError: Lists differ: [('new_case_wizard.py', 1892, 'append'), ([1440 chars] =')] != []
+
+First list contains 32 additional elements.
+First extra element 0:
+('new_case_wizard.py', 1892, 'append')
+
+Diff is 1588 characters long. Set self.maxDiff to None to see it.
+5 failed in 0.47s

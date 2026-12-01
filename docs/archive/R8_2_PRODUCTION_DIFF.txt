@@ -1,0 +1,30 @@
+CASELAB3D R8.2 PRODUCTION DIFFERENTIAL vs R8.1
+Baseline SHA256: 018d4f2e2c46cf0430b8eb9b99e1bd20540cf3154f36a5e337432337649ab647
+
+CHANGED PRODUCTION FILES (8):
+  caselab_core/command_dispatcher.py
+  caselab_core/command_manifest.py
+  caselab_core/project_controller.py
+  caselab_core/shared_api.py
+  caselab_web_server.py
+  web/app.js
+  web/index.html
+  web/style.css
+
+ADDED PRODUCTION FILES (1):
+  caselab_core/placement_engine.py
+
+REMOVED PRODUCTION FILES (0)
+
+TEST/DOCUMENTATION CHANGES (not production scope):
+  docs/R7_1_COMMAND_CONTRACT.md
+  tools/test_r1_2_collection_boundary.py
+  tools/test_r1_3_environment_uniformity.py
+  tools/test_r7_2_headless_command_api.py
+  tools/test_r7_shared_command_contract.py
+  tools/test_r8_2_smart_placement_contract.py [new]
+  tools/test_r8_2_smart_placement_contract.js [new]
+
+RUNTIME DRIFT:
+  web/runtime/desktop_project.json : restored bit-for-bit from R8.1
+  web/runtime/mini3d_exact.json    : restored bit-for-bit from R8.1

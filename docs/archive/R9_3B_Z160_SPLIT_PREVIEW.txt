@@ -1,0 +1,1 @@
+Z160 split display preview: one physical TFT + clipped BODY/LID window PASS

@@ -1,0 +1,33 @@
+         1094401 function calls (887025 primitive calls) in 0.342 seconds
+
+   Ordered by: cumulative time
+   List reduced from 246 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.343    0.343 <stdin>:15(<lambda>)
+        1    0.000    0.000    0.342    0.342 test_r6_1_performance_benchmark.py:156(benchmark_scad_generation)
+        4    0.000    0.000    0.341    0.085 caselab_web_server.py:581(generate_scad_via_core)
+        4    0.000    0.000    0.294    0.073 shared_api.py:138(generate_scad)
+      8/4    0.000    0.000    0.271    0.068 scad_service.py:167(generate_result)
+187916/136    0.131    0.000    0.258    0.002 copy.py:119(deepcopy)
+ 4720/160    0.045    0.000    0.257    0.002 copy.py:218(_deepcopy_dict)
+        1    0.000    0.000    0.256    0.256 test_r6_1_performance_benchmark.py:69(_measure)
+        3    0.000    0.000    0.256    0.085 test_r6_1_performance_benchmark.py:163(<lambda>)
+      8/4    0.000    0.000    0.232    0.058 scad_builder.py:110(build)
+      8/4    0.000    0.000    0.226    0.057 scad_builder.py:101(add_geometry)
+        4    0.000    0.000    0.207    0.052 caselab_web_server.py:234(<lambda>)
+        4    0.000    0.000    0.207    0.052 caselab_web_server.py:564(generate_full_scad)
+        4    0.000    0.000    0.159    0.040 foundation.py:1116(generate_scad)
+        4    0.000    0.000    0.140    0.035 scad_service.py:187(generate)
+      588    0.001    0.000    0.138    0.000 copy.py:192(_deepcopy_list)
+        8    0.000    0.000    0.094    0.012 caselab_web_server.py:537(prepare_full_project)
+        8    0.000    0.000    0.094    0.012 project_controller.py:275(migrate_project_dict)
+        8    0.000    0.000    0.094    0.012 project_repository.py:55(migrate_project_dict)
+        4    0.000    0.000    0.091    0.023 foundation.py:992(generate_rectangular_scad)
+      8/4    0.002    0.000    0.091    0.023 scad_generation.py:5413(generate_rectangular_scad)
+        8    0.000    0.000    0.057    0.007 project_repository.py:29(validate_project_dict)
+   385312    0.049    0.000    0.049    0.000 {method 'get' of 'dict' objects}
+        8    0.000    0.000    0.041    0.005 scad_builder.py:152(create)
+        8    0.001    0.000    0.041    0.005 scad_builder.py:43(__init__)
+
+

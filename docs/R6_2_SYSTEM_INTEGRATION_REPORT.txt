@@ -1,0 +1,89 @@
+CaseLab3D Z160 — R6.2 SYSTEM INTEGRATION REPORT
+================================================
+
+Cel
+---
+Dekompozycja historycznego caselab_runtime na warstwę importowalną headless,
+ujednolicenie dostępu GUI do domeny przez UIStateManager oraz zamknięcie
+mutującego I/O za jawnymi adapterami.
+
+Master Guardrail R6.1 — przed R6.2
+----------------------------------
+CORE_LAYER:             0
+RUNTIME_LAYER:        142
+GUI_LAYER:             50
+FILESYSTEM_IO:        153
+COMPUTE_GUI_IMPORT:     0
+TOTAL:                345
+
+Master Guardrail R6.1 — po R6.2
+-------------------------------
+CORE_LAYER:             0
+RUNTIME_LAYER:          0
+GUI_LAYER:              0
+FILESYSTEM_IO:          0
+COMPUTE_GUI_IMPORT:     0
+TOTAL:                  0
+
+Zmiany architektoniczne
+-----------------------
+1. caselab_runtime/ui_bridge.py
+   - jawny RuntimeUIBridge dla Tkintera i konkretnych komponentów caselab_ui,
+   - lazy resolution: import runtime nie ładuje Tk ani GUI,
+   - możliwość rejestracji resolvera przez composition root.
+
+2. caselab_app/ui_state_manager.py
+   - gateway domain_symbol()/domain_module() dla warstwy caselab_ui,
+   - gateway io_adapter() do zarejestrowanego adaptera I/O,
+   - GUI nie importuje bezpośrednio core/runtime/geometry/legacy app.
+
+3. caselab_core/io_port.py
+   - ApplicationFileSystemPort rozszerza ExportFileSystemPort,
+   - zachowuje semantykę pathlib/os/shutil/tempfile/open,
+   - wszystkie wykrywane przez guardrail mutacje storage przechodzą przez port.
+
+4. caselab_app/__init__.py
+   - lazy public export CaseLabApp/run_application,
+   - usunięty cykl importów przy lekkim imporcie ui_state_manager/event dispatcher.
+
+5. project_parameters.py
+   - zależność reference_lid_compat skierowana do caselab_core zamiast caselab_app.
+
+Zakres zmian źródłowych względem R5.4
+--------------------------------------
+Zmodyfikowane pliki produkcyjne: 84
+Nowe pliki produkcyjne:            2
+Usunięte pliki:                    0
+
+Rozkład zmian:
+- caselab_runtime: 56 zmienionych + ui_bridge.py
+- caselab_ui:      21 zmienionych
+- caselab_core:     5 zmienionych + io_port.py
+- caselab_app:      4 zmienione
+- caselab_geometry: 0 zmian
+
+Headless import smoke
+---------------------
+Importowane moduły:
+- caselab_runtime.preview_state_refresh
+- caselab_runtime.preview_tools_overlays
+- caselab_runtime.project_audit
+- caselab_runtime.app_bootstrap_workspace
+
+Po imporcie:
+TK_MODULES = 0
+UI_MODULES = 0
+HEADLESS_RUNTIME_IMPORTS_OK = True
+
+Regresja
+--------
+R1: 56/56 GREEN
+R2: 10/10 GREEN
+R3: 16/16 GREEN
+R4: 18/18 GREEN
+R5: 15/15 GREEN
+TOTAL: 115/115 GREEN
+
+Master guardrail R6.1: 5/5 GREEN
+py_compile: 308 plików / 0 błędów
+import caselab_app.application: OK

@@ -1,0 +1,26 @@
+R9.3D4 — TFT NATIVE KEYBOARD FOCUS FIX — ACCEPTANCE
+
+Observed user regression addressed:
+- movable TFT: mouse drag PASS
+- lock/unlock PASS
+- arrow keys were not received after drag because native WebView2 focus could win after delayed Mini3D sync
+
+Production fix:
+- guarded display keyboard capture remains authoritative
+- focus_set + focus_force
+- Windows native user32.SetFocus(canvas HWND)
+- focus recovery after idle + 90 / 280 / 620 ms
+- display drag release restarts the guarded focus-recovery window
+- display arrow redraw keeps the capture alive for subsequent key presses
+
+Validation:
+- focused D1/D2/D3/D4 + roundtrip + R1 infrastructure: 24/24 PASS
+- all R9 tests under Xvfb: 207 PASS + 7 subtests PASS
+- full pytest collection boundary: 528 tests collected
+- Z144 display move: PASS
+- Z151 keyboard nudge: PASS
+- Z153 immediate display lock: PASS
+- Z154 display selection sync: PASS
+- py_compile changed production file: PASS
+
+No geometry/OpenSCAD/STL generator changes.

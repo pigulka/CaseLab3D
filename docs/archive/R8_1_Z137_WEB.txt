@@ -1,0 +1,3 @@
+PASS Z137: izolacja projektów, ściany, TFT roundtrip, walidacja, blokady, stabilne ID, kopie
+PASS Z137/R7.4: formularz otworu wysyła hole.update; normalizacja średnicy i metadanych należy do core
+RC=0

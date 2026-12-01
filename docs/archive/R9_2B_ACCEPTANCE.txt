@@ -1,0 +1,37 @@
+CaseLab 3D — R9.2B POST-RESIZE RENDERER PARITY — ACCEPTANCE
+
+Baseline: R9_2A3
+Scope: R9.0-012 / 2D + FAST Mini3D consistency after W/L/H bounds repair
+
+TDD:
+- tools/test_r9_2b_resize_renderer_parity.py
+- RED before production patch: 4/4 failed
+- GREEN after patch: 4/4 passed
+
+Validation:
+- R9 suite: 79 PASS + 4 subtests
+- R8 + R9: 94 PASS + 4 subtests
+- R3: 31 PASS + 31 subtests
+- R4 + R5: 68 PASS
+- R1 collection/environment contracts: 8 PASS
+- canonical collection: 400 tests
+- py_compile: 377/377 PASS
+- node --check web/live_viewer.js: PASS
+- node --check web/app.js: PASS
+- release_smoke_test.py --pytest-gate (Z160): PASS
+
+Production diff vs R9_2A3:
+- caselab_runtime/parameter_edit_history.py only
+
+Geometry production sources:
+- caselab_geometry/scad_generation.py: identical to R9_2A3
+- caselab_core/project_bounds_audit.py: identical to R9_2A3
+
+Test baseline maintenance:
+- R3 SCAD SHA expectations re-anchored to the already accepted R9.2A3 snap-receiver
+  geometry. No R9.2B geometry source change was made.
+
+Known pre-existing architecture guardrail findings retained from R9_2A3:
+- caselab_ui/embedded_webview2.py raw mutating I/O (.write_text / os.replace)
+- caselab_runtime/parameter_edit_history.py direct tkinter dependency
+R9.2B does not add a new guardrail category/finding.

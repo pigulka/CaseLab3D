@@ -1,0 +1,25 @@
+================================================================================
+       CASELAB3D R5.2 WEB ROUTE DECOUPLING ACCEPTANCE MATRIX
+================================================================================
+  [BASELINE] R5.1 SHA256                              : 3982f1fa9aaf6423c699689814f932a1efa9a53743355966a56ec70ebad6af5f
+  [RED CONTRACT] test_r5_2_web_route_decoupling.py    : 0/5 GREEN, 5/5 RED
+  [GREEN CONTRACT] test_r5_2_web_route_decoupling.py  : 5/5 GREEN, RC=0
+  [WEB BYPASS SCANNER] Direct route/core bypasses     : 8 -> 0
+  ------------------------------------------------------------------------------
+  [COLLECTION] Canonical pytest nodes                  : 286
+  [SEGMENT R1-R4]                                      : 157/157 GREEN + 33 subtests, RC=0
+  [SEGMENT R5-R7.7]                                    : 75/75 GREEN + 127 subtests, RC=0
+  [SEGMENT post-R7.7]                                  : 54/54 GREEN + 26 subtests, RC=0
+  [TOTAL COVERAGE]                                     : 286/286 GREEN + 186 subtests
+  [WARNINGS POLICY] filterwarnings=error               : 0 warnings/errors
+  ------------------------------------------------------------------------------
+  [MASTER GUARDRAIL]                                   : 5/5 GREEN, 0 violations, RC=0
+  [PY_COMPILE] .py + .pyw                              : 346/346 OK
+  [FRONTEND] node --check web/app.js                   : PASS, RC=0
+  [RELEASE SMOKE] tools/release_smoke_test.py          : Z160 PASS, RC=0
+  [GEOMETRY/SCAD SOURCES]                              : 17/17 BIT-IDENTICAL
+  [GENERATED SCAD] canonical projects                  : 10/10 BIT-IDENTICAL
+  [PRODUCTION DIFF]                                    : 2 changed / 0 added / 0 removed
+================================================================================
+  DECISION: R5.2 PASS
+================================================================================

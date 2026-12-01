@@ -1,0 +1,22 @@
+================================================================================
+      CASELAB3D R8.3 DETERMINISTIC PYTEST COVERAGE
+================================================================================
+  Collection total                                      : 321 tests
+  Partition nodes 001-032                               : 32/32 GREEN (RC=0)
+  Partition nodes 033-064                               : 32/32 GREEN (RC=0) + 2 subtests
+  Partition nodes 065-096                               : 32/32 GREEN (RC=0)
+  Partition nodes 097-128                               : 32/32 GREEN (RC=0) + 31 subtests
+  Partition nodes 129-160                               : 32/32 GREEN (RC=0)
+  Partition nodes 161-187                               : 27/27 GREEN (RC=0)
+  R6.1 benchmarks nodes 188-192                         :  5/5  GREEN (each RC=0)
+  Partition nodes 193-215                               : 23/23 GREEN (RC=0) + 36 subtests
+  Partition nodes 216-227                               : 12/12 GREEN (RC=0)
+  Partition nodes 228-245                               : 18/18 GREEN (RC=0)
+  Partition nodes 246-279                               : 34/34 GREEN (RC=0) + 118 subtests
+  Partition nodes 280-305                               : 26/26 GREEN (RC=0) + 11 subtests
+  Partition nodes 306-321                               : 16/16 GREEN (RC=0)
+  ------------------------------------------------------------------------------
+  TOTAL                                                  : 321/321 GREEN
+  Internal functional subtests                           : 198/198 GREEN
+  Strict filterwarnings=error                            : 0 warnings / 0 errors
+================================================================================

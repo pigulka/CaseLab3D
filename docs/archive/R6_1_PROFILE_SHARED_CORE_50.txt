@@ -1,0 +1,38 @@
+         12720849 function calls (10217793 primitive calls) in 3.742 seconds
+
+   Ordered by: cumulative time
+   List reduced from 57 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.003    0.003    3.743    3.743 <stdin>:7(run)
+       50    0.004    0.000    3.740    0.075 shared_api.py:116(dispatch_command)
+2443986/5626    1.784    0.000    3.420    0.001 copy.py:119(deepcopy)
+62798/5676    0.573    0.000    3.393    0.001 copy.py:218(_deepcopy_dict)
+      448    0.007    0.000    2.490    0.006 command_manifest.py:438(canonical_project_snapshot)
+       50    0.003    0.000    2.310    0.046 command_dispatcher.py:90(execute)
+    11257    0.019    0.000    1.883    0.000 copy.py:192(_deepcopy_list)
+      248    0.001    0.000    1.597    0.006 command_manifest.py:473(project_fingerprint)
+       50    0.001    0.000    0.610    0.012 command_manifest.py:479(build_command_result)
+  4941060    0.587    0.000    0.587    0.000 {method 'get' of 'dict' objects}
+       99    0.000    0.000    0.553    0.006 command_dispatcher.py:82(snapshot)
+       50    0.001    0.000    0.272    0.005 shared_api.py:39(normalize_project)
+       50    0.000    0.000    0.248    0.005 command_dispatcher.py:50(to_dict)
+       50    0.001    0.000    0.248    0.005 command_dispatcher.py:40(from_mapping)
+  2597722    0.241    0.000    0.241    0.000 {built-in method builtins.id}
+     2238    0.007    0.000    0.228    0.000 __init__.py:183(dumps)
+     2238    0.004    0.000    0.220    0.000 encoder.py:183(encode)
+     2238    0.214    0.000    0.214    0.000 encoder.py:205(iterencode)
+      498    0.007    0.000    0.165    0.000 text_aliases.py:30(merge_text_aliases)
+  2369931    0.162    0.000    0.162    0.000 copy.py:173(_deepcopy_atomic)
+    74055    0.038    0.000    0.057    0.000 copy.py:232(_keep_alive)
+     1990    0.014    0.000    0.053    0.000 text_aliases.py:8(_semantic_key)
+19025/11553    0.005    0.000    0.016    0.000 {built-in method builtins.isinstance}
+    97633    0.015    0.000    0.015    0.000 {method 'append' of 'list' objects}
+     3736    0.003    0.000    0.012    0.000 typing.py:1374(__instancecheck__)
+      248    0.011    0.000    0.011    0.000 {method 'encode' of 'str' objects}
+      248    0.010    0.000    0.010    0.000 {built-in method _hashlib.openssl_sha256}
+    62998    0.010    0.000    0.010    0.000 {method 'items' of 'dict' objects}
+     3736    0.003    0.000    0.009    0.000 typing.py:1665(__subclasscheck__)
+      100    0.000    0.000    0.007    0.000 command_manifest.py:424(validate_command_payload)
+
+

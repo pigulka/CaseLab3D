@@ -1,0 +1,7 @@
+{
+  "parity_cases": 45,
+  "old_validation_ms_per_op": 0.8489301173998683,
+  "fast_validation_ms_per_op": 0.0055376807998982255,
+  "speedup_x": 153.30065926072706
+}
+PASS R8.4P1 dimension validation fast path

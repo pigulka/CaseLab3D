@@ -1,0 +1,179 @@
+"""R1.7.12 AST boundary: transaction_layer nie może znać push_undo_snapshot.
+
+Test analizuje wyłącznie kod źródłowy:
+
+    caselab_core/transaction_layer.py
+
+Nie importuje ani nie wykonuje modułu produkcyjnego.
+
+Stan oczekiwany dla bieżącego kodu przed refaktoryzacją R1.7.12:
+    RED (FAIL)
+
+Powodem RED mają być istniejące odwołania do ``push_undo_snapshot``.
+Po przyszłym wydzieleniu wywołania Undo do portu test ma przejść na GREEN
+bez zmiany kontraktu TransactionManager.
+"""
+
+from __future__ import annotations
+
+import ast
+from pathlib import Path
+import unittest
+
+
+class TransactionPushUndoAstBoundaryTests(unittest.TestCase):
+    """R1.7.12 — statyczna granica architektoniczna push_undo_snapshot."""
+
+    TARGET_NAME = "push_undo_snapshot"
+    MASKING_FUNCTIONS = {"getattr", "hasattr"}
+
+    def setUp(self) -> None:
+        project_root = Path(__file__).resolve().parents[1]
+        self.target_file = (
+            project_root / "caselab_core" / "transaction_layer.py"
+        )
+
+    @staticmethod
+    def _call_name(node: ast.Call) -> str | None:
+        """Zwraca nazwę getattr/hasattr, jeśli wywołanie dotyczy built-inu.
+
+        Obsługiwane formy:
+            getattr(...)
+            hasattr(...)
+            builtins.getattr(...)
+            builtins.hasattr(...)
+
+        Dowolne ``obj.getattr(...)`` lub ``obj.hasattr(...)`` nie jest
+        traktowane jako built-in.
+        """
+        func = node.func
+
+        if isinstance(func, ast.Name):
+            return func.id
+
+        if (
+            isinstance(func, ast.Attribute)
+            and isinstance(func.value, ast.Name)
+            and func.value.id == "builtins"
+        ):
+            return func.attr
+
+        return None
+
+    def test_transaction_layer_has_no_direct_push_undo_snapshot_reference(
+        self,
+    ) -> None:
+        self.assertTrue(
+            self.target_file.is_file(),
+            f"Brak pliku produkcyjnego: {self.target_file}",
+        )
+
+        source = self.target_file.read_text(encoding="utf-8")
+        tree = ast.parse(source, filename=str(self.target_file))
+
+        # Klucz: (linia, kolumna_0_based)
+        # Wartość: opis naruszenia.
+        #
+        # Użycie słownika zapobiega podwójnemu raportowaniu tego samego
+        # literału, gdy jest jednocześnie argumentem getattr()/hasattr().
+        violations: dict[tuple[int, int], str] = {}
+
+        for node in ast.walk(tree):
+            # Przypadek 1:
+            #     app.push_undo_snapshot
+            #     self.push_undo_snapshot
+            #     dowolny_obiekt.push_undo_snapshot
+            if (
+                isinstance(node, ast.Attribute)
+                and node.attr == self.TARGET_NAME
+            ):
+                location = (
+                    int(getattr(node, "lineno", 0) or 0),
+                    int(getattr(node, "col_offset", 0) or 0),
+                )
+                violations[location] = "Attribute(.push_undo_snapshot)"
+                continue
+
+            # Przypadek 2:
+            #     getattr(app, "push_undo_snapshot", ...)
+            #     hasattr(app, "push_undo_snapshot")
+            if isinstance(node, ast.Call):
+                call_name = self._call_name(node)
+
+                if (
+                    call_name in self.MASKING_FUNCTIONS
+                    and len(node.args) >= 2
+                ):
+                    attribute_name = node.args[1]
+
+                    if (
+                        isinstance(attribute_name, ast.Constant)
+                        and isinstance(attribute_name.value, str)
+                        and attribute_name.value == self.TARGET_NAME
+                    ):
+                        location = (
+                            int(
+                                getattr(
+                                    attribute_name,
+                                    "lineno",
+                                    0,
+                                )
+                                or 0
+                            ),
+                            int(
+                                getattr(
+                                    attribute_name,
+                                    "col_offset",
+                                    0,
+                                )
+                                or 0
+                            ),
+                        )
+                        violations[location] = (
+                            f'{call_name}(..., "{self.TARGET_NAME}", ...)'
+                        )
+                        continue
+
+            # Przypadek 3:
+            # Sama wiedza o legacy nazwie również narusza granicę, np.:
+            #
+            #     for name in ("...", "push_undo_snapshot"):
+            #         getattr(app, name, None)
+            #
+            # Dlatego dokładny literał ma zostać wykryty nawet wtedy, gdy
+            # nie jest bezpośrednim argumentem getattr()/hasattr().
+            if (
+                isinstance(node, ast.Constant)
+                and isinstance(node.value, str)
+                and node.value == self.TARGET_NAME
+            ):
+                location = (
+                    int(getattr(node, "lineno", 0) or 0),
+                    int(getattr(node, "col_offset", 0) or 0),
+                )
+
+                # Jeśli ta sama lokalizacja została już rozpoznana jako
+                # bezpośredni getattr/hasattr, zachowujemy dokładniejszy opis.
+                violations.setdefault(
+                    location,
+                    'StringLiteral("push_undo_snapshot")',
+                )
+
+        if violations:
+            details = "\n".join(
+                f"  - linia {line}, kolumna {column + 1}: {kind}"
+                for (line, column), kind in sorted(violations.items())
+            )
+
+            self.fail(
+                "Naruszenie granicy architektonicznej R1.7.12: "
+                "caselab_core/transaction_layer.py zawiera bezpośrednią "
+                f"wiedzę o '{self.TARGET_NAME}'.\n"
+                f"Znalezione miejsca:\n{details}\n"
+                "TransactionManager nie powinien bezpośrednio wywoływać "
+                "ani znać nazwy legacy metody push Undo."
+            )
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

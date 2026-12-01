@@ -1,0 +1,37 @@
+{
+  "release": "R9.7I",
+  "base_release": "R9.7H",
+  "purpose": "Runtime namespace hardening after manual hotfix acceptance",
+  "changed_vs_r97h": [
+    "caselab_runtime/app_workflow_actions.py",
+    "caselab_runtime/calibration_control_center.py",
+    "caselab_runtime/project_center_constraints.py",
+    "caselab_ui/wizards/new_case_wizard.py"
+  ],
+  "files": {
+    "caselab_runtime/calibration_control_center.py": {
+      "sha256": "301d1c05819818ec72836c453e7446f7ccfaaf5fac8f69fcbede152069ce3519",
+      "size": 97753,
+      "base_sha256": "d3714ba6ec401085f167ee0788ed8b8a956fa42c8e5899826c249d80cab85b83",
+      "base_size": 97742
+    },
+    "caselab_runtime/project_center_constraints.py": {
+      "sha256": "1537a839581a2b4c7037994c13c7008f31aa6ae1af0af6c3d750c9fb02f0e7e3",
+      "size": 58699,
+      "base_sha256": "ae09ef3457aa1da835428d6e494e75635d1b73844cae040f428ac0cef6f78038",
+      "base_size": 58687
+    },
+    "caselab_ui/wizards/new_case_wizard.py": {
+      "sha256": "8c9ff2b28f141862a3b7e19f94edf67af1820f4d63a35a777c03872d16ee6e4b",
+      "size": 139384,
+      "base_sha256": "fb036729264f137fab89f7ce1feee817c4083b990830a4b8dc08d0f56e8de240",
+      "base_size": 139373
+    },
+    "caselab_runtime/app_workflow_actions.py": {
+      "sha256": "52ad0124525ce221087576c139cc91896921d9101c1a12febd59c110e213d833",
+      "size": 13994,
+      "base_sha256": "e192e6c39bbbd1998d49c8676472a4e3c616ccb3b812ea1af132568a50653638",
+      "base_size": 13957
+    }
+  }
+}

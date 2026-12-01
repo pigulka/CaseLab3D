@@ -1,0 +1,725 @@
+{
+  "schema_version": 1,
+  "category": "Złącza",
+  "presets": {
+    "IEC C8 — ósemka": {
+      "name": "IEC C8 — ósemka",
+      "type": "rounded",
+      "w": 21.0,
+      "h": 11.0,
+      "radius": 3.5,
+      "note": "Otwór startowy pod gniazdo IEC C8. Sprawdź konkretny model i zatrzaski.",
+      "category": "Złącza",
+      "subcategory": "Zasilanie IEC",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "IEC C14 — panelowe": {
+      "name": "IEC C14 — panelowe",
+      "type": "rounded",
+      "w": 28.0,
+      "h": 20.0,
+      "radius": 2.0,
+      "note": "Otwór startowy pod panelowe IEC C14; wersje z filtrem mogą wymagać większego wycięcia.",
+      "category": "Złącza",
+      "subcategory": "Zasilanie IEC",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "IEC C14 — z kołnierzem 2 śruby": {
+      "name": "IEC C14 — z kołnierzem 2 śruby",
+      "type": "rounded",
+      "w": 28.0,
+      "h": 20.0,
+      "radius": 2.0,
+      "note": "Główne wycięcie IEC C14; otwory mocujące dodaj z presetu kompletnego poniżej.",
+      "category": "Złącza",
+      "subcategory": "Zasilanie IEC",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "IEC C14 komplet — 2 śruby 40 mm": {
+      "name": "IEC C14 komplet — 2 śruby 40 mm",
+      "type": "compound",
+      "w": 46.0,
+      "h": 22.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "IEC C14 główne",
+          "role": "main",
+          "type": "rounded",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 28.0,
+          "h": 20.0,
+          "radius": 2.0,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "IEC C14 śruba L",
+          "role": "left_screw",
+          "type": "circle",
+          "x": -20.0,
+          "y": 0,
+          "z": 0,
+          "w": 3.4,
+          "h": 3.4,
+          "radius": 1.7,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "IEC C14 śruba P",
+          "role": "right_screw",
+          "type": "circle",
+          "x": 20.0,
+          "y": 0,
+          "z": 0,
+          "w": 3.4,
+          "h": 3.4,
+          "radius": 1.7,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Kompletne wycięcie IEC C14 z dwoma otworami M3 w rozstawie 40 mm.",
+      "category": "Złącza",
+      "subcategory": "Zasilanie IEC",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "DC Jack 5.5 — gwint M8": {
+      "name": "DC Jack 5.5 — gwint M8",
+      "type": "circle",
+      "w": 8.3,
+      "h": 8.3,
+      "radius": 0.0,
+      "note": "Otwór pod popularne panelowe gniazdo DC 5.5/2.1 z tuleją około M8.",
+      "category": "Złącza",
+      "subcategory": "Zasilanie DC",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "DC Jack 5.5 — gwint M10": {
+      "name": "DC Jack 5.5 — gwint M10",
+      "type": "circle",
+      "w": 10.3,
+      "h": 10.3,
+      "radius": 0.0,
+      "note": "Otwór pod większe panelowe gniazdo DC 5.5/2.1 z tuleją około M10.",
+      "category": "Złącza",
+      "subcategory": "Zasilanie DC",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "XT30 panelowe": {
+      "name": "XT30 panelowe",
+      "type": "rounded",
+      "w": 16.5,
+      "h": 9.0,
+      "radius": 1.5,
+      "note": "Otwór startowy pod panelowy adapter XT30.",
+      "category": "Złącza",
+      "subcategory": "Zasilanie DC",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "XT60 panelowe": {
+      "name": "XT60 panelowe",
+      "type": "rounded",
+      "w": 21.5,
+      "h": 12.5,
+      "radius": 2.0,
+      "note": "Otwór startowy pod panelowy adapter XT60.",
+      "category": "Złącza",
+      "subcategory": "Zasilanie DC",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "Anderson Powerpole pojedynczy": {
+      "name": "Anderson Powerpole pojedynczy",
+      "type": "rounded",
+      "w": 8.5,
+      "h": 8.5,
+      "radius": 1.2,
+      "note": "Otwór startowy pod pojedynczy moduł Anderson Powerpole.",
+      "category": "Złącza",
+      "subcategory": "Zasilanie DC",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "Anderson Powerpole para": {
+      "name": "Anderson Powerpole para",
+      "type": "compound",
+      "w": 18.0,
+      "h": 9.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "Powerpole L",
+          "role": "main_left",
+          "type": "rounded",
+          "x": -4.6,
+          "y": 0,
+          "z": 0,
+          "w": 8.5,
+          "h": 8.5,
+          "radius": 1.2,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Powerpole P",
+          "role": "main_right",
+          "type": "rounded",
+          "x": 4.6,
+          "y": 0,
+          "z": 0,
+          "w": 8.5,
+          "h": 8.5,
+          "radius": 1.2,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Dwa sąsiadujące otwory pod parę Anderson Powerpole.",
+      "category": "Złącza",
+      "subcategory": "Zasilanie DC",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "RCA / CINCH panelowe": {
+      "name": "RCA / CINCH panelowe",
+      "type": "circle",
+      "w": 8.2,
+      "h": 8.2,
+      "radius": 0.0,
+      "note": "Otwór startowy pod panelowe gniazdo RCA/CINCH.",
+      "category": "Złącza",
+      "subcategory": "Audio / RCA",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "RCA stereo — para 20 mm": {
+      "name": "RCA stereo — para 20 mm",
+      "type": "compound",
+      "w": 28.0,
+      "h": 10.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "RCA L",
+          "role": "rca_left",
+          "type": "circle",
+          "x": -10.0,
+          "y": 0,
+          "z": 0,
+          "w": 8.2,
+          "h": 8.2,
+          "radius": 4.1,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "RCA P",
+          "role": "rca_right",
+          "type": "circle",
+          "x": 10.0,
+          "y": 0,
+          "z": 0,
+          "w": 8.2,
+          "h": 8.2,
+          "radius": 4.1,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Para otworów RCA w rozstawie 20 mm.",
+      "category": "Złącza",
+      "subcategory": "Audio / RCA",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "Jack audio 6.35 mm": {
+      "name": "Jack audio 6.35 mm",
+      "type": "circle",
+      "w": 10.2,
+      "h": 10.2,
+      "radius": 0.0,
+      "note": "Otwór startowy pod panelowe gniazdo jack 6.35 mm.",
+      "category": "Złącza",
+      "subcategory": "Audio / Jack",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "TOSLINK optyczne": {
+      "name": "TOSLINK optyczne",
+      "type": "rounded",
+      "w": 10.5,
+      "h": 9.5,
+      "radius": 1.2,
+      "note": "Otwór startowy pod panelowy nadajnik/odbiornik TOSLINK.",
+      "category": "Złącza",
+      "subcategory": "Audio / optyczne",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "U.FL / IPEX przepust przewodu": {
+      "name": "U.FL / IPEX przepust przewodu",
+      "type": "circle",
+      "w": 4.0,
+      "h": 4.0,
+      "radius": 0.0,
+      "note": "Mały przepust przewodu antenowego; nie jest otworem pod samo złącze U.FL.",
+      "category": "Złącza",
+      "subcategory": "SMA / antenowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "N-type panelowe": {
+      "name": "N-type panelowe",
+      "type": "circle",
+      "w": 16.2,
+      "h": 16.2,
+      "radius": 0.0,
+      "note": "Otwór centralny pod panelowe złącze typu N; kołnierz zależy od wersji.",
+      "category": "Złącza",
+      "subcategory": "SMA / antenowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "BNC kołnierz 4 śruby": {
+      "name": "BNC kołnierz 4 śruby",
+      "type": "compound",
+      "w": 32.0,
+      "h": 32.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "BNC główne",
+          "role": "main",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 13.0,
+          "h": 13.0,
+          "radius": 6.5,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "BNC śruba 1",
+          "role": "screw_1",
+          "type": "circle",
+          "x": -10,
+          "y": -10,
+          "z": -10,
+          "w": 3.2,
+          "h": 3.2,
+          "radius": 1.6,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "BNC śruba 2",
+          "role": "screw_2",
+          "type": "circle",
+          "x": 10,
+          "y": -10,
+          "z": -10,
+          "w": 3.2,
+          "h": 3.2,
+          "radius": 1.6,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "BNC śruba 3",
+          "role": "screw_3",
+          "type": "circle",
+          "x": -10,
+          "y": 10,
+          "z": 10,
+          "w": 3.2,
+          "h": 3.2,
+          "radius": 1.6,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "BNC śruba 4",
+          "role": "screw_4",
+          "type": "circle",
+          "x": 10,
+          "y": 10,
+          "z": 10,
+          "w": 3.2,
+          "h": 3.2,
+          "radius": 1.6,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Otwór centralny BNC z czterema otworami mocującymi.",
+      "category": "Złącza",
+      "subcategory": "SMA / antenowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "GX12 — korpus 12 mm": {
+      "name": "GX12 — korpus 12 mm",
+      "type": "circle",
+      "w": 12.3,
+      "h": 12.3,
+      "radius": 0.0,
+      "note": "Otwór pod popularne złącze lotnicze GX12.",
+      "category": "Złącza",
+      "subcategory": "GX / lotnicze",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "GX16 — korpus 16 mm": {
+      "name": "GX16 — korpus 16 mm",
+      "type": "circle",
+      "w": 16.3,
+      "h": 16.3,
+      "radius": 0.0,
+      "note": "Otwór pod popularne złącze lotnicze GX16.",
+      "category": "Złącza",
+      "subcategory": "GX / lotnicze",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "GX20 — korpus 20 mm": {
+      "name": "GX20 — korpus 20 mm",
+      "type": "circle",
+      "w": 20.3,
+      "h": 20.3,
+      "radius": 0.0,
+      "note": "Otwór pod popularne złącze lotnicze GX20.",
+      "category": "Złącza",
+      "subcategory": "GX / lotnicze",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "XLR 3-pin komplet — 2 śruby": {
+      "name": "XLR 3-pin komplet — 2 śruby",
+      "type": "compound",
+      "w": 35.0,
+      "h": 28.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "XLR główne",
+          "role": "main",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 24.0,
+          "h": 24.0,
+          "radius": 12.0,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "XLR śruba L",
+          "role": "left_screw",
+          "type": "circle",
+          "x": -14.0,
+          "y": 0,
+          "z": 0,
+          "w": 3.4,
+          "h": 3.4,
+          "radius": 1.7,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "XLR śruba P",
+          "role": "right_screw",
+          "type": "circle",
+          "x": 14.0,
+          "y": 0,
+          "z": 0,
+          "w": 3.4,
+          "h": 3.4,
+          "radius": 1.7,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Kompletne wycięcie pod typowe XLR z dwoma otworami M3.",
+      "category": "Złącza",
+      "subcategory": "XLR / przemysłowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "Terminal śrubowy 2-pin 5.08": {
+      "name": "Terminal śrubowy 2-pin 5.08",
+      "type": "rounded",
+      "w": 10.8,
+      "h": 8.5,
+      "radius": 1.0,
+      "note": "Okno startowe pod 2-pinowy terminal śrubowy raster 5.08 mm.",
+      "category": "Złącza",
+      "subcategory": "Terminale śrubowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "Terminal śrubowy 3-pin 5.08": {
+      "name": "Terminal śrubowy 3-pin 5.08",
+      "type": "rounded",
+      "w": 15.9,
+      "h": 8.5,
+      "radius": 1.0,
+      "note": "Okno startowe pod 3-pinowy terminal śrubowy raster 5.08 mm.",
+      "category": "Złącza",
+      "subcategory": "Terminale śrubowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "Terminal śrubowy 4-pin 5.08": {
+      "name": "Terminal śrubowy 4-pin 5.08",
+      "type": "rounded",
+      "w": 21.0,
+      "h": 8.5,
+      "radius": 1.0,
+      "note": "Okno startowe pod 4-pinowy terminal śrubowy raster 5.08 mm.",
+      "category": "Złącza",
+      "subcategory": "Terminale śrubowe",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "microSD — szczelina karty": {
+      "name": "microSD — szczelina karty",
+      "type": "slot",
+      "w": 13.0,
+      "h": 2.2,
+      "radius": 1.1,
+      "note": "Szczelina dostępu do karty microSD; położenie zależy od modułu.",
+      "category": "Złącza",
+      "subcategory": "Karty pamięci",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "SD pełna — szczelina karty": {
+      "name": "SD pełna — szczelina karty",
+      "type": "slot",
+      "w": 25.0,
+      "h": 3.0,
+      "radius": 1.5,
+      "note": "Szczelina dostępu do pełnowymiarowej karty SD.",
+      "category": "Złącza",
+      "subcategory": "Karty pamięci",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "Bezpiecznik panelowy 5x20 — M12": {
+      "name": "Bezpiecznik panelowy 5x20 — M12",
+      "type": "circle",
+      "w": 12.2,
+      "h": 12.2,
+      "radius": 0.0,
+      "note": "Otwór startowy pod typową oprawkę bezpiecznika 5x20 mm z gwintem około M12.",
+      "category": "Złącza",
+      "subcategory": "Bezpieczniki",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    },
+    "Bezpiecznik panelowy 6.3x32 — M15": {
+      "name": "Bezpiecznik panelowy 6.3x32 — M15",
+      "type": "circle",
+      "w": 15.2,
+      "h": 15.2,
+      "radius": 0.0,
+      "note": "Otwór startowy pod oprawkę bezpiecznika 6.3x32 mm.",
+      "category": "Złącza",
+      "subcategory": "Bezpieczniki",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ]
+    }
+  }
+}

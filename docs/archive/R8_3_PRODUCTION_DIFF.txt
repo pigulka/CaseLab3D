@@ -1,0 +1,19 @@
+R8.3 production differential vs frozen R8.2 baseline
+Baseline SHA256: 350de4c2353ba311aaabd86963ef605585ddb463419b203eb87ea21d2fa0e9a7
+
+CHANGED (7):
+  caselab_core/command_dispatcher.py
+  caselab_core/command_manifest.py
+  caselab_core/project_controller.py
+  caselab_core/shared_api.py
+  web/app.js
+  web/index.html
+  web/style.css
+
+ADDED (1):
+  caselab_core/preset_manager.py
+
+REMOVED (0)
+
+Test/documentation-only changes are intentionally excluded from the production scope.
+Runtime files modified by tests were restored byte-for-byte from R8.2 before packaging.

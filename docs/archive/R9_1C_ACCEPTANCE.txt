@@ -1,0 +1,32 @@
+CaseLab 3D — R9.1C BLANK BOX FIRST — ACCEPTANCE
+
+Baseline: R9_1B12.zip
+Scope: R9.0-009 / R9.1C Blank Box First
+
+TDD:
+- RED on untouched R9_1B12 baseline: suite RED (4 failed, 1 passed)
+- GREEN after implementation: 5/5 PASS
+
+Targeted regression:
+- R9.1C + R9.1A + R9.1B + Mini3D print guard + export filename + startup + Z135 + Z137:
+  54 passed, 15 subtests passed
+- Collection/environment boundary after adding R9 tests: 8/8 PASS; canonical collection count 380
+- Full Python/PYW py_compile: 371/371 PASS
+- release_smoke_test.py: Z160 PASS
+
+Architecture guardrail:
+- R9.1C introduces no new guardrail violation.
+- Baseline R9_1B12 and R9.1C both retain the same pre-existing findings:
+  * caselab_runtime/parameter_edit_history.py — direct tkinter imports
+  * caselab_ui/embedded_webview2.py — raw write_text/os.replace runtime-scale handoff
+- GUI-layer Core import introduced during development was removed; GUI_LAYER is GREEN.
+
+Geometry/SCAD:
+- No generator/reference geometry source file was modified by R9.1C.
+
+Behavior:
+- New Desktop project: holes/texts empty; optional hardware/features OFF.
+- New Web project: holes/texts/displays empty; PCB preview OFF.
+- LiPo, USB pocket, fixed TFT, movable TFT, PCB, posts, panels and optional helpers OFF.
+- Existing dimensions/basic construction defaults remain unchanged.
+- Existing SAFE Z46 / USB migration remains in apply_params(); saved projects are not rewritten by the new default contract.

@@ -1,0 +1,1375 @@
+{
+  "schema": 1,
+  "release": "R9.7D",
+  "baseline_archive": "R9_7C_OPTIONS_PANEL_COMPACTION.zip",
+  "baseline_archive_sha256": "5ee59459f021e06108148d3d432653d5f3b30ffc3f12d586a3b865aff0e45216",
+  "purpose": "Balanced stretch of the top Options panel: wider than R9.7C, still left-aligned and wrapped; Mini3D/geometry/export unchanged.",
+  "production_file_count": 340,
+  "production_tree_sha256": "e16f512c3d20112dd9174d9531c82f9cab4cd354e256152a4295325f77719c0c",
+  "accepted_ui_manifest_sha256": "de61c67b71e320c408f5b36df955059f9f5ae561978cd9719e665fa194c987a0",
+  "changed_vs_r97c": [
+    "caselab_ui/top_status_bar.py"
+  ],
+  "production_files": {
+    "BUILD_CASELAB3D_EXE.bat": {
+      "sha256": "b1b76df2f46a7d0120ba03d5bc7072b8981260d6c9eea761e019ee9ef75faab2",
+      "size": 5001
+    },
+    "CaseLab3D_Z160.pyw": {
+      "sha256": "2618b9365c370a040a957011106914b6d16d716d3862f56c45aa7ebd878b167a",
+      "size": 2376
+    },
+    "OTWORZ_KATALOG_PRESETOW.bat": {
+      "sha256": "76a07d2435dde81935d445a444a503cdd6355be2438af1cdcc3e6f8b4c755d01",
+      "size": 202
+    },
+    "OpenSCAD/openscad_config.backup.json": {
+      "sha256": "5e43e3578747e836f7dca7bbd66221c2aa9cc48a18f7681152b124288fa23cd2",
+      "size": 143
+    },
+    "OpenSCAD/openscad_config.json": {
+      "sha256": "5e43e3578747e836f7dca7bbd66221c2aa9cc48a18f7681152b124288fa23cd2",
+      "size": 143
+    },
+    "START_CASELAB_WEB.bat": {
+      "sha256": "9058831a332622216c750271032a001c0e93560af9ade7853b4976718712c940",
+      "size": 1236
+    },
+    "TESTUJ_CASELAB.bat": {
+      "sha256": "514eb559fb743018df5efeeb7a91bc63852029c61daa6b28ebe276b7ffe0087b",
+      "size": 566
+    },
+    "URUCHOM_CASELAB.bat": {
+      "sha256": "0e3870833d901bd09f1d6a72aa8e9daecdd0a9904037f2a3f3a404a80c7003ab",
+      "size": 1285
+    },
+    "URUCHOM_CASELAB_DIAGNOSTYKA.bat": {
+      "sha256": "eb4d690bfa5d59cd1ed409555e20f44bf3a5734a3ff76a7b1980b06ba5930a1f",
+      "size": 786
+    },
+    "caselab3d_config.json": {
+      "sha256": "79304865fe66387eb998fc11c0f014fa0a5a8115aa6ee19d945730ba54b14e5f",
+      "size": 4753
+    },
+    "caselab_app/__init__.py": {
+      "sha256": "7d69533228fa1943d54cf91f05ac6910b11c109077e542eadc5d85847749a41b",
+      "size": 610
+    },
+    "caselab_app/application.py": {
+      "sha256": "bb14ffe2aaa0356b7bf059907491e105b0b5b3ad35648533b1deabc9557a0530",
+      "size": 9356
+    },
+    "caselab_app/controller_delegates.py": {
+      "sha256": "7b9dc71596baf258a1c09c526764483698b718eea1cdaf36463d282701c51016",
+      "size": 190635
+    },
+    "caselab_app/foundation.py": {
+      "sha256": "b0964efb8c63e3aa16d7413908ccc839207dd99c17f4b4fb1b5422e0f898accb",
+      "size": 47033
+    },
+    "caselab_app/frozen_bootstrap.py": {
+      "sha256": "b9b0b01fd4b327a427d5b095a640bbab3eefcb5b442e74587372e636a4d2075b",
+      "size": 755
+    },
+    "caselab_app/reference_lid_compat.py": {
+      "sha256": "cc2cdeefc46c8d4709b1efa01d12e21574c830789e1fddc58b22cfb3e58d8c1e",
+      "size": 48
+    },
+    "caselab_app/resource_paths.py": {
+      "sha256": "5fc90bc90b9d9e0dedf5138b0cf8c5e4aee049a1c647c6364fd0f43bb040eede",
+      "size": 42
+    },
+    "caselab_app/runtime_controller_registry.py": {
+      "sha256": "63704f316b174ceeb8c5a97ab5061b99a7017fd30d1ede9db192d24658d8798e",
+      "size": 15678
+    },
+    "caselab_app/ui_component_factory.py": {
+      "sha256": "21058cc887277fe6638b81668f22057afb48b4d5aadec735b174c7636f90ddef",
+      "size": 4922
+    },
+    "caselab_app/ui_event_dispatcher.py": {
+      "sha256": "00801470918c167a3e63e5671b8ff191e3ef3eeabff37fada6a75eacc9891fd5",
+      "size": 1822
+    },
+    "caselab_app/ui_state_manager.py": {
+      "sha256": "0697f7c9fc9786779dad6c1073220ed3d61af1df47cba736211c29b152db5fc3",
+      "size": 4555
+    },
+    "caselab_app/version.py": {
+      "sha256": "00a32c651ad0f5ff70f6a6cfa3e295ed41631b7739cd06606b1d2f6e194dba06",
+      "size": 40
+    },
+    "caselab_core/__init__.py": {
+      "sha256": "9230c9b65c13e5531473d8c59c338d1532fe19028fd4494a75bcd32b6009b3ba",
+      "size": 2353
+    },
+    "caselab_core/advanced_geometry_presets.py": {
+      "sha256": "9b5a0daa3a9b490724b9c4bf8f21c2c6c36e2e70354597dd31ada6a961c77e22",
+      "size": 17599
+    },
+    "caselab_core/artifact_pipeline.py": {
+      "sha256": "9c741ebdb0bd5cd62ec1b79aa48188e43fc984a52cf806761a21d478b891b93a",
+      "size": 14436
+    },
+    "caselab_core/async_exporter.py": {
+      "sha256": "7827bc96a922650d0d20ab2975c6c2e693796c273073e4b0ee6e0fc8c8ce6968",
+      "size": 15261
+    },
+    "caselab_core/command_dispatcher.py": {
+      "sha256": "9f4d63f217c946f65814c0cd058f83ec13d091546eb7067af4485664209d2471",
+      "size": 31895
+    },
+    "caselab_core/command_layer.py": {
+      "sha256": "00405729f2040685dfb78e8a9688a88ea405725e8045c3cba5a8431145b6d4ff",
+      "size": 6927
+    },
+    "caselab_core/command_manifest.py": {
+      "sha256": "71656679d237518939453a19dd004d0a00b559f9bebb3fecbd483bc06825b359",
+      "size": 24052
+    },
+    "caselab_core/compound_preset_tools.py": {
+      "sha256": "3ecaef2dc415b84a10c62f7ae641fda1ba15705db70a002f5bf37a85f25c5fd8",
+      "size": 40074
+    },
+    "caselab_core/default_project.py": {
+      "sha256": "ef82f057dcb42368ef5f7cbea14a147eda319548c5dae6c0284b347f80b96d49",
+      "size": 5358
+    },
+    "caselab_core/display_mode_contract.py": {
+      "sha256": "7dd2ae35073b218da34d67ec85b33b7bd29d0733716b0275edddbeae3edaebf9",
+      "size": 4229
+    },
+    "caselab_core/domain_types.py": {
+      "sha256": "ad13e7bf0d1ca83f5c135cdfe1ade85908e710017203ebf5bbf0e5bcfb85325f",
+      "size": 4022
+    },
+    "caselab_core/edge_armor.py": {
+      "sha256": "bd399020fc65c886fd8d8ff76aa93436ee4de2b0eac727180eac7d968406743d",
+      "size": 8520
+    },
+    "caselab_core/element_edit.py": {
+      "sha256": "c47ec9e0b72f61f66d68e897d1a951f8ca5c5a32fa1b368c78a500c98e7b927f",
+      "size": 687
+    },
+    "caselab_core/enclosure_theme_system.py": {
+      "sha256": "59dabc7df73a306ff7c9ce7a25280e1a818d5c347ec96cb19ef276da4e2e4bbc",
+      "size": 23684
+    },
+    "caselab_core/event_bus.py": {
+      "sha256": "bbcd468bfe84c535d83389fead07dcc9c30952ac154aa58e1c1d02c33864dcd8",
+      "size": 4487
+    },
+    "caselab_core/export_port.py": {
+      "sha256": "17fa1875dd95af08a42befe8cc0de5e5534641d98477d05fa07217846614433b",
+      "size": 4376
+    },
+    "caselab_core/facade.py": {
+      "sha256": "330b96102349a60b1d163af0a2d5f9d8396edd312a99bb973b6e1fa63c3cf5bd",
+      "size": 2123
+    },
+    "caselab_core/hole_controller.py": {
+      "sha256": "0d9a8f2354bee5690865675936e1b7aebd6fab80cc6f1a965ef167492768a08f",
+      "size": 805
+    },
+    "caselab_core/hole_geometry_limits.py": {
+      "sha256": "829bd823a68053314db8f4c783634ee549a3cacd3bedf07c868ec31389d21bcf",
+      "size": 943
+    },
+    "caselab_core/hole_service.py": {
+      "sha256": "3cd722ce3880a3e87be4656e367bc14e816c8991e2eee0d6af8e93d4aceaa1c7",
+      "size": 2947
+    },
+    "caselab_core/io_port.py": {
+      "sha256": "1846304da67b8eb2a3313e8adf5bd5e664bb849a850c5f067b275ff1fdf9d810",
+      "size": 3795
+    },
+    "caselab_core/lazy_preset_library.py": {
+      "sha256": "bec0ca0808910ddfa003d812c00b0d662fc680fb724c16bf4bc3bc132716ad99",
+      "size": 4574
+    },
+    "caselab_core/mesh_diagnostics.py": {
+      "sha256": "5ef923cc071f3550975ccec8f95760c365ad863ec288ed3351ff4f11db6a062e",
+      "size": 41473
+    },
+    "caselab_core/panel_seams.py": {
+      "sha256": "1971fb5f75425972f4f0e9974013622365a73bf3b6651b1deadeaece568b071a",
+      "size": 5479
+    },
+    "caselab_core/pcb_clearance.py": {
+      "sha256": "b873055578c38ac7679267f5d0d14bdda3ace7f5a1f13fa6ba8b2a0b8f989b96",
+      "size": 1025
+    },
+    "caselab_core/performance_profiler.py": {
+      "sha256": "2e2ab41b23b6a6698a6cabff807605d41c39e4ea00ec4b085901ba69708fd190",
+      "size": 2929
+    },
+    "caselab_core/placement_engine.py": {
+      "sha256": "028372575da4f3a61202c6713cb36c94d5ddd1fe3e52940601eafedea58689d7",
+      "size": 14969
+    },
+    "caselab_core/preset_designer_selection.py": {
+      "sha256": "b073da31332b30b44833eeb1af80db3e9f6c910b71a49dae82bedd0e5787682b",
+      "size": 5327
+    },
+    "caselab_core/preset_graphics.py": {
+      "sha256": "f0ffb2e34f94a71634993829677b65f0c9b38f889710ca159d934ccda505e733",
+      "size": 6029
+    },
+    "caselab_core/preset_library_formats.py": {
+      "sha256": "face9b74d184448568c5f81eb579c307f7e1e94f3384c0363d392194d19710e3",
+      "size": 10024
+    },
+    "caselab_core/preset_manager.py": {
+      "sha256": "4964362633e88fa6830705344a573debfd2285288b631c89d5533bb85b40f522",
+      "size": 11725
+    },
+    "caselab_core/preset_plugin_manager.py": {
+      "sha256": "c1f0ba518b8069df3b8248044f35fbbad7a6320492aa96cd5a3c7c778861b5bd",
+      "size": 11393
+    },
+    "caselab_core/preset_service.py": {
+      "sha256": "ecde3f2819d4f0a864ba37f5bf693cd0888720380393c3645f0e489d90e7074f",
+      "size": 8965
+    },
+    "caselab_core/preset_wall_copy.py": {
+      "sha256": "3b5e5b07638d9cbbbd4d5de5659fbfe9948344d94de16813a90192437fdc5aa4",
+      "size": 9270
+    },
+    "caselab_core/preview_arrow_mapping.py": {
+      "sha256": "b10f1bda052e276735d55a9c4dc06d23e63b7c282acbdf8abd06d22c5f31b99f",
+      "size": 3821
+    },
+    "caselab_core/preview_cache.py": {
+      "sha256": "85f127a8c6416278a82e877bc722c99ad0c40bca2f471371800ab522c5c6db28",
+      "size": 5653
+    },
+    "caselab_core/preview_scheduler.py": {
+      "sha256": "907726898fe92678b3ea31924650cd4b2c1852d593f638c965a013e0029484b8",
+      "size": 6050
+    },
+    "caselab_core/print_validation_certificate.py": {
+      "sha256": "e0a930c15f5b006ad2c22dd6d9c1e6bd8c1c3b110953e90288253b33848edf03",
+      "size": 3840
+    },
+    "caselab_core/project_bounds_audit.py": {
+      "sha256": "acd489aceb272ef9564775dabcf23f6ddfa405364131ecd3829a91a5227e4fb6",
+      "size": 19254
+    },
+    "caselab_core/project_commands.py": {
+      "sha256": "34d5e764e252513532c7475941dc22618552603213fc4fc32d2fffebe0ee1f16",
+      "size": 11243
+    },
+    "caselab_core/project_controller.py": {
+      "sha256": "8d2dc19e5078eef5f0ed46df2b0f3bebbe074e721160e8af22fe0317c9e309c2",
+      "size": 27113
+    },
+    "caselab_core/project_feature_locator.py": {
+      "sha256": "38260efadf93e657bc53fc8595854d2eb6310e0a44fd8565d3adced26cf557ca",
+      "size": 12739
+    },
+    "caselab_core/project_model.py": {
+      "sha256": "55fc2c07152a4f8a69e5f73f8ef8f7a7e8761dc14f0e38acf45165967b8c19f9",
+      "size": 5214
+    },
+    "caselab_core/project_preset_instance_editor.py": {
+      "sha256": "6254a78745d95977a269202a264f964d01684151b38b42eeb1bf26c236723fc7",
+      "size": 11922
+    },
+    "caselab_core/project_repository.py": {
+      "sha256": "cf865ae7fe7f92b84a053b5bdd60865f951677a5fa851cedda7dac427ff8cb09",
+      "size": 5751
+    },
+    "caselab_core/reactive_events.py": {
+      "sha256": "4c6758e4f46de592e0cbab09e77793031f10aaec005d8a5078cc7486c6161b90",
+      "size": 252
+    },
+    "caselab_core/reference_lid_compat.py": {
+      "sha256": "fa7c0b970476cd3bdf0c07590f9f598611407d623483c80f1fb2c0ca6f6a2056",
+      "size": 31380
+    },
+    "caselab_core/resource_paths.py": {
+      "sha256": "76b7067ffd170d7348cbb1cdebd94eab7e8be70ab8778d231ee81765feabd2ee",
+      "size": 644
+    },
+    "caselab_core/riveted_theme_kit.py": {
+      "sha256": "54f8f2698ec0198c02ce92151c2a1488be95fb7b93cc6f2ffd74a3f851bf8e61",
+      "size": 2332
+    },
+    "caselab_core/scad_builder.py": {
+      "sha256": "caf64a2b069a4a0e6fc6f1d57a49426c11495c98b81dded1ba0f9dc34046cef5",
+      "size": 5313
+    },
+    "caselab_core/scad_engine_port.py": {
+      "sha256": "3f8fa2bd71245e5ddac71360294b2963fa614dd787eb426116f045cb17080691",
+      "size": 8849
+    },
+    "caselab_core/scad_regression.py": {
+      "sha256": "90ba2497e29b1a6c4281e63dce115a9cda23825c3460b91f3262bca50c3ea823",
+      "size": 2183
+    },
+    "caselab_core/scad_service.py": {
+      "sha256": "6933a900fce9e915305cc68d0efbd7577f98c457050d51d8608bdf1c6d586107",
+      "size": 9012
+    },
+    "caselab_core/shared_api.py": {
+      "sha256": "158cca7164047b630aeff3096cadc4ec0872bf650ddd33767f98788d447c56db",
+      "size": 11774
+    },
+    "caselab_core/shared_core_api.py": {
+      "sha256": "7e9c32bc0f0251f868b0240062b18901a707607f865c03b86e476f023250443d",
+      "size": 67
+    },
+    "caselab_core/snapshot_port.py": {
+      "sha256": "27678ddfd156980dfbe1ba6b4d91917433237199cdfa882ccd175a330e780fa1",
+      "size": 1850
+    },
+    "caselab_core/stl_provenance.py": {
+      "sha256": "95f59dbe571f990dc043cf4638e23d94d750ee5b48d107db15845d614c2be02b",
+      "size": 5851
+    },
+    "caselab_core/text_aliases.py": {
+      "sha256": "f4458dce6b451044dc411f54c4906c9f4acd414fcd457cfcfae8c00bfaafc70b",
+      "size": 2640
+    },
+    "caselab_core/tilting_display_assembly.py": {
+      "sha256": "f7ba47dcb4d57bb86fea9059ff8aa3e73e5f5bed2332918cafae19651e40f188",
+      "size": 118125
+    },
+    "caselab_core/transaction_layer.py": {
+      "sha256": "2ea3005b7d7fa821e51c80490ab8d24e0c3f06bd66804a08d72cdbcc9795f6e6",
+      "size": 9229
+    },
+    "caselab_core/transaction_layer_R1_6_3.py": {
+      "sha256": "42df597e0ad08c68417875af9fedfdd4f07ca406eaa78d2c84bc44c28797f6ce",
+      "size": 9409
+    },
+    "caselab_core/undo_history_port.py": {
+      "sha256": "89562a8ca71fc11b9f9bee6df4d7110ae55326ee31d33d36c0d2e2bfc1b290e1",
+      "size": 3286
+    },
+    "caselab_core/validation_models.py": {
+      "sha256": "a88e4c4ce8ff46ecfb395dbbb6b421c68c1ffee3ee173b515b7b1d17f6b83671",
+      "size": 3479
+    },
+    "caselab_core/validation_services.py": {
+      "sha256": "bc9ee5b1c7d41689a4763fe5998ded4d3829b49dd5997e2b881b2ff26d0ccbcf",
+      "size": 4699
+    },
+    "caselab_core/version_info.py": {
+      "sha256": "5fcfccef4e46284d55dbacfa3e5bacc6720ab8df9f9b0d405acad5dc839161f6",
+      "size": 207
+    },
+    "caselab_core/wallpaper_fill.py": {
+      "sha256": "43401875680e663290669b9f5958709433261e83746e5bf9b724edef1b522cac",
+      "size": 39969
+    },
+    "caselab_geometry/__init__.py": {
+      "sha256": "5a911bff9ca893942d319d67de8c14b1614fec4e9fc37086f5c0b1cc3e80261c",
+      "size": 719
+    },
+    "caselab_geometry/cantilever_snap_planner.py": {
+      "sha256": "afed34cb89eaccd1accbe53bf449e35ce034408f823244efda8c4db0624afd7e",
+      "size": 14162
+    },
+    "caselab_geometry/hole_shapes.py": {
+      "sha256": "cf51095187ebf5b40b01c0b78b03cd7c66a19bab941e0bbb2c841f07fff22472",
+      "size": 891
+    },
+    "caselab_geometry/lightpipe_insert.py": {
+      "sha256": "fc609723099f503e15d098da4e7200df3a3459b80047a1efb0f98cfa0d1b45fb",
+      "size": 42380
+    },
+    "caselab_geometry/parameter_contract.py": {
+      "sha256": "01d8dc88bd3525e507aedca30da58022b70c53d828bacf84bee9cb0e3b6357bd",
+      "size": 6166
+    },
+    "caselab_geometry/rigid_ridge_snap.py": {
+      "sha256": "d512a9cb8800584233c5e0a0b6a6e77383917686c0c35dbae9eaea57b703fca3",
+      "size": 1955
+    },
+    "caselab_geometry/round_switch_fit.py": {
+      "sha256": "6ee3e08dccce49d827de14b05b2c055ac0f9d5d605711202b2b5488b94be40ca",
+      "size": 5027
+    },
+    "caselab_geometry/scad_context.py": {
+      "sha256": "7ab2a9a9038b1349a2226b17b86911e0a99417882d2fe48ad59a3ab5a8f2215b",
+      "size": 1776
+    },
+    "caselab_geometry/scad_generation.py": {
+      "sha256": "38c153b7ec379ce88577e33825bd2dfb294b87e5c9371981b756746b521ee231",
+      "size": 289451
+    },
+    "caselab_geometry/scad_holes.py": {
+      "sha256": "5067d3857f59733b1617f4b8d038226b89998374ca122db1e770de6dde1d9002",
+      "size": 77905
+    },
+    "caselab_geometry/scad_texts.py": {
+      "sha256": "f4a180c5cd795458d3f481eb526715c1a365af2be5c5f3383a5adb71a09c445a",
+      "size": 11067
+    },
+    "caselab_runtime/__init__.py": {
+      "sha256": "b04b0e759658857473acd4fbf6e3ca1710cc00303330cac3e09548d8fce2859b",
+      "size": 97
+    },
+    "caselab_runtime/app_bootstrap_workspace.py": {
+      "sha256": "268a06da9db1b0931395d6cec5f8455acc368316dff3badc36c711ce3acdefe6",
+      "size": 57693
+    },
+    "caselab_runtime/app_config_workspace.py": {
+      "sha256": "912ced1c3f37c0c4517a2be0d6976bdc0046c7c02c3f739a7c4e4e978ad96412",
+      "size": 51358
+    },
+    "caselab_runtime/app_status_search.py": {
+      "sha256": "f896dd1d6687a251bb733bf322a578f9734657a1b79d09570e7aae641eb5c97b",
+      "size": 41605
+    },
+    "caselab_runtime/app_status_search.py.bak.2026-09-27_17-22-51": {
+      "sha256": "6d872e4e8630ddb4d351b04494a9f45bc102d81352688408e2e058165463e587",
+      "size": 38244
+    },
+    "caselab_runtime/app_ui_infrastructure.py": {
+      "sha256": "fc3b2c1130fc32b71a8c7ee50b5cd5857ebaf0af87cc6795a18df4a76ad8cd80",
+      "size": 35246
+    },
+    "caselab_runtime/app_workflow_actions.py": {
+      "sha256": "e192e6c39bbbd1998d49c8676472a4e3c616ccb3b812ea1af132568a50653638",
+      "size": 13957
+    },
+    "caselab_runtime/calibration_control_center.py": {
+      "sha256": "d3714ba6ec401085f167ee0788ed8b8a956fa42c8e5899826c249d80cab85b83",
+      "size": 97742
+    },
+    "caselab_runtime/case_design_assistant.py": {
+      "sha256": "f485e32cf6bc77535fe26ed4b49961a671aaefaf3bcbf1f0e189ead36938456b",
+      "size": 25047
+    },
+    "caselab_runtime/context_help.py": {
+      "sha256": "9474355170bbc48c9054b5e249081cf0dd651b20cd7b0836cee1da92703a113d",
+      "size": 26359
+    },
+    "caselab_runtime/controller_contracts.py": {
+      "sha256": "03e4d14324c22c837289b7231c7513c977504724c0e3e5dd8ffceffaf80f1398",
+      "size": 5689
+    },
+    "caselab_runtime/display_mount_divider.py": {
+      "sha256": "36bd3b120b6b8f6671e7c224b08b032be356457b33f1c6a5dbddda2bf2a6840d",
+      "size": 18145
+    },
+    "caselab_runtime/export_context.py": {
+      "sha256": "0aaa5dbc23551dc9537cd0fc38d6810671902e2f3473869654dd5e3e8983e724",
+      "size": 5614
+    },
+    "caselab_runtime/export_execution.py": {
+      "sha256": "8868702b31eaf23c4b4bc5f31eca9dc9082a75b67936c63108c25fd31a79b8af",
+      "size": 1208
+    },
+    "caselab_runtime/export_execution_parts/__init__.py": {
+      "sha256": "24eae46714dd67605cf781632aa3d78713946e40c6a395cb14f7b01557e8d378",
+      "size": 87
+    },
+    "caselab_runtime/export_execution_parts/base.py": {
+      "sha256": "92a3985a5222fce04cbc8e346347017bd8352abf2aab4e59856ee76b8ac34057",
+      "size": 1389
+    },
+    "caselab_runtime/export_execution_parts/export_presets.py": {
+      "sha256": "633234303fd7225248b425cdd98fd7ab584b0e3166758706b041789de94f6684",
+      "size": 97292
+    },
+    "caselab_runtime/export_execution_parts/png_generation.py": {
+      "sha256": "fe71b45aafea26d81e70364b13c6f9968dc8d075e98f2caf30270a0cc2f2a2ce",
+      "size": 14531
+    },
+    "caselab_runtime/export_execution_parts/process_validation.py": {
+      "sha256": "d44008bb168e1cab56efdc90c96d285c922954e65bdf5cc45aca107dafef2243",
+      "size": 22537
+    },
+    "caselab_runtime/export_execution_parts/scad_openscad.py": {
+      "sha256": "390ad5e5ce4c936e4a7e46fecaf2856139e25f3ef1d89307edea93eb19e197a6",
+      "size": 16480
+    },
+    "caselab_runtime/export_execution_parts/stl_selection.py": {
+      "sha256": "4dcca4e086db7f7d2e683e02497dd90f844c1295136a0196a0bafa5e1c02ea5a",
+      "size": 75085
+    },
+    "caselab_runtime/export_workspace_readiness.py": {
+      "sha256": "20f118dc3c9786d1a6c65d1c78dd2b85b33a6a5a54cc1bbded89f2b82dfa5e00",
+      "size": 28166
+    },
+    "caselab_runtime/format_utils.py": {
+      "sha256": "0eaffcdd1de90b69392cc5a8e7f318a1c1a9c18f4933fdbb30cf1c2367d9ebb2",
+      "size": 499
+    },
+    "caselab_runtime/geometry_utils.py": {
+      "sha256": "880418cf350aecbd8d9778e21167ad50e92271e97892a352c8ab21820cf6561b",
+      "size": 597
+    },
+    "caselab_runtime/openscad_runtime.py": {
+      "sha256": "f5179f331058e17df18aaacbf71c93cf131cc2a1ba224cac91579a556ec2552d",
+      "size": 77781
+    },
+    "caselab_runtime/panel_design.py": {
+      "sha256": "4ec12c9a040fc32c175f0f83d64eab0ad4f4213831232640b5d853c6d520aa12",
+      "size": 61443
+    },
+    "caselab_runtime/parameter_edit_history.py": {
+      "sha256": "319ddf9fedc502d0afd50cab4225a9574a021f4720cf60810fecfa9c8d9a81f5",
+      "size": 53708
+    },
+    "caselab_runtime/png_gallery.py": {
+      "sha256": "69af23f43c730f31ad51493559b13c25755c04d43d1a662c1c05694ebff6a0d1",
+      "size": 37997
+    },
+    "caselab_runtime/preview_interaction_core.py": {
+      "sha256": "c2c64dec067119ab3f2ec9ba1d7b5ea03192c7e9d0c6e2c8552d2351c3803435",
+      "size": 1906
+    },
+    "caselab_runtime/preview_interaction_parts/__init__.py": {
+      "sha256": "a656ec496136ee1bf959054dd8d0ff945a8c823f9e4a5296a4707f1a19ed4e55",
+      "size": 84
+    },
+    "caselab_runtime/preview_interaction_parts/drag_snap.py": {
+      "sha256": "304132b0802ce7db8ad06aa397cdb8f6a0ff5c49b8e153578f90f72ee211e166",
+      "size": 26071
+    },
+    "caselab_runtime/preview_interaction_parts/hitbox_hover.py": {
+      "sha256": "d1007bb39f1a7926e653dd8951d926f53f5fc6957483bbcf9e981c417bde3c2f",
+      "size": 10405
+    },
+    "caselab_runtime/preview_interaction_parts/multi_selection_commands.py": {
+      "sha256": "330cd50b41f9a8a2a538f0ee36372208b6434e848304943fb88fc90a947c4da3",
+      "size": 19586
+    },
+    "caselab_runtime/preview_interaction_parts/navigation_fields.py": {
+      "sha256": "c2f4d78ae3a91108018b8c87952cafcc44f7f333313b664dc3dfed2f7b8f7d0a",
+      "size": 7361
+    },
+    "caselab_runtime/preview_interaction_parts/selection_actions.py": {
+      "sha256": "c50791dac321db99c85b8dcc86fb3f60a1704df63b2e03a487612782f30ad577",
+      "size": 13194
+    },
+    "caselab_runtime/preview_interaction_parts/selection_model.py": {
+      "sha256": "d0fec17f69d4907452a6804278fc7cf2f234b0c62c1b629a31b872f119716bf7",
+      "size": 37274
+    },
+    "caselab_runtime/preview_navigation_camera.py": {
+      "sha256": "5136900036b5e8a83cd19329f6b09d60cc3184f8d96b2dd5740736d2bc3e79cf",
+      "size": 45202
+    },
+    "caselab_runtime/preview_selection/__init__.py": {
+      "sha256": "bbaafd59cae6c078b674b8d61968e92fd742146b303a093f10d9135356069f4f",
+      "size": 540
+    },
+    "caselab_runtime/preview_selection/alignment_tools.py": {
+      "sha256": "f5fff11e6f2e7db15cbfd7e993c87a28e4074d5d9d9dd53f2c168aa7b9e524bf",
+      "size": 9094
+    },
+    "caselab_runtime/preview_selection/clipboard_toolbar.py": {
+      "sha256": "7547cd430605bdfa1442179671504ee34eb11b0b3e02ccd44a61ad2b2380f25a",
+      "size": 23899
+    },
+    "caselab_runtime/preview_selection/element_info.py": {
+      "sha256": "5e6deafdab2d0a2d9d6e55e38c71b6c2b72d19058233b475c59db096e7175dbd",
+      "size": 28632
+    },
+    "caselab_runtime/preview_selection/multi_selection.py": {
+      "sha256": "f2672bcaa00e1e64deffae008e60ff8c07de46c38c670906d14817947a221462",
+      "size": 41847
+    },
+    "caselab_runtime/preview_selection/visibility_context.py": {
+      "sha256": "d79765f29459c314b88e9bda43fbec47b282408e5aea1c5d208b6171edf027af",
+      "size": 56342
+    },
+    "caselab_runtime/preview_selection_edit.py": {
+      "sha256": "b2beeb6e38a9c1f6ad1e13ad6140da47305b2f787d62b52de51aec8ad99a1fa9",
+      "size": 1046
+    },
+    "caselab_runtime/preview_state_refresh.py": {
+      "sha256": "2a5b650c518ce202b9a81a22b2b16d1a88e18565503e7e5dcf6f7e24edc5b308",
+      "size": 33392
+    },
+    "caselab_runtime/preview_tools_overlays.py": {
+      "sha256": "79e2d8d022494b6dade15f309f33a4aeaa17412c414aeedc6ad82f94146f2df6",
+      "size": 60145
+    },
+    "caselab_runtime/print_package.py": {
+      "sha256": "fe8227dcc7243f846aebefb09c33cf40b59d617d30fd92a5c5e8de37d35f0793",
+      "size": 71813
+    },
+    "caselab_runtime/print_planning.py": {
+      "sha256": "0d8db5186fc3eb894cc6f30ac034dc15f89060f510deb30f036438a6cb781af2",
+      "size": 50970
+    },
+    "caselab_runtime/project_audit.py": {
+      "sha256": "9b82b55ed65e0d11b46ac22e883db48af5d598ff33fec0aa9e0469e39bd01c26",
+      "size": 224920
+    },
+    "caselab_runtime/project_center_constraints.py": {
+      "sha256": "ae09ef3457aa1da835428d6e494e75635d1b73844cae040f428ac0cef6f78038",
+      "size": 58687
+    },
+    "caselab_runtime/project_configurations.py": {
+      "sha256": "e8b55e6ea1dcd29594ac5f89c8996fc82127cf3a5025c5694f81433c8e7a3414",
+      "size": 61530
+    },
+    "caselab_runtime/project_parameters.py": {
+      "sha256": "aa48d3a780b10ec4f9aceaa3833761e9343b73e938e675f06ab101a8cdc53b3b",
+      "size": 138542
+    },
+    "caselab_runtime/project_persistence.py": {
+      "sha256": "996f46afa4be2d4c705f81d54bf0334f0c4877a8efc0574ec9813f9b0cc0c187",
+      "size": 34540
+    },
+    "caselab_runtime/project_preflight.py": {
+      "sha256": "ed55583203927d5dadb7c4f35ebfe6455f451feeca499f420ef93480fdacb627",
+      "size": 41340
+    },
+    "caselab_runtime/project_recovery.py": {
+      "sha256": "950c4dcb5348f81a435408d4f20e2087962d02560d8ac4042aca68e713cddaa1",
+      "size": 48559
+    },
+    "caselab_runtime/project_releases.py": {
+      "sha256": "f299c7f84c040eba5a5ca157de73da993a36e5cd2b75820eca1f4dcd877d46cd",
+      "size": 32541
+    },
+    "caselab_runtime/project_reports.py": {
+      "sha256": "b8532e9261f05648077bea36c4d748380ac801228625d678d9acd085a50105d3",
+      "size": 63837
+    },
+    "caselab_runtime/project_templates_history.py": {
+      "sha256": "a55631f28f6d037c2343f03eab5984e9ea86a695fd09cecddfce593b007bf246",
+      "size": 52679
+    },
+    "caselab_runtime/runtime_paths.py": {
+      "sha256": "8671cb413948ca1e9c7e3cd52e5d7c79cd4cc1bda65be4e76ffb75c44f0c5d72",
+      "size": 688
+    },
+    "caselab_runtime/selected_element_inspector.py": {
+      "sha256": "16b1fa682e09cb41e0358ef4db3859270633dd3144cdb519e4a8e1627002d6da",
+      "size": 25193
+    },
+    "caselab_runtime/shell_dimensions_sync.py": {
+      "sha256": "8d7d0e587d4509fe4c3c8bc5c946a67cbe4f24761c7793e06bd95eb1f85600f1",
+      "size": 11069
+    },
+    "caselab_runtime/smart_tooltips.py": {
+      "sha256": "e1148de0fe75194cc7c2ec89426bc8b3d67b7c804f02cf319eff2d2839f6e5ae",
+      "size": 96224
+    },
+    "caselab_runtime/surface_elements/__init__.py": {
+      "sha256": "98ef9913386b0aa6e33886d1b32c96151dc84a17d8055714737dbe1102ded542",
+      "size": 85
+    },
+    "caselab_runtime/surface_elements/hole_editor.py": {
+      "sha256": "6540115c3914f5090a66ccff361560b6ab46eaec3d0a32f07afa1cccf40d64c8",
+      "size": 51817
+    },
+    "caselab_runtime/surface_elements/hole_presets.py": {
+      "sha256": "705ac0dc09a6d84686d64145473cc550250f38d6a408612dac1eee64170fbf3c",
+      "size": 47615
+    },
+    "caselab_runtime/surface_elements/pcb_hole_tools.py": {
+      "sha256": "d2bd75a88c4d64df14835e25cc6cbee5107d98a45d600748bffb247b351e7162",
+      "size": 13174
+    },
+    "caselab_runtime/surface_elements/surface_context.py": {
+      "sha256": "47b056c2eba48da5aba77262ba53e9d1fc02ea36e378bbc05f721cf219c2fb4c",
+      "size": 60743
+    },
+    "caselab_runtime/surface_elements/text_editor.py": {
+      "sha256": "8c74e5ed12d09de28a01ec99f357c44ec3fc1c299118f3e7a630f45fd3ec8f0d",
+      "size": 54252
+    },
+    "caselab_runtime/surface_elements_editor.py": {
+      "sha256": "21681a91266b1e3388474808896dee5cee1c447f7f975100623665842e1dc926",
+      "size": 2084
+    },
+    "caselab_runtime/technical_documentation.py": {
+      "sha256": "7c4a7cea55725128649180d5f7d66c764217dc1c06bd7dd8d55db1a0a6d4ea2e",
+      "size": 19245
+    },
+    "caselab_runtime/ui_bridge.py": {
+      "sha256": "854b428fdbf6ec1ab9d7a197ef609127ac1365e6ea7f8ef12ccf1ac26bcc1df4",
+      "size": 2801
+    },
+    "caselab_runtime/validation_parts/__init__.py": {
+      "sha256": "87f77def59841c424f209ee03adb3f3cb17bb49e3674b1760e77537c32cc6f82",
+      "size": 46
+    },
+    "caselab_runtime/validation_parts/assembly_guide.py": {
+      "sha256": "e97c8676198d05874118c1de46054ddc71803fe6cdd9d16c818ef9fe04525b46",
+      "size": 17454
+    },
+    "caselab_runtime/validation_parts/assembly_validation.py": {
+      "sha256": "174ed331ddf6605908d63d8465e6aefbcd206493e270f14f7cd278dccb98fc7d",
+      "size": 35475
+    },
+    "caselab_runtime/validation_parts/base.py": {
+      "sha256": "cf5ae2b40c98e24a7236df312d17a3fc90de645f3c950be1fcb1682498dba24e",
+      "size": 1671
+    },
+    "caselab_runtime/validation_parts/digital_twin.py": {
+      "sha256": "36c203faa11cd52cfe0564af4e33c44c00e1bc2ee674989db65445335bbe3591",
+      "size": 16074
+    },
+    "caselab_runtime/validation_parts/geometry_diagnostics.py": {
+      "sha256": "4e7830d48a944f33762f921f620c39f470abbf07c5efc3fe87362e36bb800e04",
+      "size": 36060
+    },
+    "caselab_runtime/validation_parts/project_test.py": {
+      "sha256": "8a4ae34e2baba560e38b707be1af14aa7fdb86d9e546473af3586b3c8bd160c9",
+      "size": 13148
+    },
+    "caselab_runtime/validation_tests.py": {
+      "sha256": "575f847ed2885c73dfaa9e2cc2ec109efcd8a7a12ce3dc6338dd53e33076f2ca",
+      "size": 1745
+    },
+    "caselab_runtime/workspace_lifecycle_shortcuts.py": {
+      "sha256": "112d039e1a5bdfebe403b08c1fb4450a92ab250051e5d276e3646e1cc73dced2",
+      "size": 42663
+    },
+    "caselab_tools/__init__.py": {
+      "sha256": "d19e09d32d65e3daac6b801e507d5d1591871200493b14745ecdffc9b765bad8",
+      "size": 42
+    },
+    "caselab_tools/code_audit.py": {
+      "sha256": "d0a1b6244b7f340a40d904bff8237cc61d0971fa2d9b27f0a2a0dc1c88f0aafc",
+      "size": 5046
+    },
+    "caselab_tools/generate_preset_catalog.py": {
+      "sha256": "040fda9e54dc0ad3fbd0c6682195682d7481c791f42486134bc2c9f333ec489b",
+      "size": 71
+    },
+    "caselab_ui/__init__.py": {
+      "sha256": "6702ec19efa1428c1bafe1ac962b6083b804ccff779dfa539a6c481739550bf8",
+      "size": 740
+    },
+    "caselab_ui/async_export_event_loop_adapter.py": {
+      "sha256": "064e56784618ea39164425593838297a67e9a3437843a85a6bb3f57de98db20b",
+      "size": 453
+    },
+    "caselab_ui/command_diagnostics_view.py": {
+      "sha256": "9f3c866025ecb4092aa6f0fd5f2a6a10d5209a62281bb5ccac0a314431a43d7a",
+      "size": 2623
+    },
+    "caselab_ui/default_values.py": {
+      "sha256": "9bb976e068d26934039e4f5bf1c6e91c4f052ae98c1f0da9e605876a7c2b8a51",
+      "size": 24875
+    },
+    "caselab_ui/desktop_web_viewer.py": {
+      "sha256": "f258418542bf23d640faf5b1bf5495e82384acb4c4d02cea07e74899740c42b9",
+      "size": 94356
+    },
+    "caselab_ui/embedded_webview2.py": {
+      "sha256": "7c26c37005c377c7a1021e6f9867384d8f1581ee385b9137b7b8090dde4140f7",
+      "size": 93634
+    },
+    "caselab_ui/embedded_webview2.py.bak.2026-09-27_17-33-51": {
+      "sha256": "421414a4ba4608a07566f380956478d380dbf4605c2daed31d7c27cf18f60625",
+      "size": 84063
+    },
+    "caselab_ui/event_bus_view.py": {
+      "sha256": "a4c3d3ac56f653f3c2e587db90372f7b82fada3570c0523d822201f143c6be52",
+      "size": 1867
+    },
+    "caselab_ui/export_ui_bridge.py": {
+      "sha256": "c9ec709708dd241f3f7f5d23a183a9fff5d980f3ba673234995d2e0b96194b11",
+      "size": 866
+    },
+    "caselab_ui/lazy_tabs.py": {
+      "sha256": "2494a0ef37a575adc12fa10187adbd366c96e8c0558d037940ae3a03de6fa240",
+      "size": 3325
+    },
+    "caselab_ui/main_menu.py": {
+      "sha256": "c39bfdce5086a7bc45a1c9fbde6392990581864cd60730cb541d5bda358d1505",
+      "size": 25633
+    },
+    "caselab_ui/mega_tools_menu.py": {
+      "sha256": "550bdf3d4d3226cfb4c7fc9e558c97cef0883554a38b766e740771a0ba04be5e",
+      "size": 2438
+    },
+    "caselab_ui/mini_3d_preview.py": {
+      "sha256": "5e4e419f193ac617153b36d72708ffabfcb81951489737695231e74794e17e1e",
+      "size": 25172
+    },
+    "caselab_ui/mini_3d_preview.py.bak.2026-09-27_17-44-11": {
+      "sha256": "06850266ad98e9904b260fb60eafdb44fbc0bbfb02fd4aa84fb1228fc58dd0a8",
+      "size": 22122
+    },
+    "caselab_ui/mini_3d_toolbar.py": {
+      "sha256": "dc892439073e9c791ff591702f862a5ec049d2cb6737a50601f113df0fef5ca9",
+      "size": 1760
+    },
+    "caselab_ui/native_content_bounds.py": {
+      "sha256": "8ed99a8c2eac8018b9a4d2e36d0ff616dd126cf20b244f107fdfff0cb2602b98",
+      "size": 2521
+    },
+    "caselab_ui/performance_report_dialog.py": {
+      "sha256": "1ef2793ebdfaa36f9caa6e1c7cc4a8bfae8469e329a3496c251415bf87d34756",
+      "size": 2780
+    },
+    "caselab_ui/preset_library_editor.py": {
+      "sha256": "50045812879a9e39579bcdd8a92a0fe538ddd820af319fe985638524076e2a93",
+      "size": 91331
+    },
+    "caselab_ui/preview/__init__.py": {
+      "sha256": "0ef3d67e997bd17cb1add136249da4daa5c01eda59cf00fcf4c340e86b9bdde5",
+      "size": 57
+    },
+    "caselab_ui/preview/auto_layout_context.py": {
+      "sha256": "20b99fc44d6332ff5a3c3079fb0da0e345514aea62047aa97ad571050f7ffdf4",
+      "size": 6938
+    },
+    "caselab_ui/preview/body_space_overlay_renderer.py": {
+      "sha256": "32e3df328f2f68a291a0e61b70f8ebf3a900d4c127262fb0644cbcecec7a234e",
+      "size": 6401
+    },
+    "caselab_ui/preview/body_top_view_renderer.py": {
+      "sha256": "04e93951eb29cb727647440a9de3a9e77801ca45902276bc9f8f0188293445de",
+      "size": 72175
+    },
+    "caselab_ui/preview/body_top_view_renderer.py.bak.2026-09-27_17-45-46": {
+      "sha256": "76156606b4f906f63974296a5c8c4955a8d6fadef2b403ccada64bc23b122981",
+      "size": 72112
+    },
+    "caselab_ui/preview/body_top_view_renderer.py.bak.2026-09-27_17-55-27": {
+      "sha256": "2cf50ff82be4395aac5185674239ed21d5f356d2ac632d5eb1c7618a4663ebec",
+      "size": 71583
+    },
+    "caselab_ui/preview/callback_failure_collector.py": {
+      "sha256": "2f1a01f0b1f6072baf704d3c3b75ee21802f389f7236f0c0dd1ad34e830fc31a",
+      "size": 1889
+    },
+    "caselab_ui/preview/context_contracts.py": {
+      "sha256": "3b9ea8aea28d7a9e0df49653971955e605746b36e046c57c32ae4de6413adce7",
+      "size": 9291
+    },
+    "caselab_ui/preview/dimension_layout.py": {
+      "sha256": "7cfc8cc650343b1478535a73bf97ffd9ad9141e574bd40950945926d96b0720d",
+      "size": 5687
+    },
+    "caselab_ui/preview/dimension_options.py": {
+      "sha256": "c9ca3a391a2a13539102cc77a16ac6cbf5502e7a16c6efeb5cf6dc9cdc50a112",
+      "size": 1746
+    },
+    "caselab_ui/preview/feature_style_helpers.py": {
+      "sha256": "42978e7457c626b97b0ea0d958266451c59c0df788c1389422b493690f4d816f",
+      "size": 6279
+    },
+    "caselab_ui/preview/fixed_dimension_panels_renderer.py": {
+      "sha256": "07488c64bcf7cec82267ca60e4b023f00688be2e64d797c047895d3f9963f0e7",
+      "size": 5653
+    },
+    "caselab_ui/preview/fixed_dimension_panels_renderer.py.bak.2026-09-27_17-55-49": {
+      "sha256": "5a22e0df50dc7058368b062f5622cd6cbb4126c0a1abbd7e5c28f084ffb709ca",
+      "size": 5066
+    },
+    "caselab_ui/preview/floating_legend_renderer.py": {
+      "sha256": "9b1ee9017cc68198195bae1f2d9ee50ed3d97ae0292486255af2e75619e43093",
+      "size": 5286
+    },
+    "caselab_ui/preview/grid_renderer.py": {
+      "sha256": "ee9612cbdd8000df7473545e6f6b7cc929a8fb7d67d615d3b4d30bbb8c12ba81",
+      "size": 2916
+    },
+    "caselab_ui/preview/interaction_controller.py": {
+      "sha256": "2daf3b0ad710371baaba6a2bfdfd241126b874b5dbaa4a1b78ebad5457d8f40c",
+      "size": 134327
+    },
+    "caselab_ui/preview/interaction_helpers.py": {
+      "sha256": "870d43968fad1483e82638b80efc4ba1842ec518a1c6b98ab7e519dd1865f097",
+      "size": 2418
+    },
+    "caselab_ui/preview/lid_inside_tft_zero_overlay.py": {
+      "sha256": "fe3844a61fc0ea20002affd4140db2a18cd057e02a0cbe0f792ca910e30d151b",
+      "size": 5497
+    },
+    "caselab_ui/preview/lid_inside_usb_overlay.py": {
+      "sha256": "94bc71d7dccbe841eba686017030467c4983662288c6c4668b84102cf255a130",
+      "size": 8342
+    },
+    "caselab_ui/preview/lid_top_view_renderer.py": {
+      "sha256": "cbffcd225b9665f84270b27136847aca9c37d912d60cf3c31d50bb7e508d0f18",
+      "size": 47535
+    },
+    "caselab_ui/preview/live_mini3d_interaction.py": {
+      "sha256": "e83af7e85714d9f88c56461b127c7554e025db908d9234ab09ec8aa50eb95629",
+      "size": 19288
+    },
+    "caselab_ui/preview/overlay_coordinator.py": {
+      "sha256": "2a4c73598f61085bd75b5f930f00c0bda2a5c3b1c1f039728e99a3ee6f1574df",
+      "size": 1602
+    },
+    "caselab_ui/preview/partial_2d_drag_overlay.py": {
+      "sha256": "b983c280637d9937b81d74b8e7bf32ab2f947275dbb3f16920eef4581b41ef4f",
+      "size": 12257
+    },
+    "caselab_ui/preview/position_hud_renderer.py": {
+      "sha256": "72e65afd15eba78e8bf059b7c4438d9377f1de0f180f7a2e39dc7c0de8b9ddc6",
+      "size": 3792
+    },
+    "caselab_ui/preview/preview_orchestrator.py": {
+      "sha256": "3b34978306d0424b9826ef9b623254693303da63248b1372aa982ddbd4940e0f",
+      "size": 56136
+    },
+    "caselab_ui/preview/primitive_renderers.py": {
+      "sha256": "7130fddf31f396b5ccbdd81ebfb33fc9ef62de3e930306d4a985bf043983699f",
+      "size": 6713
+    },
+    "caselab_ui/preview/reference_layers.py": {
+      "sha256": "b698f7dd88f26a8ea11233b4d78d2693abd1b16d1b12033e5c267d67c14c343d",
+      "size": 3589
+    },
+    "caselab_ui/preview/render_context.py": {
+      "sha256": "c5704691b3eb1cda0e33aa08d9622873b4dffb59aa1491435215c4a3ade84c56",
+      "size": 2871
+    },
+    "caselab_ui/preview/responsive_header_renderer.py": {
+      "sha256": "6a28de6840989fe1452a85d4cca1985787b3acae2d14c7975925e8c8e6082400",
+      "size": 3439
+    },
+    "caselab_ui/preview/round_preview_renderer.py": {
+      "sha256": "a22eec8768f48d69bab3e32be0481844b977ad43ef932a0934a974e996ceda43",
+      "size": 17824
+    },
+    "caselab_ui/preview/ruler_renderer.py": {
+      "sha256": "548bd371b4b1c8c6d5d65f8dbd65c88e171c32c08673a971124ac73f96209710",
+      "size": 5308
+    },
+    "caselab_ui/preview/section_preview_renderer.py": {
+      "sha256": "c5fad977150fdc395f12f137e3b6b21690a5ae1b934e73d951ed57fcedec57b4",
+      "size": 13754
+    },
+    "caselab_ui/preview/selected_dimension_overlay.py": {
+      "sha256": "ffec4544b7a72babb6c36cf22b7f5a344560aa46b6a0c0584654bf4ec637b526",
+      "size": 42930
+    },
+    "caselab_ui/preview/selected_dimension_overlay.py.bak.2026-09-27_17-55-27": {
+      "sha256": "5953707dee1205cb545846fabfaf8cdcc46b47bf6b234a1dd14dc150f2f604d1",
+      "size": 42529
+    },
+    "caselab_ui/preview/selection_guides_renderer.py": {
+      "sha256": "e0960df59512c171372ea82c75956b23156413bd08c3627282b33156ee66ba03",
+      "size": 9204
+    },
+    "caselab_ui/preview/selection_overlay_renderer.py": {
+      "sha256": "7dbfee1d75ff69adbf1c596847bf50ea37ef913785bf06ee22583a74f52dfb11",
+      "size": 3308
+    },
+    "caselab_ui/preview/selection_visuals.py": {
+      "sha256": "5bd4cca90632c02483114d8cf1d4f999c07d1d133bdb86a9e0a994ef05d4c8e8",
+      "size": 2258
+    },
+    "caselab_ui/preview/shape_helpers.py": {
+      "sha256": "df1e2d2807bcc3503f484186b4fcae62a4467c3486ec1fbbaef9baf71021b2da",
+      "size": 2257
+    },
+    "caselab_ui/preview/single_projection_renderer.py": {
+      "sha256": "3a89b30db8d82a85fa40ef27cd8aae8aa850eeb9c5c0623fe825ac89008fc3a7",
+      "size": 167374
+    },
+    "caselab_ui/preview/transform_projection_helpers.py": {
+      "sha256": "4c1046ba464d537834c3f17675da8b84d2f0ff8120fa8f28ded61f0dfb638ca8",
+      "size": 3983
+    },
+    "caselab_ui/preview/wall_views_renderer.py": {
+      "sha256": "570acd0231b43b049d1aa3e0426ddeb0a1154a13fce44e0a9e75840699dc0a90",
+      "size": 48521
+    },
+    "caselab_ui/preview_diagnostics_view.py": {
+      "sha256": "a3ea2a81388d65f6dde8b237cf34bb26c069b728ea3f927eb9eb47b22d90b514",
+      "size": 7930
+    },
+    "caselab_ui/preview_event_loop_adapter.py": {
+      "sha256": "a582e272d5597ea1a2b2b4fd66defeb3544b95ce52854c22783554a6d20ceadf",
+      "size": 629
+    },
+    "caselab_ui/preview_panel.py": {
+      "sha256": "80a7242df72134087dca35582259fc21e221a0f0bef5b4f67ada2928c88de4dc",
+      "size": 29516
+    },
+    "caselab_ui/preview_panel.py.bak.2026-09-27_17-19-40": {
+      "sha256": "16721f839018b566aaec47ecb699650f55892862c7f5278ff829dd377919507a",
+      "size": 28997
+    },
+    "caselab_ui/preview_toolbar_layout.py": {
+      "sha256": "c3a1728401e2f1167fbd8aa465886588915ac9de9cfa8d94769d354c3945a77f",
+      "size": 4035
+    },
+    "caselab_ui/project_event_bridge.py": {
+      "sha256": "9b2d6a60d1591d2dc81aa2011c0f98a88997bc9bcbf95572a4baca6dce40bfd4",
+      "size": 4447
+    },
+    "caselab_ui/reactive_bridge.py": {
+      "sha256": "44c56ad40a496301db8c86ccbe9418cd39357c668352b105e98857b58b90d951",
+      "size": 4602
+    },
+    "caselab_ui/responsive_layout.py": {
+      "sha256": "3af1557b1afe162c3d758ea27fd5f4bf4afe8590d4a3364fd1bb87d4b9972d36",
+      "size": 9219
+    },
+    "caselab_ui/startup_splash.py": {
+      "sha256": "d87e10db0633495e7e68322266f64ef8167b23555175bc5fad5617e6172bf32e",
+      "size": 4608
+    },
+    "caselab_ui/tab_navigation_bar.py": {
+      "sha256": "f0e96e7702e7d048289d5f185b5b795000984075787e8bb13e9ed038fed5eedc",
+      "size": 5756
+    },
+    "caselab_ui/tab_navigation_bar.py.bak.2026-09-27_17-22-27": {
+      "sha256": "7043d711ca5635f9b40d94f1d1380467142b41c3eced01b6aa4a5e6ba9c1e512",
+      "size": 10716
+    },
+    "caselab_ui/tabs/__init__.py": {
+      "sha256": "5f1f95bdb22e65673696cbbfb70479dacfc8049c8a7dd5e6ceda4e1a5e4cb527",
+      "size": 56
+    },
+    "caselab_ui/tabs/case_lid_tabs.py": {
+      "sha256": "7a725913d2c4f919d2ca0868a503f8be43879ca1cefb22a3b08bd71fc9fa4d90",
+      "size": 170602
+    },
+    "caselab_ui/tabs/export_tab.py": {
+      "sha256": "787d23b04414a91a69ebfb96707c060119b7cc6a725ca937a98dc62273e5ed13",
+      "size": 35545
+    },
+    "caselab_ui/tabs/hardware_tabs.py": {
+      "sha256": "b63bd46abb18329d35fa27574641c61f308ec716513d3292036930686efe6bfa",
+      "size": 486406
+    },
+    "caselab_ui/tabs/holes_tab.py": {
+      "sha256": "2c1fe1f80757840a2fc3c46de4059f66ace4899e27d7a70042cc1dac1da092b8",
+      "size": 81756
+    },
+    "caselab_ui/tabs/panels_tab.py": {
+      "sha256": "e10c1e7c637bf37167be0fc2eb7140e0766cf3f175ba0600e63a4636db0fd08f",
+      "size": 19226
+    },
+    "caselab_ui/tabs/project_tabs.py": {
+      "sha256": "23e130045041cf4c2dfa7976721426029b6805aa55ab547894e168f9339b9f75",
+      "size": 6570
+    },
+    "caselab_ui/tabs/settings_tab.py": {
+      "sha256": "d87d9d5988074f3609b2142cd8505ce9a1c95e8eee4d5222a05412d94323086d",
+      "size": 81490
+    },
+    "caselab_ui/tabs/text_tab.py": {
+      "sha256": "6250c188d0cb1feb1aeab9b2301ca63107dc5ebe7b39e7dd96f3168967343421",
+      "size": 13265
+    },
+    "caselab_ui/tabs/workspace_tabs.py": {
+      "sha256": "6fb218ddb5658685fb4fde679db299e85f0fcc43049dbc591f7145e737f0f60b",
+      "size": 11804
+    },
+    "caselab_ui/theme_manager.py": {
+      "sha256": "561f2448d85acb888bb566f00b4e9d1443b27ad01441a2b9322baa96c63a46fe",
+      "size": 8115
+    },
+    "caselab_ui/theme_manager.py.bak.2026-09-27_17-22-27": {
+      "sha256": "8b82b942e28299981b5af0abf3e77d1f1afef789882fcf6cabbced405218fb67",
+      "size": 6268
+    },
+    "caselab_ui/tooltips.py": {
+      "sha256": "e71e88ab501f308e291c01946d050fa27883f9dace6505d5b5dbc92f8a805f5a",
+      "size": 46757
+    },
+    "caselab_ui/top_status_bar.py": {
+      "sha256": "6a747324de66e574d01405bebf62916a28af3b3f0f6914d82178d72fe23aef6d",
+      "size": 21878
+    },
+    "caselab_ui/top_status_bar.py.bak.2026-09-27_17-05-10": {
+      "sha256": "e8335ef1f6cb7667f43123af70232c9b54e9ab4a2d62b9c9aa32794eca1d2a8f",
+      "size": 17233
+    },
+    "caselab_ui/transaction_diagnostics_view.py": {
+      "sha256": "b3feb5e732338c3a5ae8bfb4cfb425727a8a158d23a86e9a0af12af89595456d",
+      "size": 2490
+    },
+    "caselab_ui/validation_center_view.py": {
+      "sha256": "dc9f8d910c01a0ffdf98b635bbaa2c8223ad4853fd268482a5eac345fb5aa4b0",
+      "size": 3777
+    },
+    "caselab_ui/window_geometry.py": {
+      "sha256": "82dd5efcfc9667e1025b749ab995df8b8bdadf02524633ec2249bc80b5ea85ad",
+      "size": 1592
+    },
+    "caselab_ui/wizards/__init__.py": {
+      "sha256": "7374783d35701151066170e0072ec1049b2fd32f53dd9f2b9c0f39e9b750a5c5",
+      "size": 208
+    },
+    "caselab_ui/wizards/new_case_wizard.py": {
+      "sha256": "fb036729264f137fab89f7ce1feee817c4083b990830a4b8dc08d0f56e8de240",
+      "size": 139373
+    },
+    "caselab_ui/wizards/new_case_wizard_v2.py": {
+      "sha256": "798eb40ace2de4c49a5493cac86d52f127eac7a2db5abf39f3a57ef581bbeade",
+      "size": 293492
+    },
+    "caselab_ui/wizards/new_case_wizard_v2.py.bak.2026-09-27_18-06-38": {
+      "sha256": "f7be77aa57a70ea4a8b7529200ebe5bf8160d5192ab013ed4b7be1a11843dc14",
+      "size": 289184
+    },
+    "caselab_ui/wizards/new_case_wizard_v2.py.bak.R9_3A4_FULL_SCREEN": {
+      "sha256": "cb74faec12a020fadb004de6a452b0a6b939fc5e0a9c20e9b4100a071987a649",
+      "size": 290441
+    },
+    "caselab_ui/wizards/new_case_wizard_v2.py.bak.R9_3A5_READABILITY": {
+      "sha256": "e9f0657ff005b52ff5e4b3d555d4d4203a6e5c60fabaddbe9ab2b72b5a3390dd",
+      "size": 291677
+    },
+    "caselab_ui/wizards/wizard2_bridge_audit.py": {
+      "sha256": "4a0f5a3e2ff68e3b93539e943abdf86374ac3a93a781353634f2612fb25875e7",
+      "size": 14184
+    },
+    "caselab_ui/wizards/wizard2_bridge_drift.py": {
+      "sha256": "7ffadddd6cb6dfdbbaf3d3675abf864b3888df0c9e14ab374f4d3fdf611e6ed1",
+      "size": 19699
+    },
+    "caselab_ui/wizards/wizard2_bridge_drift_manager.py": {
+      "sha256": "3b5789beb53ebdcaf445f7255bffc28c4a7023dff11f42823dcde0dd9848de7f",
+      "size": 16985
+    },
+    "caselab_ui/wizards/wizard2_bridge_manifest.py": {
+      "sha256": "ad92fa94b0d97223e535279e1075a157cda46f288152ffd4681c606b184eaef7",
+      "size": 14011
+    },
+    "caselab_ui/wizards/wizard2_display_bridge.py": {
+      "sha256": "c96b243a9315968fedf5b6b880f891edf78b3e6a4bd80012b81a810c1976771b",
+      "size": 3588
+    },
+    "caselab_ui/wizards/wizard2_edit_state.py": {
+      "sha256": "4c90874e85e38ccdbb7d851e377f72bf5270a1d3729a10d00106cca4d9f25a75",
+      "size": 16113
+    },
+    "caselab_ui/wizards/wizard2_engine.py": {
+      "sha256": "c9b64cf336c5def347d5930044cb9fa2f1c2796f2b6c2461990519b12162e53e",
+      "size": 19354
+    },
+    "caselab_ui/wizards/wizard2_engine.py.bak.2026-09-27_18-06-52": {
+      "sha256": "7247f065fae1699dca2a3d7f162a01c8bd830e149859060dbc5214d901d52c01",
+      "size": 19201
+    },
+    "caselab_ui/wizards/wizard2_layout.py": {
+      "sha256": "eb4867159dce6c1a389aafcf9c2230b01b9eb926cb0d6afde886a1a7fbf39912",
+      "size": 20620
+    },
+    "caselab_ui/wizards/wizard2_layout_dimensions.py": {
+      "sha256": "1b907a4e7e29e9ca633f2707fc645ccd84e411f99177df9aea88e8c1dcced6e8",
+      "size": 9026
+    },
+    "caselab_ui/wizards/wizard2_layout_edit.py": {
+      "sha256": "f9df1276836bba74d0b8a5860063cad2861e0cf406d3b0ce31ac54a392d285f2",
+      "size": 7097
+    },
+    "caselab_ui/wizards/wizard2_layout_preview.py": {
+      "sha256": "9f3dbe510715cf6ad88a95c4afb7315c366949adf43c6e48ae0268c01e4644e2",
+      "size": 10104
+    },
+    "caselab_ui/wizards/wizard2_layout_snap.py": {
+      "sha256": "a86b7092987553a5852cfce7406f2bdeb8966beba30b3c8d89ffa7a41be35aee",
+      "size": 5912
+    },
+    "caselab_ui/wizards/wizard2_panel_bridge.py": {
+      "sha256": "bb596ff9d074aaeb4f0a2c0986f447f2411511273da23974ab73d66504da1f5f",
+      "size": 2294
+    },
+    "caselab_ui/wizards/wizard2_preset_catalog.py": {
+      "sha256": "e28506738c4463bc504427d82a91bd6c585d646e7d8f2593fc2180b72032684c",
+      "size": 7916
+    },
+    "caselab_ui/wizards/wizard2_preset_library.py": {
+      "sha256": "40e1b0df6e910ce8c5dc377cd146dc9cfcd5a8df3c781875c42a20b8ba7c0fdb",
+      "size": 18888
+    },
+    "caselab_ui/wizards/wizard2_reopen.py": {
+      "sha256": "151890f1e11264a6291fedefb2522de7c4ab9256ad5b142ef1212fa2b5842ae4",
+      "size": 4610
+    },
+    "caselab_ui/wizards/wizard2_riveted_crate.py": {
+      "sha256": "8a45283c360016a2fd308ff32e65cd0841f770b9b326b3bbd1caf5bf416d1062",
+      "size": 2259
+    },
+    "caselab_ui/wizards/wizard2_theme_kit.py": {
+      "sha256": "94477c0b817135e38836bcebd8ae919ea51ac6c18d7235328a59524f170fd613",
+      "size": 4802
+    },
+    "caselab_ui/wizards/wizard2_transaction.py": {
+      "sha256": "1a13105ea412042aa16fbe421c07cf45f3619cf329ec946d6ee261f925f6782f",
+      "size": 1871
+    },
+    "caselab_ui/workspace_snapshot.py": {
+      "sha256": "ed2cb7b0431e7ce3b89144daac3cbdb4137bd7b5bcfc541e1b3f127302852ac7",
+      "size": 971
+    },
+    "caselab_web_config.json": {
+      "sha256": "01b1f97b990914c7a49a27d068f1b038631901b014ebff1f0a2df05b57690ccf",
+      "size": 66
+    },
+    "panel_settings/przyklad_panel_wsuwany_front.json": {
+      "sha256": "f4fba502160cffef475b366d0eb88400c55f3bb5846411f63f2c2c14823a51fe",
+      "size": 762
+    },
+    "presets/PRESETY_ODRZUCONE.txt": {
+      "sha256": "5358b21ca5ce068a1fbbea7215e22d5744f6aa874a6317757f4cc5512ae61ae8",
+      "size": 124
+    },
+    "presets/builtin/audio_i_akustyka.json": {
+      "sha256": "e5e3bec85af8837e222bbfd24ee08cb8d61725e5b50cda0b7d920b0c0d702caf",
+      "size": 6347
+    },
+    "presets/builtin/czujniki_i_optyka.json": {
+      "sha256": "bfe3a3d520b98b2f096b5b694bcf42314e801b979441545e679d2b66eda9e090",
+      "size": 6254
+    },
+    "presets/builtin/legacy_pozostae.json": {
+      "sha256": "66525d286856c0abf4f36db4f5b07dcedde6c5a255bff0572f2fcca01bbf3bb2",
+      "size": 200664
+    },
+    "presets/builtin/mocowania.json": {
+      "sha256": "ae1db7062dbb3fda5544ac51dc29d486feb7f7bc3eacaed8a25a4cccd381baae",
+      "size": 7098
+    },
+    "presets/builtin/ozdobniki.json": {
+      "sha256": "68693324f2796500cd44697956c07efec96874fdf85b95c2baf7f4624a242e67",
+      "size": 384373
+    },
+    "presets/builtin/pcb_i_moduy.json": {
+      "sha256": "4448f88f6ceb6a7c97589ae28fae2cbd66e1c10751ed30851d0cdaff525a47bf",
+      "size": 8741
+    },
+    "presets/builtin/switche_i_przyciski.json": {
+      "sha256": "3dd93aabb84565903dce33e0c81e07003e72d1d22e51aea9dd22376dffb392c5",
+      "size": 20509
+    },
+    "presets/builtin/tekstury_scian.json": {
+      "sha256": "b4bec3ba53c215769afe70d28e1c39dc00dc49dde3910e8050620ab5fffbd295",
+      "size": 282985
+    },
+    "presets/builtin/wentylacja.json": {
+      "sha256": "739f6619587a105ed0ca917cafb81b94ec7848dc1ac245b72bb1482c34396996",
+      "size": 310256
+    },
+    "presets/builtin/wyswietlacze_i_okna.json": {
+      "sha256": "4f129b790b6cffceffd4e637607dd71ec24d224a4576c0a43c6ea213ad624812",
+      "size": 4040
+    },
+    "presets/builtin/zacza.json": {
+      "sha256": "0e9cea8f568a10e48421e7d249a348d736e9aa7ac93e766dedeec34f51c537ef",
+      "size": 17766
+    },
+    "presets/builtin/zasilanie_i_serwis.json": {
+      "sha256": "25aacf81056f8a2f7798dbc2dca878b1702e41677f4f42f5825d38ef86d7b7c8",
+      "size": 4189
+    },
+    "presets/index.json": {
+      "sha256": "e3fa864e20c6f2bb09b9c87987310a9e74da80d6cc50699fd3d88d588611ccbe",
+      "size": 280717
+    },
+    "presets/user/README_PRESET_PLUGINS.txt": {
+      "sha256": "9c5ebfad1be7983458b82c5f8f4e435a5e911b37ff9501c559c8d093a2222b27",
+      "size": 258
+    },
+    "presets/user/_PRZYKLAD_PRESETU.json": {
+      "sha256": "620cdc8f64f6e4d8cda30e3276b9463f17b1a8c37c62dc5668f65daba1bfc6d7",
+      "size": 357
+    },
+    "reference_geometry/OBUDOWA_Z46_USB_POCKET_RESTORED_SOCKET065.stl": {
+      "sha256": "8438d6e3ee3cefed4297eba27bfb8d0b7a1d47c6967ed886e50a4970e4bfc9d1",
+      "size": 232684
+    },
+    "reference_geometry/TEST3_HALF_UPPER_BACK_FLUSH_Z112.stl": {
+      "sha256": "a849f82d61ef79f4c37b557177b0653b6b9179c320e3a99b589a4fea882dfbdb",
+      "size": 232684
+    },
+    "templates/01_esp32_usb_panel_start.caselab.json": {
+      "sha256": "84903054a47fcb42605aae0e2e60faebdeae75c0d76a103974dc84f5fe85d48f",
+      "size": 4922
+    },
+    "templates/02_modul_zasilania_18650.caselab.json": {
+      "sha256": "702d66676cdb9963719cf5045d54fed97bc05f5d4c7b9ff16cf3d9ef26d441d5",
+      "size": 5210
+    },
+    "templates/03_panel_wsuwany_od_gory_demo.caselab.json": {
+      "sha256": "2004cfe9d25c585cceb2983374b91d39eb68ceb179db8d7fd8d21669b2898627",
+      "size": 5087
+    },
+    "templates/04_pokrywka_z_wyswietlaczem_oled.caselab.json": {
+      "sha256": "09391edab839ba9be495da0a4433fdf2508a5c1437b96f9134d4c79e942c56df",
+      "size": 4725
+    },
+    "templates/05_mala_obudowa_czujnika.caselab.json": {
+      "sha256": "b699e666c5c4a551998f0f8be9c633656263d6a00a0c40c88020a7046d669d04",
+      "size": 4595
+    },
+    "templates/06_pudelko_serwisowe_z_przegrodami.caselab.json": {
+      "sha256": "5bbd0a83b0477f5b293c810f7006e07b451eb9ebc1ef854f846881d457a4b0a4",
+      "size": 3693
+    },
+    "templates/07_okragle_pudelko_60mm.caselab.json": {
+      "sha256": "fb1c2121f4aeb6ba0e624d38bfbe00be06eb29b05126a56a2453ae647142e4fb",
+      "size": 3803
+    },
+    "templates/08_okragly_organizer_90mm.caselab.json": {
+      "sha256": "202ab628be47fcf844185d8ede938eaada2dba123be572387f4ed2e34c28c050",
+      "size": 3802
+    },
+    "web/app.js": {
+      "sha256": "ae0291fee6983741e798a2485b453be6b2e214e300b4cb1db9682818d61b3624",
+      "size": 147478
+    },
+    "web/desktop_viewer.html": {
+      "sha256": "72f051f98454e8e82fad08e283d2509e633dee07027ccda585c7f136c3ed842d",
+      "size": 35584
+    },
+    "web/display_modules.js": {
+      "sha256": "40cf7a858a994725e687ee10750d4bec11a251f6b2872d2f2854362b46da8119",
+      "size": 8826
+    },
+    "web/display_move.js": {
+      "sha256": "0a02e578d8e83f7abaa9a83a4454f09d1cf9dfbdd6b5246550459d6ca6a55c49",
+      "size": 10629
+    },
+    "web/display_move_ui.js": {
+      "sha256": "d2b49bad9af36a01d3fc4595cad51a0969e39a16573937d453a5652393d3024a",
+      "size": 10385
+    },
+    "web/display_picking.js": {
+      "sha256": "ee54765438fa78711d1560ad768358e58dbc9345350f236a209e30f4337f62de",
+      "size": 5269
+    },
+    "web/display_workspace.js": {
+      "sha256": "7a5828b958d91b1dad52d3d74a9c36d58356b710289355c7ee8e2c60ffc88442",
+      "size": 11475
+    },
+    "web/index.html": {
+      "sha256": "48714c84077326adc8aad2cac0596af478e21e2402468f932958ee2a9f1399a8",
+      "size": 61831
+    },
+    "web/live_viewer.js": {
+      "sha256": "2bade915fa8f2460361a211e62c136bc385eb5d8ce17f3c301156be6d11446f7",
+      "size": 167225
+    },
+    "web/mini3d_print_guard.js": {
+      "sha256": "2325ad8e3022d0e3e06070d174d37df05172b74a66dbbd72a0b73ae71e52b74e",
+      "size": 2986
+    },
+    "web/project_integrity.js": {
+      "sha256": "031cc86d49bc8e59af9fca58f79211fcded1d73865412d6c6a20f229a951d2fc",
+      "size": 2087
+    },
+    "web/stl_viewer.js": {
+      "sha256": "b93f2c04c116dc27ef07d7c3b1fd1bd33f78e9a8b7b8dbcfe623c2c98bcc5184",
+      "size": 10389
+    },
+    "web/style.css": {
+      "sha256": "a7f12b065eb3b4980c418d6c58779682279c7bc86e1612b13fdb27071f2fee3e",
+      "size": 27204
+    },
+    "web/viewport.js": {
+      "sha256": "3c2c5be8fcedf1d672da73d6a3516c22e07d50a988b9ce7bd3032db192d1149c",
+      "size": 2774
+    },
+    "web/webgl_context.js": {
+      "sha256": "572f81ae4996768a266fccfda8118cc24a63f7125cd0dd80f75320bc8c6a19dd",
+      "size": 1849
+    }
+  }
+}

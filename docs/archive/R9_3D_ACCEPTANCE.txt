@@ -1,0 +1,20 @@
+R9.3D — TFT PROJECT ROUNDTRIP COHERENCE — ACCEPTANCE
+
+Base: R9_3C_TFT_EXPORT_COHERENCE
+
+PASS:
+- R9.3D + R9.3C/R9.3B/R9.3A targeted regression: 38/38
+- release smoke Z160: PASS
+- node --check web/live_viewer.js: PASS
+- python compileall: PASS
+- caselab_geometry: source-identical vs base
+- reference_geometry: source-identical vs base
+
+Behavior:
+- current tilting_display_enabled is authoritative, including False;
+- legacy tilting_tft_lid_enabled remains supported;
+- UI-only legacy moving TFT can be reconstructed deterministically;
+- stale tft_lid_type cannot flip a moving TFT to fixed during reopen;
+- save and load use the same canonical TFT master/geometry state;
+- non-LID TFT location is preserved;
+- fixed-only clamp/bezel preferences are preserved.

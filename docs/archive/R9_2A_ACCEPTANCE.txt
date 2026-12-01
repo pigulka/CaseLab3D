@@ -1,0 +1,35 @@
+CaseLab 3D — R9.2A MINI3D AUTO-REFRESH — ACCEPTANCE
+
+Baseline: R9_1C2
+Scope: R9.0-002 / Mini3D auto-refresh after parameter or position changes
+
+TDD:
+- tools/test_r9_2a_mini3d_auto_refresh.py: 3/3 PASS
+
+Targeted regression:
+- R4 dispatcher/delegates + R9.1C/C2 + Z135: 32 PASS + 11 subtests
+- R1: 65 PASS + 2 subtests
+- R2: 23 PASS
+- R3: 31 PASS + 31 subtests
+- R4: 38 PASS
+- R5: 30 PASS
+- R8: 15 PASS
+- R9: 65 PASS + 4 subtests
+- R6 snapshot/async/release-blocker subset: 12 PASS
+- release_smoke_test.py (Z160): PASS
+- native collection contract: 386 tests
+
+Architecture guardrail:
+- same pre-existing findings as R9_1C2, no new finding:
+  * caselab_ui/embedded_webview2.py raw mutating I/O (write_text/os.replace)
+  * caselab_runtime/parameter_edit_history.py direct tkinter dependency
+- R9.2A does not modify either file.
+
+Production diff vs R9_1C2:
+- caselab_runtime/preview_state_refresh.py only.
+Test metadata/count files and the new R9.2A test are non-production changes.
+
+Geometry:
+- caselab_geometry: no source diff vs R9_1C2
+- reference_geometry: no source diff vs R9_1C2
+- no SCAD/STL generator change.

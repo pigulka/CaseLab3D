@@ -1,0 +1,124 @@
+{
+  "all_checks_pass": true,
+  "async_export": {
+    "r6_3_recorded_prepare_ms": 25.73709899934329,
+    "r6_3_recorded_submit_ms": 0.026499999876250513,
+    "r6_4_probe": {
+      "caller_thread_id": 139950706919296,
+      "code_bytes": 324618,
+      "code_sha256": "4994d5ba36b1147c058d463fe881707c663e6f02080a5c4228fe82902a5c74ae",
+      "elapsed_ms": 932.4484360004135,
+      "prepare_ms": 25.446917999943253,
+      "prepare_off_caller_thread": true,
+      "prepare_thread_id": 139950271231680,
+      "submit_ms": 0.03489499977149535,
+      "success": true
+    }
+  },
+  "baseline": "R6.3",
+  "checks": {
+    "async_job_success": true,
+    "async_prepare_off_caller": true,
+    "async_submit_nonblocking": true,
+    "patch_keeps_major_speedup": true,
+    "patch_no_material_regression_vs_r62": true,
+    "python_peak_memory_stable": true,
+    "rss_peak_memory_stable": true,
+    "scad_generation_valid": true
+  },
+  "memory": {
+    "python_peak_change_vs_r62_pct": -0.007478699255490069,
+    "r6_1": {
+      "code_bytes": 324609,
+      "code_sha256": "99dc79afa8f093a1cc632c112ca29a0b0da8c3a8495478545300277d7e59bdc9",
+      "elapsed_ms": 84.93569199981721,
+      "name": "complex_geometry_peak_memory",
+      "python_current_bytes": 653505,
+      "python_peak_bytes": 2767541,
+      "rss_baseline_bytes": 109854720,
+      "rss_peak_bytes": 110895104,
+      "rss_peak_delta_bytes": 1040384
+    },
+    "r6_2": {
+      "code_bytes": 324613,
+      "code_sha256": "05f1a12544a4cac36e99b970d27c8221a866dfcd1dab79d14882627ef228879f",
+      "elapsed_ms": 88.37084100014181,
+      "name": "complex_geometry_peak_memory",
+      "python_current_bytes": 653460,
+      "python_peak_bytes": 2767861,
+      "rss_baseline_bytes": 109883392,
+      "rss_peak_bytes": 110923776,
+      "rss_peak_delta_bytes": 1040384
+    },
+    "r6_4": {
+      "code_bytes": 324618,
+      "code_sha256": "4994d5ba36b1147c058d463fe881707c663e6f02080a5c4228fe82902a5c74ae",
+      "elapsed_ms": 86.35059900007036,
+      "name": "complex_geometry_peak_memory",
+      "python_current_bytes": 653410,
+      "python_peak_bytes": 2767654,
+      "rss_baseline_bytes": 109899776,
+      "rss_peak_bytes": 110956544,
+      "rss_peak_delta_bytes": 1056768
+    },
+    "rss_delta_change_vs_r62_pct": 1.574803149606299
+  },
+  "patch_params": {
+    "current_probe": {
+      "dispatcher_final_fingerprint": "7ed017b7123337d10435269ea328aa206d57502e08da56f119a95ee2688d40b7",
+      "dispatcher_timing": {
+        "count": 1000,
+        "max_ms": 32.09476899974106,
+        "mean_ms": 2.8010130689763173,
+        "median_ms": 2.6239764993079007,
+        "min_ms": 2.420165999865276,
+        "p95_ms": 3.5992210014228476,
+        "p99_ms": 5.631230000290088,
+        "total_ms": 2801.0130689763173
+      },
+      "final_case_w": 71.25,
+      "final_fingerprint": "7ed017b7123337d10435269ea328aa206d57502e08da56f119a95ee2688d40b7",
+      "iterations": 1000,
+      "name": "patch_params_1000",
+      "project_json_bytes": 61951,
+      "project_source": "verification/TEST3_Z115_VARIANT_BASE.caselab.json",
+      "shared_core_overhead_mean_ms": 0.8601965889938583,
+      "shared_core_timing": {
+        "count": 1000,
+        "max_ms": 55.59159800031921,
+        "mean_ms": 3.6612096579701756,
+        "median_ms": 3.4518614993430674,
+        "min_ms": 3.207940000720555,
+        "p95_ms": 4.630519999409444,
+        "p99_ms": 6.037832999936654,
+        "total_ms": 3661.2096579701756
+      },
+      "snapshot_json_bytes": 46405
+    },
+    "r6_1_mean_ms": 18.48716341600675,
+    "r6_1_to_r6_4_reduction_pct": 80.19593609044323,
+    "r6_1_to_r6_4_speedup_x": 5.049468657377105,
+    "r6_2_mean_ms": 3.5552471580012934,
+    "r6_2_to_r6_4_change_pct": 2.9804538266884575,
+    "r6_4_mean_ms": 3.6612096579701756
+  },
+  "scad_warm": {
+    "code_bytes": 324618,
+    "code_sha256": "4994d5ba36b1147c058d463fe881707c663e6f02080a5c4228fe82902a5c74ae",
+    "iterations": 5,
+    "name": "scad_generation_warm",
+    "timing": {
+      "count": 5,
+      "max_ms": 27.3292069996387,
+      "mean_ms": 23.92877279962704,
+      "median_ms": 23.168497000369825,
+      "min_ms": 22.79807399827405,
+      "p95_ms": 27.3292069996387,
+      "p99_ms": 27.3292069996387,
+      "total_ms": 119.6438639981352
+    },
+    "warm_code_bytes": 324618,
+    "warm_equals_measured": true
+  },
+  "schema": 1
+}

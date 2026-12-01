@@ -1,0 +1,11 @@
+test_compute_and_export_engine_do_not_import_tkinter_or_gui (__main__.FullSystemArchitectureGuardrailTests.test_compute_and_export_engine_do_not_import_tkinter_or_gui) ... ok
+test_core_has_no_upward_ui_app_or_runtime_dependencies (__main__.FullSystemArchitectureGuardrailTests.test_core_has_no_upward_ui_app_or_runtime_dependencies) ... ok
+test_gui_accesses_domain_only_through_event_bus_or_state_manager (__main__.FullSystemArchitectureGuardrailTests.test_gui_accesses_domain_only_through_event_bus_or_state_manager) ... ok
+test_mutating_filesystem_io_is_confined_to_designated_adapters (__main__.FullSystemArchitectureGuardrailTests.test_mutating_filesystem_io_is_confined_to_designated_adapters) ... ok
+test_runtime_depends_on_explicit_ports_not_app_ui_or_tkinter (__main__.FullSystemArchitectureGuardrailTests.test_runtime_depends_on_explicit_ports_not_app_ui_or_tkinter) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.012s
+
+OK
+RC=0

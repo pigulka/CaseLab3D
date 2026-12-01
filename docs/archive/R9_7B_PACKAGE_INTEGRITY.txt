@@ -1,0 +1,41 @@
+CASELAB 3D R9.7B — FINAL PACKAGE INTEGRITY
+==========================================
+Baseline: R9_7A_RELEASE_CANDIDATE_HARDENING.zip
+Baseline SHA256: 93a67a1a025d8195ceb3619fe33161c1984430a118ac66355bbd24410f356519
+
+Production payload:
+  frozen files: 340
+  tree SHA256: e3406cd38079fbd83c252f02cd183d7bb82cadd329cf3c97ff8fa38f67d999a2
+  changed production files vs R9.7A: 0
+  added production files vs R9.7A: 0
+  removed production files vs R9.7A: 0
+
+Accepted UI freeze:
+  baseline: R9.6N_MINI3D_PROGRESS_VERTICAL_ALIGNMENT
+  R9.7A UI manifest SHA256: de61c67b71e320c408f5b36df955059f9f5ae561978cd9719e665fa194c987a0
+  progress card: left=7px right=7px bottom=24px
+
+Validation:
+  canonical collection: 608 tests
+  R1-R5: 187/187 PASS + 33 subtests
+  R6-R8: 107/107 PASS + 154 subtests
+  R9: 287/287 PASS + 7 subtests (Xvfb)
+  Z: 27/27 PASS + 11 subtests
+  TOTAL: 608/608 PASS
+  architecture guardrail: 5/5 PASS
+  py_compile: 434/434 PASS
+  node --check: 12/12 PASS
+  release smoke: PASS
+
+Package inventory before ZIP:
+  files: 944
+  uncompressed bytes: 20115965
+
+Package hygiene before ZIP:
+  .pytest_cache: 0
+  __pycache__: 0
+  pyc/pyo: 0
+  web/runtime generated files: 0
+  runtime log files: 0
+
+Archive SHA256 is reported externally after the deterministic final ZIP is created.

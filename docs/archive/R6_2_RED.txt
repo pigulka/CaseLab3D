@@ -1,0 +1,45 @@
+F...F                                                                    [100%]
+=================================== FAILURES ===================================
+_ R62SnapshotOptimizationContract.test_01_warm_patch_uses_at_most_two_snapshot_and_fingerprint_passes _
+
+self = <test_r6_2_snapshot_optimization.R62SnapshotOptimizationContract testMethod=test_01_warm_patch_uses_at_most_two_snapshot_and_fingerprint_passes>
+
+    def test_01_warm_patch_uses_at_most_two_snapshot_and_fingerprint_passes(self):
+        api = _make_shared_core_api()
+        canonical_calls, fingerprint_calls, result = _instrument_calls(api, _complex_project())
+        self.assertTrue(result["ok"])
+>       self.assertLessEqual(canonical_calls, 2, f"canonical_project_snapshot calls={canonical_calls}")
+E       AssertionError: 9 not less than or equal to 2 : canonical_project_snapshot calls=9
+
+tools/test_r6_2_snapshot_optimization.py:86: AssertionError
+_ R62SnapshotOptimizationContract.test_05_shared_core_1000_patch_params_beats_r6_1_by_twenty_percent _
+
+self = <test_r6_2_snapshot_optimization.R62SnapshotOptimizationContract testMethod=test_05_shared_core_1000_patch_params_beats_r6_1_by_twenty_percent>
+
+    def test_05_shared_core_1000_patch_params_beats_r6_1_by_twenty_percent(self):
+        api = _make_shared_core_api()
+        project = _complex_project()
+        base_w = float(project.get("case_w", 80.0))
+        samples = []
+        current = project
+        last = None
+        for index in range(PATCH_ITERATIONS):
+            value = base_w + (0.125 if index % 2 == 0 else 0.250)
+            start = time.perf_counter()
+            last = api.dispatch_command(_patch_request(current, value))
+            samples.append(time.perf_counter() - start)
+            current = last["result"]["snapshot"]
+        mean_ms = sum(samples) * 1000.0 / len(samples)
+        self.assertTrue(last and last["ok"])
+>       self.assertLess(
+            mean_ms,
+            TARGET_MAX_MEAN_MS,
+            f"R6.2 mean={mean_ms:.3f} ms/op; target<{TARGET_MAX_MEAN_MS:.3f}; baseline={R6_1_SHARED_CORE_MEAN_MS:.3f}",
+        )
+E       AssertionError: 18.29095408502235 not less than 14.7896 : R6.2 mean=18.291 ms/op; target<14.790; baseline=18.487
+
+tools/test_r6_2_snapshot_optimization.py:148: AssertionError
+=========================== short test summary info ============================
+FAILED tools/test_r6_2_snapshot_optimization.py::R62SnapshotOptimizationContract::test_01_warm_patch_uses_at_most_two_snapshot_and_fingerprint_passes - AssertionError: 9 not less than or equal to 2 : canonical_project_snapshot calls=9
+FAILED tools/test_r6_2_snapshot_optimization.py::R62SnapshotOptimizationContract::test_05_shared_core_1000_patch_params_beats_r6_1_by_twenty_percent - AssertionError: 18.29095408502235 not less than 14.7896 : R6.2 mean=18.291 ms/op; target<14.790; baseline=18.487
+2 failed, 3 passed in 18.81s

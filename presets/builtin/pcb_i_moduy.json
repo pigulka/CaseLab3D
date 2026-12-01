@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "category": "PCB i moduły",
+  "presets": {
+    "OLED 0.91 — okno 23x7": {
+      "name": "OLED 0.91 — okno 23x7",
+      "type": "rounded",
+      "w": 23.0,
+      "h": 7.0,
+      "radius": 1.0,
+      "note": "Okno startowe pod aktywny obszar OLED 0.91 cala.",
+      "category": "PCB i moduły",
+      "subcategory": "Wyświetlacze",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "OLED 1.3 — okno 30x15": {
+      "name": "OLED 1.3 — okno 30x15",
+      "type": "rounded",
+      "w": 30.0,
+      "h": 15.0,
+      "radius": 1.2,
+      "note": "Okno startowe pod OLED 1.3 cala.",
+      "category": "PCB i moduły",
+      "subcategory": "Wyświetlacze",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "LCD 1602 — okno 64.5x14.5": {
+      "name": "LCD 1602 — okno 64.5x14.5",
+      "type": "rounded",
+      "w": 64.5,
+      "h": 14.5,
+      "radius": 1.5,
+      "note": "Okno startowe pod widoczny obszar LCD 1602.",
+      "category": "PCB i moduły",
+      "subcategory": "Wyświetlacze",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "LCD 2004 — okno 76x26": {
+      "name": "LCD 2004 — okno 76x26",
+      "type": "rounded",
+      "w": 76.0,
+      "h": 26.0,
+      "radius": 1.8,
+      "note": "Okno startowe pod widoczny obszar LCD 2004.",
+      "category": "PCB i moduły",
+      "subcategory": "Wyświetlacze",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "TFT 2.4 — okno 49x37": {
+      "name": "TFT 2.4 — okno 49x37",
+      "type": "rounded",
+      "w": 49.0,
+      "h": 37.0,
+      "radius": 1.5,
+      "note": "Okno startowe pod typowy TFT 2.4 cala; sprawdź konkretny moduł.",
+      "category": "PCB i moduły",
+      "subcategory": "Wyświetlacze",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "TFT 2.8 — okno 58x43": {
+      "name": "TFT 2.8 — okno 58x43",
+      "type": "rounded",
+      "w": 58.0,
+      "h": 43.0,
+      "radius": 1.8,
+      "note": "Okno startowe pod typowy TFT 2.8 cala.",
+      "category": "PCB i moduły",
+      "subcategory": "Wyświetlacze",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "TFT 3.5 — okno 73x49": {
+      "name": "TFT 3.5 — okno 73x49",
+      "type": "rounded",
+      "w": 73.0,
+      "h": 49.0,
+      "radius": 2.0,
+      "note": "Okno startowe pod typowy TFT 3.5 cala.",
+      "category": "PCB i moduły",
+      "subcategory": "Wyświetlacze",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "HC-SR04 — dwa przetworniki": {
+      "name": "HC-SR04 — dwa przetworniki",
+      "type": "compound",
+      "w": 46.0,
+      "h": 18.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "HC-SR04 L",
+          "role": "sensor_left",
+          "type": "circle",
+          "x": -13.0,
+          "y": 0,
+          "z": 0,
+          "w": 16.5,
+          "h": 16.5,
+          "radius": 8.25,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "HC-SR04 P",
+          "role": "sensor_right",
+          "type": "circle",
+          "x": 13.0,
+          "y": 0,
+          "z": 0,
+          "w": 16.5,
+          "h": 16.5,
+          "radius": 8.25,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Dwa otwory pod przetworniki ultradźwiękowe HC-SR04.",
+      "category": "PCB i moduły",
+      "subcategory": "Czujniki",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "PIR HC-SR501 — soczewka 23 mm": {
+      "name": "PIR HC-SR501 — soczewka 23 mm",
+      "type": "circle",
+      "w": 23.2,
+      "h": 23.2,
+      "radius": 0.0,
+      "note": "Otwór pod soczewkę Fresnela popularnego PIR HC-SR501.",
+      "category": "PCB i moduły",
+      "subcategory": "Czujniki",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "Fotorezystor 5 mm": {
+      "name": "Fotorezystor 5 mm",
+      "type": "circle",
+      "w": 5.2,
+      "h": 5.2,
+      "radius": 0.0,
+      "note": "Otwór pod wystawiony fotorezystor 5 mm.",
+      "category": "PCB i moduły",
+      "subcategory": "Czujniki",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "Buzzer 12 mm — otwór dźwiękowy": {
+      "name": "Buzzer 12 mm — otwór dźwiękowy",
+      "type": "circle",
+      "w": 8.0,
+      "h": 8.0,
+      "radius": 0.0,
+      "note": "Otwór dźwiękowy nad buzzerem 12 mm; nie jest kieszenią pod cały buzzer.",
+      "category": "PCB i moduły",
+      "subcategory": "Audio / buzzer",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    },
+    "Buzzer — 7 otworów": {
+      "name": "Buzzer — 7 otworów",
+      "type": "compound",
+      "w": 18.0,
+      "h": 18.0,
+      "radius": 0.0,
+      "grouped": true,
+      "rigid_group": true,
+      "children": [
+        {
+          "name": "Buzzer środek",
+          "role": "main",
+          "type": "circle",
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 3.0,
+          "h": 3.0,
+          "radius": 1.5,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 1",
+          "role": "vent_1",
+          "type": "circle",
+          "x": 7.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 2.4,
+          "h": 2.4,
+          "radius": 1.2,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 2",
+          "role": "vent_2",
+          "type": "circle",
+          "x": 3.5,
+          "y": 6.062178,
+          "z": 6.062178,
+          "w": 2.4,
+          "h": 2.4,
+          "radius": 1.2,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 3",
+          "role": "vent_3",
+          "type": "circle",
+          "x": -3.5,
+          "y": 6.062178,
+          "z": 6.062178,
+          "w": 2.4,
+          "h": 2.4,
+          "radius": 1.2,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 4",
+          "role": "vent_4",
+          "type": "circle",
+          "x": -7.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 2.4,
+          "h": 2.4,
+          "radius": 1.2,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 5",
+          "role": "vent_5",
+          "type": "circle",
+          "x": -3.5,
+          "y": -6.062178,
+          "z": -6.062178,
+          "w": 2.4,
+          "h": 2.4,
+          "radius": 1.2,
+          "feature_mode": "cut",
+          "depth": 1.0
+        },
+        {
+          "name": "Buzzer 6",
+          "role": "vent_6",
+          "type": "circle",
+          "x": 3.5,
+          "y": -6.062178,
+          "z": -6.062178,
+          "w": 2.4,
+          "h": 2.4,
+          "radius": 1.2,
+          "feature_mode": "cut",
+          "depth": 1.0
+        }
+      ],
+      "note": "Siedem otworów akustycznych nad buzzerem.",
+      "category": "PCB i moduły",
+      "subcategory": "Audio / buzzer",
+      "tags": [],
+      "library_pack": "W300 PRO",
+      "recommended_walls": [
+        "front",
+        "back",
+        "left",
+        "right",
+        "lid",
+        "bottom"
+      ]
+    }
+  }
+}
