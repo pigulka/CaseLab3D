@@ -358,7 +358,7 @@ def get_generic_widget_tooltip(app, widget):
             "mont.": "Pokazuje elementy montażowe znajdujące się od spodu pokrywki, np. słupki wyświetlacza.",
             "zatrz.": "Pokazuje zatrzaski pokrywki i ich położenie względem BODY.",
             "górna": "Pokazuje zewnętrzną, górną warstwę pokrywki.",
-            "środek": "Pokazuje elementy znajdujące się po wewnętrznej stronie pokrywki.",
+            "środek": "W pasku widoku pokrywki pokazuje elementy po wewnętrznej stronie LID; na pasku zaznaczenia ustawia zaznaczony element na środku jego powierzchni w obu osiach.",
             "spód": "Pokazuje dolną płytę BODY i elementy związane ze spodem obudowy.",
             "z elem.": "Ustawia aktywną powierzchnię na podstawie zaznaczonego otworu lub napisu.",
             "z podgl.": "Ustawia aktywną powierzchnię na podstawie elementu zaznaczonego bezpośrednio na pulpicie.",
@@ -372,7 +372,6 @@ def get_generic_widget_tooltip(app, widget):
             "pon": "Skrót przycisku Ponów na pasku zaznaczenia.",
             "kopiuj": "Kopiuje zaznaczony element wraz z jego parametrami.",
             "usuń del": "Usuwa zaznaczony element. Tę operację można cofnąć przyciskiem Cofnij lub Ctrl+Z.",
-            "środek": "Ustawia zaznaczony element na środku jego powierzchni w obu dostępnych osiach.",
             "liniał": "Włącza pomiar pojedynczego odcinka lub krawędzi na podglądzie. Wynik jest tylko informacyjny.",
             "ml": "Tryb wielu linii pomiarowych. Pozwala pozostawić kilka pomiarów jednocześnie.",
             "a-b": "Mierzy odległość pomiędzy dwoma wskazanymi punktami A i B.",
@@ -472,16 +471,9 @@ def get_generic_widget_tooltip(app, widget):
             "drobna": "Włącza drobniejsze linie siatki pomocniczej.",
             "snap": "Przyciąga przesuwane elementy do kroku ustawionego w polu Snap.",
             "body": "Pokazuje albo ukrywa dolną część obudowy BODY na podglądzie.",
-            "lid": "Pokazuje albo ukrywa pokrywkę LID na podglądzie.",
             "hud": "Pokazuje pomocnicze informacje pozycji i wymiarów na podglądzie.",
             "prow.": "Pokazuje prowadnice/pomocnicze linie zaznaczonego elementu.",
             "blok": "Blokuje wybrane elementy/panele przed przypadkowym przesunięciem z podglądu.",
-            "fr": "Pokazuje albo ukrywa przednią ścianę na podglądzie.",
-            "bk": "Pokazuje albo ukrywa tylną ścianę na podglądzie.",
-            "l": "Pokazuje albo ukrywa lewą ścianę na podglądzie.",
-            "r": "Pokazuje albo ukrywa prawą ścianę na podglądzie.",
-            "sp": "Pokazuje widok spodu/body bottom albo ustawia element na spód — zależnie od sekcji.",
-            "in": "Pokazuje LID od środka albo ustawia element na lid_inside — zależnie od sekcji.",
         }
         if low in known:
             return known[low]

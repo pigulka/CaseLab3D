@@ -3,7 +3,7 @@
   "release": "R9.10",
   "purpose": "Zamrożony kod produkcyjny po etapach naprawczych R9.10A-C.",
   "production_file_count": 338,
-  "production_tree_sha256": "191b1af0b77e4260b659c1ed47aca5b69aff8170bce71c3ee18b4c023e9ce4e6",
+  "production_tree_sha256": "214a9136c8326465e9873731b5a6c0cddd9c11748b5185e1df5ea492bc331f62",
   "production_files": {
     "BUILD_CASELAB3D_EXE.bat": {
       "size": 5001,
@@ -1050,8 +1050,8 @@
       "sha256": "1d5f8b71ad5e3616d827310bbfb78a9c64556969baa4f1bad0b9ae1b21483cf4"
     },
     "caselab_ui/tabs/hardware/surface_themes.py": {
-      "size": 131734,
-      "sha256": "55a2310a8fb41330e83f76ecf1a08cdf7dbacfd2fb3fe90407dea7dd65c1711e"
+      "size": 132021,
+      "sha256": "1b1e8971a68275f3dde6fdc639b56b45da5b916714bfaae064dd0eb2864a8398"
     },
     "caselab_ui/tabs/hardware_tabs.py": {
       "size": 135597,
@@ -1086,8 +1086,8 @@
       "sha256": "a077d9eb52ad62a3b48120afb9dc8ae67d64a29ca02c80ee256c4b79b1c168b7"
     },
     "caselab_ui/tooltips.py": {
-      "size": 47472,
-      "sha256": "844b16a6722bd443d0271bb5de0c9999fb4c9a9f2f3c5f7b53864f4ccc5880b9"
+      "size": 46874,
+      "sha256": "d60973e56c4d2d1f3e52177cabc7eda3bf5d303bdf515e9dc9cc6beafc841d4f"
     },
     "caselab_ui/top_status_bar.py": {
       "size": 23574,
@@ -1298,8 +1298,8 @@
       "sha256": "202ab628be47fcf844185d8ede938eaada2dba123be572387f4ed2e34c28c050"
     },
     "web/app.js": {
-      "size": 147478,
-      "sha256": "ae0291fee6983741e798a2485b453be6b2e214e300b4cb1db9682818d61b3624"
+      "size": 147494,
+      "sha256": "29606ec2afea69375efeb24f11da7c25600fcae21895948122ae55326da3cb37"
     },
     "web/desktop_viewer.html": {
       "size": 35584,

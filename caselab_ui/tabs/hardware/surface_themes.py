@@ -1393,7 +1393,11 @@ def resolve_enclosure_selector(self, preset_name, motif_name=None, style_name=No
 
 
 def enclosure_selector_from_theme(self, theme_name, variant_name=None):
-    return enclosure_selector_from_theme(theme_name, variant_name)
+    # R9.13: nazwa metody przesłania symbol domenowy z _common; dawniej metoda
+    # wołała samą siebie (RecursionError), więc szybki selektor zawsze pokazywał
+    # pierwszy preset zamiast motywu projektu.
+    from caselab_ui.tabs.hardware import _common as _hw_common
+    return _hw_common.enclosure_selector_from_theme(theme_name, variant_name)
 
 
 def get_universal_enclosure_theme_names(self):

@@ -185,3 +185,16 @@ Sprawdzone na zywo: motyw AUDIO TOWER zastosuj/usun (surface_themes), Kreator ->
   (2x "restart | utracono natywne okno" + "timeout odzyskiwania"). Teraz czeka
   do STARTUP_LAUNCH_GRACE_S = 30 s; reczny "Uruchom" dziala zawsze.
 Testy: Mini3DStartupLaunchGraceTests, test_theme_changes_refresh_mini3d_through_existing_sync.
+
+R9.13 - poprawki z audytu 30.12.2026 (C, A, D)
+   C: web/app.js textWallLabel() escapuje nieznana nazwe sciany tekstu;
+      spreparowany text_items[].wall nie wykona juz kodu JS w edytorze
+      tekstow (web lokalny i wersja online). Dodatkowo escapowany
+      identyfikator migawki w liscie migawek.
+   A: metoda enclosure_selector_from_theme wolala sama siebie
+      (RecursionError polykany w holes_tab). Szybki wybor PRESET / MOTYW /
+      STYL pokazuje teraz motyw projektu zamiast pierwszego presetu.
+   D: tooltips.py bez zdublowanych kluczy; "srodek" opisuje oba przyciski
+      (widok LID od srodka i centrowanie elementu), pozostaja pelne opisy
+      FIX242E dla sp/in/fr/bk/l/r/lid.
+   Test: tools/test_r9_13_audit_fixes.py (5). Geometria SCAD bez zmian.
