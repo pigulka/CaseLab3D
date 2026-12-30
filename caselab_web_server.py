@@ -25,7 +25,6 @@ import mimetypes
 import os
 import shutil
 import socket
-import subprocess
 import threading
 import traceback
 import webbrowser
@@ -39,7 +38,7 @@ from caselab_core import (ProjectCoreFacade, ScadService, ProjectValidationServi
 from caselab_app.version import APP_VERSION, APP_VERSION_LABEL, MAIN_LAUNCHER
 from urllib.parse import urlparse, parse_qs, unquote, quote
 from caselab_core.web_form_defaults import required_parameter_default
-from caselab_core.command_manifest import CommandEnvelope, validate_command_payload, project_fingerprint
+from caselab_core.command_manifest import validate_command_payload, project_fingerprint
 from caselab_core.lazy_preset_library import LazyPresetLibrary
 from caselab_core.artifact_pipeline import ExportArtifactPipeline, EXPORT_PROFILES
 from caselab_core.project_controller import DimensionValidationError, PlacementCollisionError

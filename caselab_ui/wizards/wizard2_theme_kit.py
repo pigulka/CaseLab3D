@@ -10,7 +10,7 @@ from __future__ import annotations
 import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 
-from typing import Any, Mapping
+from typing import Mapping
 
 from caselab_app.ui_state_manager import domain_symbol as _domain_symbol
 PresetService = _domain_symbol("caselab_core.preset_service", "PresetService")

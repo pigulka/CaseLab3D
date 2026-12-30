@@ -7,12 +7,9 @@ import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 
 from caselab_core.io_port import application_io as io_fs
-import json
 import re
 import os
-import shutil
 import sys
-import tempfile
 import webbrowser
 import zipfile
 from datetime import datetime

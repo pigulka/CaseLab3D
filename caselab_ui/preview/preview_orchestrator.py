@@ -415,7 +415,6 @@ class PreviewOrchestrator:
         from caselab_ui.preview.shape_helpers import (
             chamfer_rect_points as _chamfer_rect_points,
             poly_points_from_mm as _poly_points_from_mm,
-            rect_poly_points,
             rounded_rect_points as _rounded_rect_points,
             trapezoid_points,
             usb_b_points,

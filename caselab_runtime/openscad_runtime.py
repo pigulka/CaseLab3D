@@ -16,7 +16,6 @@ import subprocess
 import sys
 import webbrowser
 from datetime import datetime
-from html import escape as html_escape
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parents[1]

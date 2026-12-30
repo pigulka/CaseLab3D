@@ -13,7 +13,7 @@ cantilever_snap_geometry = _domain_symbol("caselab_geometry.cantilever_snap_plan
 
 from .dimension_options import dimension_layer_enabled
 from .dimension_layout import DimensionLayout, create_text_box, create_dimension_line_with_gap
-from .reference_layers import bool_value, lipo_hatch_reference_state, lipo_reference_state, pcb_reference_state
+from .reference_layers import lipo_hatch_reference_state, lipo_reference_state, pcb_reference_state
 
 def draw_single_projection(app, context, view_name):
     """Pełny pojedynczy rzut jako powiększona kopia rysunku poglądowego."""
@@ -1224,58 +1224,8 @@ def draw_single_projection(app, context, view_name):
             c.create_line(x1, y1, x2, y2, fill=color, width=1, arrow="both")
             lid_dim_text(tx, ty, text, anchor=anchor, color=color)
 
-        def lid_inside_edge_note(cx_mm, cy_mm, w_mm, h_mm, label, color="#334155"):
-            left = cx_mm - w_mm / 2 + lid_outer_w_view / 2
-            right = lid_outer_w_view / 2 - (cx_mm + w_mm / 2)
-            front = cy_mm - h_mm / 2 + lid_outer_l_view / 2
-            back = lid_outer_l_view / 2 - (cy_mm + h_mm / 2)
-            lid_dim_text(
-                lid_sx(cx_mm),
-                lid_sy(cy_mm) - max(h_mm * s_lid / 2, 8) - 10,
-                f"{label}: X={cx_mm:g} Y={cy_mm:g} | L/P={left:g}/{right:g} F/B={front:g}/{back:g} mm",
-                anchor="s",
-                color=color,
-            )
-
-        def draw_lid_inside_dimensions():
-            if not inside_mode:
-                return
-            dim_color = "#0f766e"
-            x_bottom = -lid_outer_l_view / 2 - 7
-            y_right = lid_outer_w_view / 2 + 8
-            lid_dim_line(
-                lid_sx(-lid_outer_w_view / 2), lid_sy(x_bottom),
-                lid_sx(lid_outer_w_view / 2), lid_sy(x_bottom),
-                f"LID W {lid_outer_w_view:g} mm",
-                lid_sx(0), lid_sy(x_bottom) + 11,
-                color=dim_color,
-            )
-            lid_dim_line(
-                lid_sx(y_right), lid_sy(-lid_outer_l_view / 2),
-                lid_sx(y_right), lid_sy(lid_outer_l_view / 2),
-                f"LID L {lid_outer_l_view:g} mm",
-                lid_sx(y_right) + 25, lid_sy(0),
-                color=dim_color,
-            )
-            if show_rim:
-                lid_dim_text(
-                    lid_sx(0),
-                    lid_sy(0) + 16,
-                    f"rant zewn. {rim_outer_w_view:g} x {rim_outer_l_view:g} mm | ścianka rantu {rim_wall_local:g} mm | luz {lid_gap_local:g} mm",
-                    color="#166534",
-                )
-                try:
-                    rim_inner_w = max(rim_outer_w_view - 2 * rim_wall_local, 1)
-                    rim_inner_l = max(rim_outer_l_view - 2 * rim_wall_local, 1)
-                    lid_dim_text(
-                        lid_sx(0),
-                        lid_sy(0) + 30,
-                        f"światło rantu ok. {rim_inner_w:g} x {rim_inner_l:g} mm",
-                        color="#166534",
-                    )
-                except Exception:
-                    _SWALLOWED.debug("pominięty wyjątek", exc_info=True)
-
+        # R9.16: usunięto martwe wcześniejsze wersje lid_inside_edge_note i
+        # draw_lid_inside_dimensions (nadpisywane poniżej przed pierwszym użyciem).
 
         lid_inside_dimension_rows = []
 

@@ -13,7 +13,7 @@ planer A22 nadal pozostaje jedynym źródłem pozycji końcowych i kolizji.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Any, Iterable, Mapping
+from typing import Any, Mapping
 
 from .wizard2_layout import normalize_surface
 

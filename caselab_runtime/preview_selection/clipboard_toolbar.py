@@ -4,7 +4,6 @@ import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 
 import copy
-from caselab_runtime.ui_bridge import tk
 from caselab_runtime.ui_bridge import messagebox as messagebox
 from caselab_runtime.ui_bridge import simpledialog as simpledialog
 from caselab_runtime.ui_bridge import ttk as ttk

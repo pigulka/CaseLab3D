@@ -12,7 +12,6 @@ from caselab_core.io_port import application_io as io_fs
 import hashlib
 import os
 import re
-import shutil
 import subprocess
 import time
 import webbrowser

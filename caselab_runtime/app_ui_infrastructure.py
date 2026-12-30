@@ -7,11 +7,8 @@ zgodność widżetów Tkinter, stanu aplikacji i dotychczasowych callbacków.
 from __future__ import annotations
 import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
-import json
-import os
 import re
 import sys
-import time
 import traceback
 from pathlib import Path
 from caselab_runtime.ui_bridge import tk
@@ -19,7 +16,6 @@ from caselab_runtime.ui_bridge import ttk as ttk
 from caselab_runtime.ui_bridge import messagebox as messagebox
 from caselab_runtime.ui_bridge import filedialog as filedialog
 from caselab_runtime.ui_bridge import simpledialog as simpledialog
-from caselab_runtime.ui_bridge import ui_symbol as _runtime_ui_symbol
 
 # R9.11C: jawne zależności (wcześniej kopiowane w czasie działania
 # z przestrzeni nazw caselab_app.application; patrz caselab_runtime/app_port.py).

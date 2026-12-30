@@ -11,50 +11,17 @@ from caselab_core.io_port import application_io as io_fs
 from caselab_core.version_info import APP_VERSION_LABEL
 from caselab_runtime.geometry_utils import rect_from_center
 from caselab_runtime.format_utils import format_number_compact
-import json
-import hashlib
-import copy
-import math
-import os
 import re
-import sys
 from html import escape as html_escape
-from datetime import datetime, timedelta
-import subprocess
-import shutil
-import struct
-import textwrap
-import webbrowser
-import traceback
+from datetime import datetime
 import time
-import tempfile
-import signal
-import zlib
-import zipfile
-import csv
-import uuid
 from pathlib import Path
 from caselab_runtime.ui_bridge import tk
 from caselab_runtime.ui_bridge import ttk as ttk
 from caselab_runtime.ui_bridge import filedialog as filedialog
 from caselab_runtime.ui_bridge import messagebox as messagebox
 from caselab_runtime.ui_bridge import simpledialog as simpledialog
-from caselab_runtime.ui_bridge import filedialog as filedialog
-from caselab_runtime.print_package import PrintExportCancelled
-from caselab_core.lazy_preset_library import LazyPresetLibrary, CombinedPresetView
-from caselab_core.mesh_diagnostics import MeshDiagnosticsAnalyzer, assess_mesh, cluster_problem_points, problem_region
-from caselab_core.print_validation_certificate import build_validation_certificate
 from caselab_core.compound_preset_tools import vertical_corner_wrap_conflict_report
-from caselab_core.stl_provenance import sha256_file, geometry_sha256, compare_package_stls
-from caselab_core.project_feature_locator import annotate_problems
-from caselab_core.preset_plugin_manager import PresetPluginManager
-from caselab_core import (
-    ProjectCoreFacade, HoleController, PreviewScheduler, ScadService, ScadGenerationContext,
-    ProjectValidationService, AssemblyValidationService, GeometryValidationService,
-    ValidationReport, ValidationIssue, ProjectController, EventBus, SharedCoreAPI,
-    CommandDispatcher, CommandResult, PreviewCache,
-    AsyncExporter, AsyncExportJob, AsyncExportResult,
-)
 from caselab_runtime.ui_bridge import ui_symbol as _runtime_ui_symbol
 
 # R9.11C: jawne zależności (wcześniej kopiowane w czasie działania
@@ -3558,7 +3525,7 @@ class ProjectAuditController:
                 html_path = report_dir / f"{base}_audyt_{stamp}.html"
                 report_text = str(text or "").strip()
                 header = [
-                    f"CaseLab 3D - raport audytu / druku",
+                    "CaseLab 3D - raport audytu / druku",
                     f"Wersja programu: {APP_VERSION_LABEL}",
                     f"Data: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
                     f"Projekt: {getattr(self, 'current_project_path', '') or '(niezapisany)'}",

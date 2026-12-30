@@ -96,7 +96,6 @@ _LID_INTEGRATION_ALIASES = {
     "a50b": "separate_base",
     "a50b — osobna baza zawiasu": "separate_base",
     "a50b - osobna baza zawiasu": "separate_base",
-    "a50b — osobna baza zawiasu": "separate_base",
     "osobna baza": "separate_base",
     "osobna baza zawiasu": "separate_base",
     "klasyczny a50b": "separate_base",

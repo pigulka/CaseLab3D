@@ -10,7 +10,7 @@ from copy import deepcopy
 import tkinter as tk
 from tkinter import ttk
 
-from .dimension_layout import DimensionLayout, create_text_box
+from .dimension_layout import DimensionLayout
 from .dimension_options import dimension_master_enabled, dimension_layer_enabled
 from .transform_projection_helpers import normalize_single_projection_mode
 from caselab_app.ui_state_manager import domain_symbol as _domain_symbol

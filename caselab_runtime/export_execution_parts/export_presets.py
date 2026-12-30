@@ -3,8 +3,8 @@
 import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 from .base import (
-    copy, csv, hashlib, json, math, os, Path, re, shutil, subprocess, sys, threading,
-    time, traceback, webbrowser, datetime, timedelta, Image, ImageTk, export_fs,
+    copy, hashlib, json, os, Path, re, shutil, subprocess, threading,
+    time, webbrowser, datetime, export_fs,
 )
 from caselab_geometry.lightpipe_insert import has_lightpipe_instances, lightpipe_host_counts
 from caselab_core.resource_paths import bundled_resource_path

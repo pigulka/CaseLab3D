@@ -5,23 +5,7 @@ import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 
 from caselab_core.io_port import application_io as io_fs
-import copy
-import hashlib
-import json
-import math
-import os
-import re
-import shutil
-import struct
-import subprocess
-import tempfile
-import threading
-import time
-import traceback
-import webbrowser
-import zlib
 from datetime import datetime
-from pathlib import Path
 
 from caselab_runtime.ui_bridge import tk
 from caselab_runtime.ui_bridge import filedialog as filedialog
@@ -29,12 +13,6 @@ from caselab_runtime.ui_bridge import messagebox as messagebox
 from caselab_runtime.ui_bridge import simpledialog as simpledialog
 from caselab_runtime.ui_bridge import ttk as ttk
 
-from caselab_core.mesh_diagnostics import (
-    MeshDiagnosticsAnalyzer, assess_mesh, cluster_problem_points, problem_region,
-)
-from caselab_core.project_feature_locator import annotate_problems
-from caselab_core.print_validation_certificate import build_validation_certificate
-from caselab_core.stl_provenance import sha256_file, geometry_sha256, compare_package_stls
 
 # R9.11C: jawne zależności (wcześniej kopiowane w czasie działania
 # z przestrzeni nazw caselab_app.application; patrz caselab_runtime/app_port.py).
@@ -194,7 +172,7 @@ class DigitalTwinMixin:
             def save_report():
                 out=self.get_output_dir_safe()/"REPORTS"; io_fs.ensure_directory(out, parents=True, exist_ok=True); stem=self.safe_project_file_stem() or "projekt"
                 path=out/f"{stem}_CYFROWY_PROTOTYP_{datetime.now().strftime('%Y%m%d_%H%M%S')}.txt"
-                lines=[f"CASELAB 3D — CYFROWY PROTOTYP MONTAŻOWY",self.APP_VERSION_LABEL,"="*72,f"Projekt: {self.get_base_filename() or 'projekt'}",f"Elementy: {len(comps)} | Kroki: {len(steps)}",""]
+                lines=["CASELAB 3D — CYFROWY PROTOTYP MONTAŻOWY",self.APP_VERSION_LABEL,"="*72,f"Projekt: {self.get_base_filename() or 'projekt'}",f"Elementy: {len(comps)} | Kroki: {len(steps)}",""]
                 lines += [f"{i}. {s['phase']} — {s['title']}\n   {s['detail']}" for i,s in enumerate(steps,1)]
                 lines += ["","KONTROLA ZŁOŻENIA:"]+[f"[{r.get('status')}] {r.get('area')} — {r.get('title')}: {r.get('detail')}" for r in rows]
                 self._atomic_write_text_file(path,"\n".join(lines)); messagebox.showinfo("Cyfrowy prototyp",f"Zapisano raport:\n{path}",parent=win)

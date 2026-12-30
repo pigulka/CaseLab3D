@@ -1,7 +1,7 @@
 from __future__ import annotations
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any, Iterable
+from typing import Any
 import hashlib, json
 
 _SEVERITY_ORDER={"ok":0,"info":1,"accepted":1,"warning":2,"error":3}

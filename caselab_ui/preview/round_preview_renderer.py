@@ -2,7 +2,6 @@
 import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 
-import math
 
 def draw_round_preview(app, params, safe_post_circle_diameter):
     """FIX169: prosty podgląd 2D okrągłej obudowy."""

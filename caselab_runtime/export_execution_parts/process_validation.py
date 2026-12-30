@@ -4,8 +4,7 @@ import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 import zlib
 from .base import (
-    copy, csv, hashlib, json, math, os, Path, re, shutil, subprocess, sys, threading,
-    time, traceback, webbrowser, datetime, timedelta, Image, ImageTk, export_fs,
+    math, os, Path, subprocess, Image, export_fs,
 )
 from caselab_runtime.print_package import PrintExportCancelled
 

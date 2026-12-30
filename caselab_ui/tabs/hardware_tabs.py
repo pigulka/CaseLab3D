@@ -154,7 +154,7 @@ from caselab_ui.tabs.hardware.surface_themes import (  # noqa: F401
     apply_universal_enclosure_theme,
     case_theme_kit_component_fits,
     edge_armor_apply_style_defaults,
-    enclosure_selector_from_theme,
+    enclosure_selector_from_theme,  # noqa: F811 - metoda (self), nadpisuje symbol domenowy z _common
     fill_selected_wall_with_wallpaper,
     fill_selected_walls_with_riveted_skin,
     get_enclosure_selector_default_motif,

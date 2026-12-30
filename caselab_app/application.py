@@ -47,7 +47,7 @@ import csv
 import uuid
 from pathlib import Path
 import tkinter as tk
-from tkinter import ttk, filedialog, messagebox, simpledialog, filedialog
+from tkinter import ttk, filedialog, messagebox, simpledialog
 
 try:
     from PIL import Image, ImageTk

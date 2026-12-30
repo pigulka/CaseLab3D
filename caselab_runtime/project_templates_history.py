@@ -16,7 +16,6 @@ import os
 from pathlib import Path
 import subprocess
 import sys
-from caselab_runtime.ui_bridge import tk
 from caselab_runtime.ui_bridge import messagebox as messagebox
 from caselab_runtime.ui_bridge import simpledialog as simpledialog
 

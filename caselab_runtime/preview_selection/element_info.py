@@ -3,7 +3,6 @@ from __future__ import annotations
 import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 
-import copy
 from caselab_runtime.ui_bridge import tk
 from caselab_runtime.ui_bridge import messagebox as messagebox
 from caselab_runtime.ui_bridge import simpledialog as simpledialog
@@ -253,7 +252,7 @@ class PreviewElementInfoMixin:
             w = float(h.get("w", 0)); hh = float(h.get("h", 0))
             title = f"Info: otwór / preset {index + 1}"
             lines += [
-                f"Typ obiektu: otwór / preset",
+                "Typ obiektu: otwór / preset",
                 f"Indeks: {index + 1}",
                 f"Nazwa: {name}",
                 f"Ściana: {wall}",

@@ -2,7 +2,6 @@ from __future__ import annotations
 import json
 from collections.abc import MutableMapping, Iterator
 from pathlib import Path
-from typing import Any
 
 class LazyPresetLibrary(MutableMapping):
     """Mapping zgodny ze słownikiem, ale definicje presetów ładuje kategoriami na żądanie."""

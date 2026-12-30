@@ -10,11 +10,9 @@ _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9
 import json
 import os
 import re
-import shutil
 import sys
 from datetime import datetime
 from pathlib import Path
-from caselab_runtime.ui_bridge import tk
 from caselab_runtime.ui_bridge import messagebox as messagebox
 
 # R9.11C: jawne zależności (wcześniej kopiowane w czasie działania

@@ -19,7 +19,6 @@ from pathlib import Path
 from caselab_runtime.ui_bridge import filedialog as filedialog
 from caselab_runtime.ui_bridge import messagebox as messagebox
 
-from caselab_core.project_repository import ProjectRepository
 
 
 class ProjectPersistenceController:

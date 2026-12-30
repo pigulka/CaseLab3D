@@ -7,8 +7,6 @@ zachowują istniejące widżety, zmienne Tkinter i kolejność aktualizacji.
 from __future__ import annotations
 import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
-import math
-from caselab_runtime.ui_bridge import tk
 from caselab_runtime.ui_bridge import messagebox as messagebox
 from caselab_runtime.ui_bridge import ttk as ttk
 
@@ -359,14 +357,14 @@ def _impl_show_internal_divider_cell_info(self):
             f"Liczba przegród Y: {info['div_y']}",
             f"Liczba komórek: {info['cells_x']} x {info['cells_y']} = {info['cell_count']} szt.",
             "",
-            f"Wymiar pojedynczej komórki:",
+            "Wymiar pojedynczej komórki:",
             f"  szerokość X: {info['cell_w']:.2f} mm",
             f"  długość Y:   {info['cell_l']:.2f} mm",
             "",
-            f"Wewnętrzny wymiar obudowy:",
+            "Wewnętrzny wymiar obudowy:",
             f"  {info['inner_w']:.2f} x {info['inner_l']:.2f} mm",
             "",
-            f"Światło organizera po marginesach:",
+            "Światło organizera po marginesach:",
             f"  {info['usable_w']:.2f} x {info['usable_l']:.2f} mm",
             "",
             "Uwaga:",

@@ -3,9 +3,7 @@
 from __future__ import annotations
 import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
-import copy, importlib, math, os, re, time, traceback
-from pathlib import Path
-from caselab_runtime.ui_bridge import tk
+import time
 from caselab_runtime.ui_bridge import filedialog as filedialog
 from caselab_runtime.ui_bridge import messagebox as messagebox
 from caselab_runtime.ui_bridge import simpledialog as simpledialog

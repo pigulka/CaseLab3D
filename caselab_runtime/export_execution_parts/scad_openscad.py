@@ -3,8 +3,7 @@
 import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 from .base import (
-    copy, csv, hashlib, json, math, os, Path, re, shutil, subprocess, sys, threading,
-    time, traceback, webbrowser, datetime, timedelta, Image, ImageTk, export_fs,
+    copy, os, subprocess,
 )
 
 

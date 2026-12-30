@@ -8,9 +8,6 @@ from __future__ import annotations
 import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 
-import math
-import os
-import tkinter as tk
 from typing import Any, Mapping
 
 from .dimension_options import dimension_layer_enabled

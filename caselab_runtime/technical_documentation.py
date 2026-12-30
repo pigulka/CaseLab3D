@@ -10,7 +10,6 @@ from caselab_core.display_mode_contract import fixed_display_clamp_active
 import csv
 import hashlib
 import json
-import os
 import re
 import webbrowser
 from datetime import datetime

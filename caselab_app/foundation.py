@@ -896,7 +896,6 @@ def parse_float(text, field_name):
     To zabezpiecza sytuację z edycji Entry, gdy użytkownik dopisze minus
     za istniejącym zerem i powstanie np. "0-17.0".
     """
-    import math
     txt = str(text).strip().replace(",", ".")
     if not txt:
         raise ValueError(f"Pole '{field_name}' musi być liczbą.")

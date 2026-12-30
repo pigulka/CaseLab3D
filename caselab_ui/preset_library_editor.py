@@ -6,7 +6,6 @@ _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9
 from copy import deepcopy
 import json
 import math
-from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog, messagebox, simpledialog, ttk
 from typing import Any, Mapping

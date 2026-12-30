@@ -5112,154 +5112,154 @@ module test_lid_coupon() {{
 
 def _render_rectangular_export_scad():
     """Renderuje końcowy pipeline wyboru eksportu i assembly."""
-    return f"""// ============================================================================
+    return """// ============================================================================
 // WYBÓR EKSPORTU
 // ============================================================================
 
-if (export_mode == "body") {{
+if (export_mode == "body") {
     if (shell_two_halves) half_lower();
     else body();
-}}
+}
 
-if (export_mode == "half_lower") {{
+if (export_mode == "half_lower") {
     half_lower();
-}}
+}
 
-if (export_mode == "half_upper") {{
+if (export_mode == "half_upper") {
     half_upper();
-}}
+}
 
-if (export_mode == "lid") {{
+if (export_mode == "lid") {
     if (shell_two_halves) half_upper();
     else lid();
-}}
+}
 
 // A50E: WYŁĄCZNIE podgląd Mini3D. Produkcyjny export_mode="lid" pozostaje
 // samą pokrywą. Ten wariant dodaje ruchomą klapkę TFT ustawioną na prawdziwej
 // osi zawiasu i pod zadanym kątem, razem z uproszczonym modelem modułu TFT.
-if (export_mode == "lid_tilting_preview") {{
+if (export_mode == "lid_tilting_preview") {
     if (shell_two_halves) half_upper_preview_complete();
     else lid_preview_complete();
-}}
+}
 
-if (export_mode == "panel_front") {{
+if (export_mode == "panel_front") {
     panel_front();
-}}
+}
 
-if (export_mode == "panel_back") {{
+if (export_mode == "panel_back") {
     panel_back();
-}}
+}
 
-if (export_mode == "display_clamp") {{
+if (export_mode == "display_clamp") {
     lid_display_clamp();
-}}
+}
 
-if (export_mode == "display_bezel") {{
+if (export_mode == "display_bezel") {
     lid_display_bezel();
-}}
-if (export_mode == "display_bezel_fit_test") {{
+}
+if (export_mode == "display_bezel_fit_test") {
     lid_display_bezel_fit_test();
-}}
-if (export_mode == "display_bezel_fit_segment") {{
+}
+if (export_mode == "display_bezel_fit_segment") {
     lid_display_bezel_fit_segment();
-}}
+}
 
-if (export_mode == "tilting_display_panel") {{
+if (export_mode == "tilting_display_panel") {
     tilting_display_panel_print();
-}}
-if (export_mode == "tilting_display_retainer") {{
+}
+if (export_mode == "tilting_display_retainer") {
     tilting_tft_retainer();
-}}
-if (export_mode == "tilting_display_base") {{
+}
+if (export_mode == "tilting_display_base") {
     tilting_display_base();
-}}
-if (export_mode == "tilting_display_set") {{
+}
+if (export_mode == "tilting_display_set") {
     tilting_display_print_set();
-}}
-if (export_mode == "tilting_display_pin") {{
+}
+if (export_mode == "tilting_display_pin") {
     tilting_display_pin();
-}}
-if (export_mode == "tilting_display_preview") {{
+}
+if (export_mode == "tilting_display_preview") {
     tilting_display_preview_assembly();
-}}
-if (export_mode == "tilting_display_section") {{
+}
+if (export_mode == "tilting_display_section") {
     tilting_tft_section_view();
-}}
-if (export_mode == "tilting_display_calibration_test") {{
+}
+if (export_mode == "tilting_display_calibration_test") {
     // A50H12: mały próbny wydruk pasowania TFT/zawiasu/bossa/przewodu/H8.
     tilting_tft_calibration_test();
-}}
-if (export_mode == "tilting_display_exploded") {{
+}
+if (export_mode == "tilting_display_exploded") {
     // A50H12: LID obok rozstrzelonego kompletu TFT — tylko podgląd diagnostyczny.
     translate([-(case_w + tilting_panel_w)/2 - 24, 0, 0])
-        color([0.72,0.74,0.78,0.72]) {{ if (shell_two_halves) half_upper(); else lid(); }}
+        color([0.72,0.74,0.78,0.72]) { if (shell_two_halves) half_upper(); else lid(); }
     translate([(case_w + tilting_panel_w)/2 + 24, 0, 0])
         tilting_tft_exploded_view();
-}}
+}
 
-if (export_mode == "battery_cover") {{
+if (export_mode == "battery_cover") {
     battery_bottom_cover();
-}}
+}
 
-if (export_mode == "lightpipe" || export_mode == "lightpipe_clear") {{
+if (export_mode == "lightpipe" || export_mode == "lightpipe_clear") {
     lightpipe_clear_print_set();
-}}
-if (export_mode == "lightpipe_holder") {{
+}
+if (export_mode == "lightpipe_holder") {
     lightpipe_holder_print_set();
-}}
-if (export_mode == "lightpipe_pair") {{
+}
+if (export_mode == "lightpipe_pair") {
     lightpipe_pair_print_set();
-}}
+}
 
 // W1746B3J: wewnętrzne tryby używane przez exact-cache, aby wkładki
 // podążały za BODY/LID również w układzie rozstrzelonym i obok siebie.
-if (export_mode == "lightpipe_body_part") {{
+if (export_mode == "lightpipe_body_part") {
     lightpipe_body_part();
-}}
-if (export_mode == "lightpipe_lid_part") {{
+}
+if (export_mode == "lightpipe_lid_part") {
     lightpipe_lid_part();
-}}
-if (export_mode == "lightpipe_assembly") {{
+}
+if (export_mode == "lightpipe_assembly") {
     lightpipe_assembly();
-}}
-if (export_mode == "lightpipe_holder_body_part") {{
+}
+if (export_mode == "lightpipe_holder_body_part") {
     lightpipe_holder_body_part();
-}}
-if (export_mode == "lightpipe_holder_lid_part") {{
+}
+if (export_mode == "lightpipe_holder_lid_part") {
     lightpipe_holder_lid_part();
-}}
-if (export_mode == "lightpipe_holder_assembly") {{
+}
+if (export_mode == "lightpipe_holder_assembly") {
     lightpipe_holder_assembly();
-}}
-if (export_mode == "lightpipe_complete_assembly") {{
+}
+if (export_mode == "lightpipe_complete_assembly") {
     lightpipe_complete_assembly();
-}}
+}
 
-if (export_mode == "test_front") {{
+if (export_mode == "test_front") {
     test_front_coupon();
-}}
+}
 
-if (export_mode == "test_back") {{
+if (export_mode == "test_back") {
     test_back_coupon();
-}}
+}
 
-if (export_mode == "test_left") {{
+if (export_mode == "test_left") {
     test_left_coupon();
-}}
+}
 
-if (export_mode == "test_right") {{
+if (export_mode == "test_right") {
     test_right_coupon();
-}}
+}
 
-if (export_mode == "test_bottom") {{
+if (export_mode == "test_bottom") {
     test_bottom_coupon();
-}}
+}
 
-if (export_mode == "test_lid") {{
+if (export_mode == "test_lid") {
     test_lid_coupon();
-}}
+}
 
-if (export_mode == "assembly") {{
+if (export_mode == "assembly") {
     // FIX270V: konfigurowalny widok całości.
     body_alpha = scad_preview_style == "Półprzezroczysty" ? 0.38 : 1.0;
     lid_alpha  = scad_preview_style == "Półprzezroczysty" ? 0.38 : 1.0;
@@ -5267,123 +5267,123 @@ if (export_mode == "assembly") {{
     lid_color  = scad_preview_style == "Jednolity" ? "gainsboro" : "#FFD400";
     helper_x = case_w + max(shell_preview_gap, 12) + 18;
 
-    if (shell_two_halves) {{
-        if (scad_preview_layout == "Obok siebie") {{
+    if (shell_two_halves) {
+        if (scad_preview_layout == "Obok siebie") {
             if (scad_preview_show_body)
                 color(body_color, body_alpha) half_lower();
-            if (scad_preview_show_lid) {{
+            if (scad_preview_show_lid) {
                 if (scad_preview_lid_orientation == "Wnętrzem do góry")
                     translate([case_w + shell_preview_gap, 0, shell_upper_h])
                         rotate([180, 0, 0]) color(lid_color, lid_alpha) half_upper_preview_complete();
                 else
                     translate([case_w + shell_preview_gap, 0, 0])
                         color(lid_color, lid_alpha) half_upper_preview_complete();
-            }}
-        }} else if (scad_preview_layout == "Złożone — bez szczeliny") {{
+            }
+        } else if (scad_preview_layout == "Złożone — bez szczeliny") {
             if (scad_preview_show_body)
                 color(body_color, body_alpha) half_lower();
             if (scad_preview_show_lid)
                 translate([0, 0, shell_split_z])
                     color(lid_color, lid_alpha) half_upper_preview_complete();
-        }} else {{
+        } else {
             // Pionowo — jedna nad drugą.
             if (scad_preview_show_body)
                 color(body_color, body_alpha) half_lower();
-            if (scad_preview_show_lid) {{
+            if (scad_preview_show_lid) {
                 if (scad_preview_lid_orientation == "Wnętrzem do góry")
                     translate([0, 0, shell_split_z + shell_preview_gap + shell_upper_h])
                         rotate([180, 0, 0]) color(lid_color, lid_alpha) half_upper_preview_complete();
                 else
                     translate([0, 0, shell_split_z + shell_preview_gap])
                         color(lid_color, lid_alpha) half_upper_preview_complete();
-            }}
-        }}
-    }} else {{
+            }
+        }
+    } else {
         // FIX278W26: klasyczna obudowa BODY + osobny LID respektuje teraz
         // dokładnie te same ustawienia układu, orientacji i szczeliny co
         // konstrukcja z dwóch poziomych połówek.
-        if (scad_preview_layout == "Obok siebie") {{
+        if (scad_preview_layout == "Obok siebie") {
             if (scad_preview_show_body)
                 color(body_color, body_alpha) body();
-            if (scad_preview_show_lid) {{
+            if (scad_preview_show_lid) {
                 if (scad_preview_lid_orientation == "Wnętrzem do góry")
                     translate([case_w + shell_preview_gap, 0, lid_th])
                         rotate([180, 0, 0]) color(lid_color, lid_alpha) lid_preview_complete();
                 else
                     translate([case_w + shell_preview_gap, 0, 0])
                         color(lid_color, lid_alpha) lid_preview_complete();
-            }}
-        }} else if (scad_preview_layout == "Złożone — bez szczeliny") {{
+            }
+        } else if (scad_preview_layout == "Złożone — bez szczeliny") {
             if (scad_preview_show_body)
                 color(body_color, body_alpha) body();
             if (scad_preview_show_lid)
                 translate([0, 0, case_h])
                     color(lid_color, lid_alpha) lid_preview_complete();
-        }} else {{
+        } else {
             // Pionowo — LID nad BODY; shell_preview_gap jest rzeczywistą
             // szczeliną pomiędzy górą BODY i dolną płaszczyzną LID.
             if (scad_preview_show_body)
                 color(body_color, body_alpha) body();
-            if (scad_preview_show_lid) {{
+            if (scad_preview_show_lid) {
                 if (scad_preview_lid_orientation == "Wnętrzem do góry")
                     translate([0, 0, case_h + shell_preview_gap + lid_th])
                         rotate([180, 0, 0]) color(lid_color, lid_alpha) lid_preview_complete();
                 else
                     translate([0, 0, case_h + shell_preview_gap])
                         color(lid_color, lid_alpha) lid_preview_complete();
-            }}
-        }}
-    }}
+            }
+        }
+    }
 
     // W1746B3P: CLEAR i BLACK holder podążają razem za częścią, w której są zamontowane.
     // BODY/dolna połówka pozostaje w układzie bazowym, a wkładki LID/górnej
     // połówki dostają dokładnie ten sam transform co sama pokrywa.
-    if (scad_preview_show_lightpipe) {{
+    if (scad_preview_show_lightpipe) {
         lightpipe_alpha = scad_preview_style == "Półprzezroczysty" ? 0.58 : 0.82;
         if (scad_preview_show_body)
             lightpipe_body_preview(lightpipe_alpha);
-        if (scad_preview_show_lid) {{
-            if (shell_two_halves) {{
-                if (scad_preview_layout == "Obok siebie") {{
+        if (scad_preview_show_lid) {
+            if (shell_two_halves) {
+                if (scad_preview_layout == "Obok siebie") {
                     if (scad_preview_lid_orientation == "Wnętrzem do góry")
                         translate([case_w + shell_preview_gap, 0, shell_upper_h]) rotate([180,0,0])
                             lightpipe_lid_preview(lightpipe_alpha);
                     else
                         translate([case_w + shell_preview_gap, 0, 0])
                             lightpipe_lid_preview(lightpipe_alpha);
-                }} else if (scad_preview_layout == "Złożone — bez szczeliny") {{
+                } else if (scad_preview_layout == "Złożone — bez szczeliny") {
                     translate([0,0,shell_split_z])
                         lightpipe_lid_preview(lightpipe_alpha);
-                }} else {{
+                } else {
                     if (scad_preview_lid_orientation == "Wnętrzem do góry")
                         translate([0,0,shell_split_z + shell_preview_gap + shell_upper_h]) rotate([180,0,0])
                             lightpipe_lid_preview(lightpipe_alpha);
                     else
                         translate([0,0,shell_split_z + shell_preview_gap])
                             lightpipe_lid_preview(lightpipe_alpha);
-                }}
-            }} else {{
-                if (scad_preview_layout == "Obok siebie") {{
+                }
+            } else {
+                if (scad_preview_layout == "Obok siebie") {
                     if (scad_preview_lid_orientation == "Wnętrzem do góry")
                         translate([case_w + shell_preview_gap, 0, lid_th]) rotate([180,0,0])
                             lightpipe_lid_preview(lightpipe_alpha);
                     else
                         translate([case_w + shell_preview_gap, 0, 0])
                             lightpipe_lid_preview(lightpipe_alpha);
-                }} else if (scad_preview_layout == "Złożone — bez szczeliny") {{
+                } else if (scad_preview_layout == "Złożone — bez szczeliny") {
                     translate([0,0,case_h])
                         lightpipe_lid_preview(lightpipe_alpha);
-                }} else {{
+                } else {
                     if (scad_preview_lid_orientation == "Wnętrzem do góry")
                         translate([0,0,case_h + shell_preview_gap + lid_th]) rotate([180,0,0])
                             lightpipe_lid_preview(lightpipe_alpha);
                     else
                         translate([0,0,case_h + shell_preview_gap])
                             lightpipe_lid_preview(lightpipe_alpha);
-                }}
-            }}
-        }}
-    }}
+                }
+            }
+        }
+    }
 
     if (scad_preview_show_pcb)
         pcb_board_preview();
@@ -5393,23 +5393,23 @@ if (export_mode == "assembly") {{
     panel_front_y = -case_l / 2 + panel_th / 2;
     panel_back_y  =  case_l / 2 - panel_th / 2;
 
-    if (scad_preview_show_panels && (scad_preview_panels_mode == "Osadzone w obudowie" || scad_preview_panels_mode == "Osadzone i osobno")) {{
+    if (scad_preview_show_panels && (scad_preview_panels_mode == "Osadzone w obudowie" || scad_preview_panels_mode == "Osadzone i osobno")) {
         if (front_panel_enabled && !front_panel_integrated)
             color("gold", panel_preview_alpha)
                 translate([front_panel_x, panel_front_y, front_panel_z]) panel_front();
         if (back_panel_enabled && !back_panel_integrated)
             color("palegreen", panel_preview_alpha)
                 translate([back_panel_x, panel_back_y, back_panel_z]) panel_back();
-    }}
+    }
 
-    if (scad_preview_show_panels && (scad_preview_panels_mode == "Pokazane osobno" || scad_preview_panels_mode == "Osadzone i osobno")) {{
+    if (scad_preview_show_panels && (scad_preview_panels_mode == "Pokazane osobno" || scad_preview_panels_mode == "Osadzone i osobno")) {
         if (front_panel_enabled && !front_panel_integrated)
             color("gold", panel_preview_alpha)
                 translate([helper_x, -max(front_panel_h, back_panel_h), 0]) panel_front();
         if (back_panel_enabled && !back_panel_integrated)
             color("palegreen", panel_preview_alpha)
                 translate([helper_x,  max(front_panel_h, back_panel_h), 0]) panel_back();
-    }}
+    }
 
     if (scad_preview_show_display_clamp && lid_display_enabled && !tilting_tft_lid_enabled && lid_display_clamp_enabled)
         translate([helper_x, -case_l / 2 - lid_display_clamp_h - 14, 0])
@@ -5419,7 +5419,7 @@ if (export_mode == "assembly") {{
         translate([helper_x, case_l / 2 + lid_display_bezel_outer_h + 14, 0])
             color("orange") lid_display_bezel();
 
-    if (scad_preview_show_battery_cover && battery_lipo_enabled && battery_lipo_hatch_enabled) {{
+    if (scad_preview_show_battery_cover && battery_lipo_enabled && battery_lipo_hatch_enabled) {
         hatch_cut_l = max(battery_lipo_l + 2 * battery_lipo_hatch_margin, 4);
         hatch_screw_d = max(battery_lipo_hatch_screw_d, 1.0);
         hatch_head_d = battery_lipo_hatch_screw_enabled ? max(hatch_screw_d * 2.0, 4.2) : 0;
@@ -5427,8 +5427,8 @@ if (export_mode == "assembly") {{
         hatch_cover_l = hatch_cut_l + 2 * hatch_end_extension;
         translate([0, -case_l / 2 - hatch_cover_l / 2 - 24, 0])
             battery_bottom_cover();
-    }}
-}}"""
+    }
+}"""
 
 def generate_rectangular_scad(params, export_mode="assembly", *, context=None):
     context = _require_context(context)

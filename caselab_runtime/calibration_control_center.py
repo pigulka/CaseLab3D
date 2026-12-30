@@ -9,24 +9,14 @@ import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 
 from caselab_core.io_port import application_io as io_fs
-import copy
-import csv
-import hashlib
 import html
-import json
 import math
 import os
 from pathlib import Path
 import re
-import shutil
 import sys
-import subprocess
-import tempfile
-import threading
-import time
-import traceback
 import webbrowser
-from datetime import datetime, timedelta
+from datetime import datetime
 from caselab_runtime.ui_bridge import tk
 from caselab_runtime.ui_bridge import filedialog as filedialog
 from caselab_runtime.ui_bridge import messagebox as messagebox

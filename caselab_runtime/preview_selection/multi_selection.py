@@ -10,7 +10,7 @@ from caselab_runtime.ui_bridge import simpledialog as simpledialog
 from caselab_runtime.ui_bridge import ttk as ttk
 
 from caselab_core.preset_wall_copy import (
-    COPY_WALLS, COPY_WALL_LABELS, apply_local_ab, fit_local_group_to_wall,
+    COPY_WALL_LABELS, apply_local_ab, fit_local_group_to_wall,
     item_to_local_ab, normalize_copy_wall, restore_full_single_wall_geometry,
     wall_copy_collision_report,
 )

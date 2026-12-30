@@ -9,7 +9,6 @@ import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 
 import math
-import os
 from typing import Any, Mapping
 
 

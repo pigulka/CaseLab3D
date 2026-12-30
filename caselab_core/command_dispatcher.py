@@ -20,7 +20,6 @@ from .command_manifest import (
     canonical_project_snapshot,
     command_names,
     fingerprint_canonical_project_snapshot,
-    project_fingerprint,
     validate_command_payload,
 )
 from .preset_service import PresetService

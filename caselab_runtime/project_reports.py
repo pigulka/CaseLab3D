@@ -9,28 +9,7 @@ import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 from caselab_core.io_port import application_io as io_fs
 from caselab_runtime.geometry_utils import rect_from_center
-import json
-import hashlib
-import copy
-import math
-import os
-import re
 import sys
-from html import escape as html_escape
-from datetime import datetime, timedelta
-import subprocess
-import shutil
-import struct
-import textwrap
-import webbrowser
-import traceback
-import time
-import tempfile
-import signal
-import zlib
-import zipfile
-import csv
-import uuid
 from pathlib import Path
 from caselab_runtime.ui_bridge import tk
 from caselab_runtime.ui_bridge import ttk as ttk

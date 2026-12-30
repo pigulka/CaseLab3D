@@ -3,7 +3,7 @@
   "release": "R9.10",
   "purpose": "Zamrożony kod produkcyjny po etapach naprawczych R9.10A-C.",
   "production_file_count": 338,
-  "production_tree_sha256": "b00c657418cf3f95f1692190b1fb9ee2da992f714beae5b75d12c86f24a4f088",
+  "production_tree_sha256": "27bffcd83b78eb219b73b06a95b9f051fc447ec6deea39193c238102dfb68d2f",
   "production_files": {
     "BUILD_CASELAB3D_EXE.bat": {
       "size": 5001,
@@ -58,16 +58,16 @@
       "sha256": "7d69533228fa1943d54cf91f05ac6910b11c109077e542eadc5d85847749a41b"
     },
     "caselab_app/application.py": {
-      "size": 10466,
-      "sha256": "3d3da8da6e5a3a4276b803c06b6b862c04705514b368c845864db344e0b6f6d8"
+      "size": 10454,
+      "sha256": "054a20833f140f0c25c376e8ec7b12bbab0adece7ffd92ebe18f98aa9b9fd76c"
     },
     "caselab_app/controller_delegates.py": {
       "size": 190805,
       "sha256": "5249a10816fadc59a29ade4408b9f1d239c676883fd036befa0b90ccaafa64d2"
     },
     "caselab_app/foundation.py": {
-      "size": 47655,
-      "sha256": "9e62b25285a138d6506c505f238babf1dcae65d7119b4ed320eacd94b129873c"
+      "size": 47639,
+      "sha256": "5b25bdacc0f19e4e875a28596c7b9b33b594c96728fb330651927a8ba9c98bc8"
     },
     "caselab_app/frozen_bootstrap.py": {
       "size": 755,
@@ -110,16 +110,16 @@
       "sha256": "9b5a0daa3a9b490724b9c4bf8f21c2c6c36e2e70354597dd31ada6a961c77e22"
     },
     "caselab_core/artifact_pipeline.py": {
-      "size": 14436,
-      "sha256": "9c741ebdb0bd5cd62ec1b79aa48188e43fc984a52cf806761a21d478b891b93a"
+      "size": 14424,
+      "sha256": "6a25447abbef18331978915a40be640e5ff1d496ec2598168291a3881940e54b"
     },
     "caselab_core/async_exporter.py": {
-      "size": 15261,
-      "sha256": "7827bc96a922650d0d20ab2975c6c2e693796c273073e4b0ee6e0fc8c8ce6968"
+      "size": 15251,
+      "sha256": "b17c88233e456123400e2f0919826a09452678a6de3ef00437ad96884e3e5f46"
     },
     "caselab_core/command_dispatcher.py": {
-      "size": 31895,
-      "sha256": "9f4d63f217c946f65814c0cd058f83ec13d091546eb7067af4485664209d2471"
+      "size": 31870,
+      "sha256": "ba7361ed478014edfee5eb7efe7b63520d15d9a548d3fd5bafc3876276679c7c"
     },
     "caselab_core/command_layer.py": {
       "size": 7099,
@@ -194,8 +194,8 @@
       "sha256": "1846304da67b8eb2a3313e8adf5bd5e664bb849a850c5f067b275ff1fdf9d810"
     },
     "caselab_core/lazy_preset_library.py": {
-      "size": 4574,
-      "sha256": "bec0ca0808910ddfa003d812c00b0d662fc680fb724c16bf4bc3bc132716ad99"
+      "size": 4551,
+      "sha256": "2af27455cf81e730e03f899450b0f6ba371bdad09a1e97a2fa6c326b49e7ab8e"
     },
     "caselab_core/mesh_diagnostics.py": {
       "size": 41645,
@@ -306,16 +306,16 @@
       "sha256": "54f8f2698ec0198c02ce92151c2a1488be95fb7b93cc6f2ffd74a3f851bf8e61"
     },
     "caselab_core/scad_builder.py": {
-      "size": 5313,
-      "sha256": "caf64a2b069a4a0e6fc6f1d57a49426c11495c98b81dded1ba0f9dc34046cef5"
+      "size": 5306,
+      "sha256": "a443bced3c37b672f8a3294f5acfcc2929a44c1641a1ccdc7a6c08701fffa180"
     },
     "caselab_core/scad_engine_port.py": {
       "size": 9271,
       "sha256": "1bc1dba635405c64b30941fdae30b38d3c3678240262b121fa06afff1d38ee5d"
     },
     "caselab_core/scad_regression.py": {
-      "size": 2183,
-      "sha256": "90ba2497e29b1a6c4281e63dce115a9cda23825c3460b91f3262bca50c3ea823"
+      "size": 2174,
+      "sha256": "3736c702694cb2d152f14960806dc03f3954d69bb747947b9b44414431cd89cf"
     },
     "caselab_core/scad_service.py": {
       "size": 9012,
@@ -342,8 +342,8 @@
       "sha256": "f4458dce6b451044dc411f54c4906c9f4acd414fcd457cfcfae8c00bfaafc70b"
     },
     "caselab_core/tilting_display_assembly.py": {
-      "size": 118125,
-      "sha256": "f7ba47dcb4d57bb86fea9059ff8aa3e73e5f5bed2332918cafae19651e40f188"
+      "size": 118072,
+      "sha256": "3bb9d891fffc1ad2ffb65bf17713b733a880f35731ef8ea72d096083d3a6da28"
     },
     "caselab_core/transaction_layer.py": {
       "size": 9451,
@@ -358,8 +358,8 @@
       "sha256": "89562a8ca71fc11b9f9bee6df4d7110ae55326ee31d33d36c0d2e2bfc1b290e1"
     },
     "caselab_core/validation_models.py": {
-      "size": 3479,
-      "sha256": "a88e4c4ce8ff46ecfb395dbbb6b421c68c1ffee3ee173b515b7b1d17f6b83671"
+      "size": 3469,
+      "sha256": "c6f927d8159570b3ee35f4f114d296101bc7cc0f3b4f1eec1926e51e2c6184e8"
     },
     "caselab_core/validation_services.py": {
       "size": 4699,
@@ -410,8 +410,8 @@
       "sha256": "7ab2a9a9038b1349a2226b17b86911e0a99417882d2fe48ad59a3ab5a8f2215b"
     },
     "caselab_geometry/scad_generation.py": {
-      "size": 290545,
-      "sha256": "a794364c665dd83201883b517a0bd6f1a55823d2310d0dfad99f18262332fc01"
+      "size": 290416,
+      "sha256": "1a89c05e7eac472edba4c151a6b9daa41fd1e785daeec8cb75d58ea25f39413b"
     },
     "caselab_geometry/scad_holes.py": {
       "size": 78177,
@@ -426,32 +426,32 @@
       "sha256": "b04b0e759658857473acd4fbf6e3ca1710cc00303330cac3e09548d8fce2859b"
     },
     "caselab_runtime/app_bootstrap_workspace.py": {
-      "size": 60912,
-      "sha256": "69a667a814a899de05704bc537395fbc2716bd7ef55d3e7b344afb2d56ea0cd9"
+      "size": 60876,
+      "sha256": "1e142a1017d15cb79199405a9c9301d243492d3265171d9827bedcf3f66749d4"
     },
     "caselab_runtime/app_config_workspace.py": {
-      "size": 53476,
-      "sha256": "31d3773784e08bec30b98dc493e0fd8cd7f0a8a510f1671a7719525f822d8f86"
+      "size": 53421,
+      "sha256": "a357c941f06879bb417391c2c9fe40dc23f49b8ab206f019538bd4ae2f058254"
     },
     "caselab_runtime/app_port.py": {
       "size": 6204,
       "sha256": "4f7d149c18554d3d0cc61c5457c345454a050579fd30e1e49348f8b4125bc51d"
     },
     "caselab_runtime/app_status_search.py": {
-      "size": 43627,
-      "sha256": "9723779e2fbcd3e2f22a6a4209d1d36096af63315332490bde91e43503d480cc"
+      "size": 43608,
+      "sha256": "efcbbc8df467433aa2842c72d6ecc54bd39c896bde600dcd4a3acb0e720be641"
     },
     "caselab_runtime/app_ui_infrastructure.py": {
-      "size": 39236,
-      "sha256": "86b64f4ea7a040bec6ec264e4f328cc7ddecde83599ab2db2090fc9bfd7f9e58"
+      "size": 39132,
+      "sha256": "f7a3899d4590f750b0c50f9896b44b46980c96ab900f9d9f666d7d2593c86b67"
     },
     "caselab_runtime/app_workflow_actions.py": {
       "size": 14704,
       "sha256": "2f989b5bf8b485af009b8e8c32d6c74935cad849258246a9b8571048cf0cbc83"
     },
     "caselab_runtime/calibration_control_center.py": {
-      "size": 98750,
-      "sha256": "9738549d723d07b3ad7a1d27097f5db0147e78708bd0d5c43bcab79ab8608281"
+      "size": 98595,
+      "sha256": "22ca3dbe1fcd7823ab7c2465019dc775561f0d1c9a921b5476c742fc8551bfa8"
     },
     "caselab_runtime/case_design_assistant.py": {
       "size": 25334,
@@ -466,8 +466,8 @@
       "sha256": "03e4d14324c22c837289b7231c7513c977504724c0e3e5dd8ffceffaf80f1398"
     },
     "caselab_runtime/display_mount_divider.py": {
-      "size": 18566,
-      "sha256": "1b9988c27f1608c25025acd330da444349b3b680d1527f3baa53ab4346d576bc"
+      "size": 18510,
+      "sha256": "9564e717c42ed30163e93db45c58f72b70235902aadc7e827bae59a694609aea"
     },
     "caselab_runtime/export_context.py": {
       "size": 5618,
@@ -486,24 +486,24 @@
       "sha256": "92a3985a5222fce04cbc8e346347017bd8352abf2aab4e59856ee76b8ac34057"
     },
     "caselab_runtime/export_execution_parts/export_presets.py": {
-      "size": 99884,
-      "sha256": "231def1ad33a3c1203824e6dfeaee0e4ddefd31f5ea4087f9a5e6287fd3d47cd"
+      "size": 99830,
+      "sha256": "2daa1b0437a2e593f79b108692727eb33a0906ec5c4bbd05a333151b765081ee"
     },
     "caselab_runtime/export_execution_parts/png_generation.py": {
-      "size": 15171,
-      "sha256": "3f20cd9597921418773c8b871a547468aa4fe129bedfe91f0c534912a1d79866"
+      "size": 15031,
+      "sha256": "feeacf81458e89703521e2d54c5623cc6fcbe8cb69297adf26bc8d4816fbcc4e"
     },
     "caselab_runtime/export_execution_parts/process_validation.py": {
-      "size": 22869,
-      "sha256": "82c6256beb6e4bad40df2f76d1922fcceb09228ca63fb52e9457b61442b0b175"
+      "size": 22752,
+      "sha256": "aa090daddb8a25a0c17ac167be50cf7c9723f3b78303a9253c3c9fd2722940b1"
     },
     "caselab_runtime/export_execution_parts/scad_openscad.py": {
-      "size": 17052,
-      "sha256": "538ee740253132eb69c7e8eb5712af898bb97f86f6acd985f96ca7cdc8e2a0c0"
+      "size": 16911,
+      "sha256": "90e250baabe57855da8dc22baacc7ced7c692ba2dbdc29a08f4176959ca92e10"
     },
     "caselab_runtime/export_execution_parts/stl_selection.py": {
-      "size": 76486,
-      "sha256": "2ff702aefa08b892d76f26a4662a41902409b56884fe0ab324c57a00236f04a9"
+      "size": 76364,
+      "sha256": "4ada60e88bada0c88c6d9f382471aba61edbcdb0605ce1515faad880ed000afc"
     },
     "caselab_runtime/export_workspace_readiness.py": {
       "size": 29377,
@@ -518,20 +518,20 @@
       "sha256": "880418cf350aecbd8d9778e21167ad50e92271e97892a352c8ab21820cf6561b"
     },
     "caselab_runtime/openscad_runtime.py": {
-      "size": 82286,
-      "sha256": "3d9c70ebdbc9ca5359e5e5c8f6ea8ea215c9ffdf49e31d22c1341a25c91828ff"
+      "size": 82247,
+      "sha256": "8de6488ae8957602b95933b30df59f098e21df3f2ae37b5a41a13de6deaeb78c"
     },
     "caselab_runtime/panel_design.py": {
-      "size": 62944,
-      "sha256": "14dced6e8f36ab18f3932840678ee2bb6fec55fe7c892aa0537bb056a6008d71"
+      "size": 62814,
+      "sha256": "5110cb7a4fa823b6dc02597b27a6f3210a747564e4cdc21bb439792f6d153205"
     },
     "caselab_runtime/parameter_edit_history.py": {
       "size": 57270,
       "sha256": "6f8d081c2fb329389927d141cd736f437093257957ec127e5b5d82e843840d3d"
     },
     "caselab_runtime/png_gallery.py": {
-      "size": 39519,
-      "sha256": "9234a94972280c58aa1714ddcca67f7b53078e5716d1eaf520b07dc9b706f253"
+      "size": 39477,
+      "sha256": "e71c3e7ce2945239a3c7ed6ffaa84dade5449c4c020b904c633ffbe3debdf8c9"
     },
     "caselab_runtime/preview_interaction_core.py": {
       "size": 1906,
@@ -542,28 +542,28 @@
       "sha256": "a656ec496136ee1bf959054dd8d0ff945a8c823f9e4a5296a4707f1a19ed4e55"
     },
     "caselab_runtime/preview_interaction_parts/drag_snap.py": {
-      "size": 26943,
-      "sha256": "599f0127de35de76448b9a65edb388166c4d0b8687c930f0c722d18991a830e3"
+      "size": 26835,
+      "sha256": "ec267f025d59ad12dad62564d6f6b59e3b775f327466e86a18dfa2b28f6fdfdd"
     },
     "caselab_runtime/preview_interaction_parts/hitbox_hover.py": {
-      "size": 11029,
-      "sha256": "a560d5033c43f64a12a334d04fc1f9aacca69a5af75248b7ff5ea56a2feb19c0"
+      "size": 10909,
+      "sha256": "7406fdde4980943c5337283b0c0b92b39ef870d358bf0f268e0f08ede3078d66"
     },
     "caselab_runtime/preview_interaction_parts/multi_selection_commands.py": {
-      "size": 20808,
-      "sha256": "44a169eca4b8e45e0629514e3faf8eca8ac07730379311e0d79558c9b01dabb7"
+      "size": 20729,
+      "sha256": "aa13b61ace37984c3d3a79230b64a459017decc89e432747cc7de84c956b4efa"
     },
     "caselab_runtime/preview_interaction_parts/navigation_fields.py": {
-      "size": 7683,
-      "sha256": "2c4bc07034331696f60ad2783bf6e840239f59ef6113660bde0c2f7faf51fe84"
+      "size": 7563,
+      "sha256": "8efb645b42b3ef969a889f3951a8c12c79166e76a8c682386598e2c4cbf9f236"
     },
     "caselab_runtime/preview_interaction_parts/selection_actions.py": {
-      "size": 13616,
-      "sha256": "5d85f878955639bc550e6b6c5084b378273a120dd8c5b94a24e8f05b74055a83"
+      "size": 13496,
+      "sha256": "5ea737a4d19d0f15aa4f75b3e58c3bcda85720e41139cd763d62573d38baeebe"
     },
     "caselab_runtime/preview_interaction_parts/selection_model.py": {
-      "size": 38596,
-      "sha256": "3106a3fd486b7398caf51c1145785998fb231a44fd79bea6f72a3e2863d699bd"
+      "size": 38476,
+      "sha256": "b1307c8d72b0433a301cb242a9fb568af11e4d30259365a111be1962b0b8e200"
     },
     "caselab_runtime/preview_navigation_camera.py": {
       "size": 46624,
@@ -574,24 +574,24 @@
       "sha256": "bbaafd59cae6c078b674b8d61968e92fd742146b303a093f10d9135356069f4f"
     },
     "caselab_runtime/preview_selection/alignment_tools.py": {
-      "size": 9094,
-      "sha256": "f5fff11e6f2e7db15cbfd7e993c87a28e4074d5d9d9dd53f2c168aa7b9e524bf"
+      "size": 9041,
+      "sha256": "bb8e4f6d99b8a3109d3d1e87aa59695c3c63215dacf16524a45c14166f8b40b7"
     },
     "caselab_runtime/preview_selection/clipboard_toolbar.py": {
-      "size": 24471,
-      "sha256": "cf14dfa4e6d36618f174729e0b1d8eca24e58e6d97facab6fdef88af33d3d254"
+      "size": 24430,
+      "sha256": "d43dfc0248d73116c4433aac3d7bc3894ccc8237936a741b73c5d29f0bbf8e5e"
     },
     "caselab_runtime/preview_selection/element_info.py": {
-      "size": 29254,
-      "sha256": "cfbca283af989c466e42653078ff1714aa22df30028c6f0cfe60673bdbff2947"
+      "size": 29241,
+      "sha256": "26942b14b57dafb14de697f652ee47d48c99a30fcf75bae18844dc2936b1da1a"
     },
     "caselab_runtime/preview_selection/multi_selection.py": {
-      "size": 42319,
-      "sha256": "2676391dba2eb5f89bacfc4dc4407688a29c54e8f95e879f032d519542e2a7d4"
+      "size": 42307,
+      "sha256": "467e2970cae552d1fa9431a87a4d3de25a7804c22691415a00e88f29f5ce470c"
     },
     "caselab_runtime/preview_selection/visibility_context.py": {
-      "size": 57564,
-      "sha256": "f968235a62b32e280acea6788c4bd0f9117039dd1bda37f78d521ed5daf15e0e"
+      "size": 57552,
+      "sha256": "c28ba11a9a8f51b7c36e1877fe6384780218cfc205f19c15dea349fcf623b0fc"
     },
     "caselab_runtime/preview_selection_edit.py": {
       "size": 1046,
@@ -606,52 +606,52 @@
       "sha256": "713010fbf224a5db57bf88ddd651e401358c29389c56301c8f3c23b2cd9811ac"
     },
     "caselab_runtime/print_package.py": {
-      "size": 73580,
-      "sha256": "dee806664fad05ddfcebb7349603fc97e453eef1ca2af7b4b3edd6516ecbffe1"
+      "size": 73566,
+      "sha256": "5aa2fdb03cb6550e7cdf3b745ccffaa88425e7949bf6a925771e5aea326bdf6a"
     },
     "caselab_runtime/print_planning.py": {
       "size": 51230,
       "sha256": "1a65b091dfe43ecaf20898171a894215ee83c4e5eb6b7752644d28e08be289e6"
     },
     "caselab_runtime/project_audit.py": {
-      "size": 229214,
-      "sha256": "b1de7041948d2f6a4cefe777f8584067c416434b5eafd1a6a2294df8c3952d3b"
+      "size": 227922,
+      "sha256": "21425f65e4591545a53a0537ffc03ece55111913549a665da522a8398886d59a"
     },
     "caselab_runtime/project_center_constraints.py": {
       "size": 59281,
       "sha256": "7540e17bdbe83e86e65a4b5cbb6f87eb3812325ebc2e578be0fe856e9190a4b7"
     },
     "caselab_runtime/project_configurations.py": {
-      "size": 61936,
-      "sha256": "2e616f9739eb38bae469b65e5393f97d677af6a0ef9443a72587f9ef465f039e"
+      "size": 61926,
+      "sha256": "f9d1b5e5482b677515351ac5573b2164b2255f7b2003120e141b10679aabfd46"
     },
     "caselab_runtime/project_parameters.py": {
-      "size": 140549,
-      "sha256": "a561a0ff177d556e84bcd80a4b5ef846fff5d4369972781511a065e1dc28a1de"
+      "size": 140477,
+      "sha256": "03d1f634575c3ba00f7ca231028df022614990409b52448e9b3e94041f85e160"
     },
     "caselab_runtime/project_persistence.py": {
-      "size": 36200,
-      "sha256": "02044b6aca816e7bc41dc053b69813288292dfc0fc707ffebfff773d47a0b1ac"
+      "size": 36138,
+      "sha256": "fe44cf3d92e5f463108cb1ee4663fe7ec3b41a2819580d9d28126393cc5c3c9f"
     },
     "caselab_runtime/project_preflight.py": {
-      "size": 41876,
-      "sha256": "0a68f00782a0af8fd4503723f412581abe3815524b232150e750b229a30bd7c5"
+      "size": 41821,
+      "sha256": "57eeada1370153c48bcc4a530d29077206787ba2ac40de07414dd522be48cbb3"
     },
     "caselab_runtime/project_recovery.py": {
       "size": 50203,
       "sha256": "2591a1136540e4005ec52530b8fc315cc66fde3731ebde95cdf2f974d6afdc96"
     },
     "caselab_runtime/project_releases.py": {
-      "size": 33415,
-      "sha256": "b22dd6bca7dba05ba7c336c72c36828d3025d0f40d0a290fcb8864fbe3526199"
+      "size": 33391,
+      "sha256": "2c35789c475df5e383e97c97cf7a38905925a9ce3d0b0e887fc7c36aee98d4df"
     },
     "caselab_runtime/project_reports.py": {
-      "size": 65357,
-      "sha256": "6a59dedb2dc34916fe46ed533825515264109ab64034dae9a076525bbf86d209"
+      "size": 65017,
+      "sha256": "eb89bdfde8b050b2c969c3711509323ca259189bd574fbcf98c0310a6cc77ffe"
     },
     "caselab_runtime/project_templates_history.py": {
-      "size": 53711,
-      "sha256": "b39662013e40f2c7e572be9fcba13d48d8a25482b5d46b8377ff5ebe8cdf4744"
+      "size": 53670,
+      "sha256": "2b703af8d8545915b8da8fc3bf1016fb97b643a96899e5f4513513a58aeae310"
     },
     "caselab_runtime/runtime_paths.py": {
       "size": 1092,
@@ -662,44 +662,44 @@
       "sha256": "ddb58a5396ea81b684e5f44bf5f9f38c8301bb7a9e574e105149cbaba07e4afe"
     },
     "caselab_runtime/shell_dimensions_sync.py": {
-      "size": 11675,
-      "sha256": "12daca3af80915135950250291b5fdda8e6d0b92a7c2940a95cba7486a404cd6"
+      "size": 11537,
+      "sha256": "26009db32b504872a0051f2b6313ac639db09f912803c4334a1b8f7084e48553"
     },
     "caselab_runtime/smart_tooltips.py": {
-      "size": 98967,
-      "sha256": "2b23ede48707c85cb0e2d8b21248e434d5128a46ccff0360296e7e8f1ecd10dd"
+      "size": 98966,
+      "sha256": "4cc33c3f4c9786d69791915ee187105a43b4f0ad85b6898849a636f8973be838"
     },
     "caselab_runtime/surface_elements/__init__.py": {
       "size": 85,
       "sha256": "98ef9913386b0aa6e33886d1b32c96151dc84a17d8055714737dbe1102ded542"
     },
     "caselab_runtime/surface_elements/hole_editor.py": {
-      "size": 54127,
-      "sha256": "b68ad6f5a8372e8d6ba8aa99dde714f78ec6e24c3a06a6cfd21e7f89bd262613"
+      "size": 53910,
+      "sha256": "7bf974bda0794b4700b32229f56eb9e8667d73cf71509e3d47a5d61a4a088adf"
     },
     "caselab_runtime/surface_elements/hole_presets.py": {
-      "size": 48603,
-      "sha256": "29e8a4f93ca5a851709e6260bccd47f5c738371fa67d7bd2a021d00c25ac2c4f"
+      "size": 48427,
+      "sha256": "47140de2949937ba88b8e76a3d718b96ed59ee442cc1319511dd8d48c4e8f48b"
     },
     "caselab_runtime/surface_elements/pcb_hole_tools.py": {
-      "size": 13748,
-      "sha256": "74129f78e7b43c48ae26abf0a3c3826ff5e5a0cb85f48047f62c1fe6c4137f52"
+      "size": 13519,
+      "sha256": "00853b73ea87111b03394ebf82dd8122c824ea444c4c83635b2c0a17621ed0e2"
     },
     "caselab_runtime/surface_elements/surface_context.py": {
-      "size": 64265,
-      "sha256": "90057d0dda013b1d773ccecf69a37bb23e19889f3310b591d6bb5199a40485af"
+      "size": 64077,
+      "sha256": "9eae006137274d0fd57f178d4ddb47246724a9a43f6a8cbccd15b4eaa25d7b06"
     },
     "caselab_runtime/surface_elements/text_editor.py": {
-      "size": 56106,
-      "sha256": "361d7f74bc688b6ae37daad49708e5aa732885771a460559f837517e3dfaac33"
+      "size": 55914,
+      "sha256": "73816ea77faf5ae99d42adaa9ba2f21b18f421188575e4d2c54d147089ac2919"
     },
     "caselab_runtime/surface_elements_editor.py": {
       "size": 1861,
       "sha256": "d59b0c4073892ccd37fc79e829299eb89e570304b5b72f951cfdf74e53a6b1b9"
     },
     "caselab_runtime/technical_documentation.py": {
-      "size": 19447,
-      "sha256": "79cbb3cc27280c97f91f9f77837fa04a23ca750b085928015590aef73b60e0db"
+      "size": 19437,
+      "sha256": "08bfb6a0ff6bfc55298787bf4c758e03fffbfef37a525d8d624df712fe63fdfc"
     },
     "caselab_runtime/ui_bridge.py": {
       "size": 2801,
@@ -710,36 +710,36 @@
       "sha256": "87f77def59841c424f209ee03adb3f3cb17bb49e3674b1760e77537c32cc6f82"
     },
     "caselab_runtime/validation_parts/assembly_guide.py": {
-      "size": 17819,
-      "sha256": "0b25af4f76b7bb069ee07039a418704400ac64df03445863b15c001eaba11dde"
+      "size": 17243,
+      "sha256": "49f52ce17e736e23c25d87d3d348a47a6adde43a8fc1d87c563b8975d38674a8"
     },
     "caselab_runtime/validation_parts/assembly_validation.py": {
-      "size": 41019,
-      "sha256": "aefc090826cbd8c4a7160fc884df47df314f77983d89aacfa5be3cffe5423583"
+      "size": 40431,
+      "sha256": "92ed8bd57a1b6363afcfe6dd7b9463a8dcec8b7c51f9f541c03e8d9dfd96f21e"
     },
     "caselab_runtime/validation_parts/base.py": {
       "size": 1701,
       "sha256": "0f0533d24d63afd5d59d8ded931cb7347c4a55bdbe004d65938f27ab1e269867"
     },
     "caselab_runtime/validation_parts/digital_twin.py": {
-      "size": 16469,
-      "sha256": "3a03ceda47fbbe0fc9167814375e8ef03dffb5feb4df69fbdf3f3c33e5d59838"
+      "size": 15865,
+      "sha256": "4014b0361f3bdf9319301f393a94706ca177758fcab2920d744bdaa5b88fb6aa"
     },
     "caselab_runtime/validation_parts/geometry_diagnostics.py": {
-      "size": 36649,
-      "sha256": "16b5b00c98cfd80b08354a562891b1d3f4e142c86ab0ffb7d51488cd582111a1"
+      "size": 36389,
+      "sha256": "39414c163d4ecb404d64ec1e5c3d7a1c0e5d19b51a8e0756aaf7c4856057e2b2"
     },
     "caselab_runtime/validation_parts/project_test.py": {
-      "size": 13420,
-      "sha256": "f134c517d39c44f8e44e4ea1f9b91429d2424552a84bc96be93dbe6f663932ce"
+      "size": 12855,
+      "sha256": "5587ed8835a2ef64492d3ff42af23018d1541a121598fc275c6fb4c674431e69"
     },
     "caselab_runtime/validation_tests.py": {
       "size": 1745,
       "sha256": "575f847ed2885c73dfaa9e2cc2ec109efcd8a7a12ce3dc6338dd53e33076f2ca"
     },
     "caselab_runtime/workspace_lifecycle_shortcuts.py": {
-      "size": 48829,
-      "sha256": "919640674ba560d18ba01b8370e251e96db47f875c6460071a3b22785733d548"
+      "size": 48788,
+      "sha256": "3da4a203f476dcfd3242a35e98ed20c3c416eba129e261b1d7bf279b38959548"
     },
     "caselab_tools/__init__.py": {
       "size": 42,
@@ -774,16 +774,16 @@
       "sha256": "9f3c866025ecb4092aa6f0fd5f2a6a10d5209a62281bb5ccac0a314431a43d7a"
     },
     "caselab_ui/default_values.py": {
-      "size": 25097,
-      "sha256": "c92778aa5fcd14276cbe981e82d2365ce89937fe0de394ca6ffbc756bc3c6fb2"
+      "size": 24837,
+      "sha256": "686e5803e1cec2e5cdc9f21b0cf760d02ae3a1f2fc5c10cd7542efb90eb0a2ba"
     },
     "caselab_ui/desktop_web_viewer.py": {
       "size": 96614,
       "sha256": "c385ccafd351e43dfdc89ce58689771878bb851627ed3cdf18fe14b2992b4b0a"
     },
     "caselab_ui/embedded_webview2.py": {
-      "size": 101638,
-      "sha256": "c7bba055a1b3f8ca595426b52d83f8a03b1ee040e026b9800913c306fb5845ba"
+      "size": 101624,
+      "sha256": "589cb89c4e57b6b3af9b99792206f094c43b532b2785032ca5d0d967e9d74648"
     },
     "caselab_ui/event_bus_view.py": {
       "size": 1867,
@@ -822,8 +822,8 @@
       "sha256": "4819fe6339771b2a35067b13c5585d2ecf226a6512695063dcf950135bbc5319"
     },
     "caselab_ui/preset_library_editor.py": {
-      "size": 92927,
-      "sha256": "af563440ce7114ed1d9595f106dfc56c2c54dcd1ed46077d27a31653cbe3e358"
+      "size": 92902,
+      "sha256": "4fa53a81c839629f60c9c50b64c0b165cc73f346b6fc17e3c9ab6faf539714fa"
     },
     "caselab_ui/preview/__init__.py": {
       "size": 57,
@@ -838,8 +838,8 @@
       "sha256": "7131a5ac605b841a5555bfbeec15797cbea4cc8a7a73778b234f9cb70e95101a"
     },
     "caselab_ui/preview/body_top_view_renderer.py": {
-      "size": 72797,
-      "sha256": "908b93f3b14cf691565ab7f73a4a6d7991fa3dec94e09337762710d0b35b6a42"
+      "size": 72754,
+      "sha256": "765760e32ee4285f973b3c063cbd9633418590aa570b981089bf2591b21bb8fe"
     },
     "caselab_ui/preview/callback_failure_collector.py": {
       "size": 1889,
@@ -890,8 +890,8 @@
       "sha256": "94bc71d7dccbe841eba686017030467c4983662288c6c4668b84102cf255a130"
     },
     "caselab_ui/preview/lid_top_view_renderer.py": {
-      "size": 48042,
-      "sha256": "e4102061f29201aa752a65c8391c05df1a32da5ad51621a324ae68891538ede2"
+      "size": 48032,
+      "sha256": "aa5efcf953a042cff47c13426fc624288ddafb728d7cf9a72b07291bcf2b7656"
     },
     "caselab_ui/preview/live_mini3d_interaction.py": {
       "size": 19610,
@@ -910,8 +910,8 @@
       "sha256": "dae1705003372d2615a8ec374def018b3435ab91b336f069495d9f698b2a6fc7"
     },
     "caselab_ui/preview/preview_orchestrator.py": {
-      "size": 61066,
-      "sha256": "2c3f51792fd21c80b518d1eaa7b7829b324a0bbbca0d474632a7509a963b9ac1"
+      "size": 61036,
+      "sha256": "59bf096fee66c8ecdfc9e8107975ad301500d55c1c7f2b71099aa7e94effdd5b"
     },
     "caselab_ui/preview/primitive_renderers.py": {
       "size": 6713,
@@ -930,8 +930,8 @@
       "sha256": "93f76420837635d7a34c48e4ddd83ff617feb22a84d31ce41d2060cb72abcd65"
     },
     "caselab_ui/preview/round_preview_renderer.py": {
-      "size": 18146,
-      "sha256": "723e44ce063a18409daa519e20edd0bc8bcd5da6e20cb6e988f8d27a88591d0b"
+      "size": 18134,
+      "sha256": "7cf7bd39a5385cf0d4db952cbb4b56fd2a4c0c50395931ba8b9c835467eabf04"
     },
     "caselab_ui/preview/ruler_renderer.py": {
       "size": 5580,
@@ -942,8 +942,8 @@
       "sha256": "853160f28a49f4b61716dd40a910344e89f0a08a026e5969c790de83732eece2"
     },
     "caselab_ui/preview/selected_dimension_overlay.py": {
-      "size": 43400,
-      "sha256": "0e3afd7831f2e31e89bd7b3b079b4a347d0c44ab9597845dc8bd62c75685e4f4"
+      "size": 43383,
+      "sha256": "63c7abf42caee82bfeafe00cce6f244952702f39c56612cfc01b31da9dd9447e"
     },
     "caselab_ui/preview/selection_guides_renderer.py": {
       "size": 9526,
@@ -962,8 +962,8 @@
       "sha256": "df1e2d2807bcc3503f484186b4fcae62a4467c3486ec1fbbaef9baf71021b2da"
     },
     "caselab_ui/preview/single_projection_renderer.py": {
-      "size": 168646,
-      "sha256": "109e24692c440e605bcd2ef696d1876321615e6a8765414e7120e3c7b652d1d3"
+      "size": 166475,
+      "sha256": "9b315c27a315b8930c570f8a9e2b4f8edd3ff61c80389aeabeb4c0457faed3ae"
     },
     "caselab_ui/preview/transform_projection_helpers.py": {
       "size": 3983,
@@ -1054,8 +1054,8 @@
       "sha256": "1b1e8971a68275f3dde6fdc639b56b45da5b916714bfaae064dd0eb2864a8398"
     },
     "caselab_ui/tabs/hardware_tabs.py": {
-      "size": 135597,
-      "sha256": "9878bd0ce53726e3d57cc63e3d8c850f7adbd99e3c2fc62abf20ea079d109d21"
+      "size": 135664,
+      "sha256": "160091a77a5c3a1a65e84b852658165c6fe479f2a8c2bc41013c95a7a12b6724"
     },
     "caselab_ui/tabs/holes_tab.py": {
       "size": 81978,
@@ -1158,8 +1158,8 @@
       "sha256": "f9df1276836bba74d0b8a5860063cad2861e0cf406d3b0ce31ac54a392d285f2"
     },
     "caselab_ui/wizards/wizard2_layout_preview.py": {
-      "size": 10104,
-      "sha256": "9f3dbe510715cf6ad88a95c4afb7315c366949adf43c6e48ae0268c01e4644e2"
+      "size": 10094,
+      "sha256": "6ada903c708b568c889228e661210bbc0554a7247e2e1fb97cb1e6aa46220b1a"
     },
     "caselab_ui/wizards/wizard2_layout_snap.py": {
       "size": 5912,
@@ -1186,8 +1186,8 @@
       "sha256": "8a45283c360016a2fd308ff32e65cd0841f770b9b326b3bbd1caf5bf416d1062"
     },
     "caselab_ui/wizards/wizard2_theme_kit.py": {
-      "size": 5024,
-      "sha256": "c771260e7adf322c7d91726ee5b900b667d3745cf9a0737311368e96c5c57001"
+      "size": 5019,
+      "sha256": "8288945539fd1f4d09121d6546ff8b5561db6cd7f46f44a2c0a44f176bd24085"
     },
     "caselab_ui/wizards/wizard2_transaction.py": {
       "size": 1995,
@@ -1198,8 +1198,8 @@
       "sha256": "75b76b36dfaf1d15f040e2260e6458a618f15e2048a6691d8cd48d3df0cd96c1"
     },
     "caselab_web_server.py": {
-      "size": 60432,
-      "sha256": "37f868a8558c95bc6d5d88d5fa1134f425767bfecae517443e2fbf0ab6b4866f"
+      "size": 60397,
+      "sha256": "dcfc4fa15c1253fbcf7d6304029283165cc68fb5dbd50b0eeaeae5f5fdff4039"
     },
     "presets/builtin/audio_i_akustyka.json": {
       "size": 6347,

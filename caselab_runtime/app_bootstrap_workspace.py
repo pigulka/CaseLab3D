@@ -3,9 +3,7 @@ from __future__ import annotations
 import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 from caselab_core.io_port import application_io as io_fs
-import sys
 import time
-from pathlib import Path
 from types import SimpleNamespace  # R9.10B: most strzałek Mini3D -> TFT
 
 from caselab_runtime.ui_bridge import ui_symbol as _runtime_ui_symbol

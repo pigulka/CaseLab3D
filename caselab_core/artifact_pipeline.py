@@ -11,7 +11,6 @@ ScadEngineProcessRunner.
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Callable, Mapping
-import copy
 import json
 import os
 import shutil

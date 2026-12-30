@@ -1,8 +1,6 @@
 """FIX278W1650: moduł alignment tools kontrolera zaznaczenia podglądu."""
 from __future__ import annotations
 
-import copy
-from caselab_runtime.ui_bridge import tk
 from caselab_runtime.ui_bridge import messagebox as messagebox
 from caselab_runtime.ui_bridge import simpledialog as simpledialog
 from caselab_runtime.ui_bridge import ttk as ttk

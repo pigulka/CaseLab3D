@@ -224,3 +224,16 @@ R9.15 - spojnosc bryl BODY (audyt G1-G3)
    H (Manifold w wersji online) - nie zrobione: wymaga innego buildu
    OpenSCAD-WASM; zostaje CGAL.
    Test: tools/test_r9_15_solid_connectivity.py (4 + render przy OpenSCAD w PATH).
+
+R9.16 - porzadki w kodzie (audyt E, F)
+   E: usunieto martwe wczesniejsze wersje lid_inside_edge_note
+      i draw_lid_inside_dimensions (single_projection_renderer.py).
+   F: ruff: usunieto 444 nieuzywane importy (F401) poza modulami uzywanymi
+      jako przestrzenie nazw (caselab_app/*, __init__.py, _common.py, base.py,
+      zrodla "import *", moduly z globals()[...] i reeksportami), 8 f-stringow
+      bez pol (F541), 2 zdublowane importy, lokalny "import math",
+      zdublowane klucze w default_values.py (7) i tilting_display_assembly.py (1).
+      Zostaje 247 F401 w modulach-przestrzeniach nazw (celowe) i 62 F841
+      (nieuzywane zmienne) - do recznego przegladu, czesc moze oznaczac
+      niedokonczone kontrole (np. project_audit.py: pcb_bottom_above_floor).
+   SCAD wszystkich szablonow i przykladu bajt w bajt bez zmian.

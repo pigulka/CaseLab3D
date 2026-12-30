@@ -992,7 +992,7 @@ class SmartTooltipsController:
                 if mode == 'engraved':
                     return f'Głębokość dla trybu WKLĘSŁY/GRAWER oznacza, jak głęboko litery wchodzą w materiał {wall_label}.'
                 if mode == 'cut':
-                    return f'Dla trybu WYCINANY tekst przechodzi przez materiał; głębokość jest pomocnicza lub używana technicznie.'
+                    return 'Dla trybu WYCINANY tekst przechodzi przez materiał; głębokość jest pomocnicza lub używana technicznie.'
         except Exception:
             _SWALLOWED.debug("pominięty wyjątek", exc_info=True)
         return 'Parametr napisu. Znaczenie zależy od trybu napisu i wybranej powierzchni.'

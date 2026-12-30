@@ -5,36 +5,18 @@ import logging as _swallowed_logging
 _SWALLOWED = _swallowed_logging.getLogger("caselab.swallowed." + __name__)  # R9.11D
 
 from caselab_core.io_port import application_io as io_fs
-import copy
-import hashlib
 import json
-import math
-import os
 import re
-import shutil
 import struct
 import subprocess
-import tempfile
-import threading
-import time
-import traceback
-import webbrowser
-import zlib
 from datetime import datetime
 from pathlib import Path
 
-from caselab_runtime.ui_bridge import tk
 from caselab_runtime.ui_bridge import filedialog as filedialog
 from caselab_runtime.ui_bridge import messagebox as messagebox
 from caselab_runtime.ui_bridge import simpledialog as simpledialog
 from caselab_runtime.ui_bridge import ttk as ttk
 
-from caselab_core.mesh_diagnostics import (
-    MeshDiagnosticsAnalyzer, assess_mesh, cluster_problem_points, problem_region,
-)
-from caselab_core.project_feature_locator import annotate_problems
-from caselab_core.print_validation_certificate import build_validation_certificate
-from caselab_core.stl_provenance import sha256_file, geometry_sha256, compare_package_stls
 
 class ProjectTestMixin:
     def inspect_stl_file_for_project_test(self, stl_path):
