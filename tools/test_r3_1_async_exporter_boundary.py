@@ -344,9 +344,9 @@ print(json.dumps(loaded))
         self.assertEqual(result.project_fingerprint, context.project.fingerprint())
         self.assertEqual(
             result.code_sha256,
-            "bc7839f9d00d6516c8957802a051be7c75194990b13fdc33901623f5baf793d4",
+            "c27a51db1c8d7483d6eb30d27e842fc3f2116381472bd8ebcf083c4e60c99d43",
         )
-        self.assertEqual(len(result.code.encode("utf-8")), 12604)
+        self.assertEqual(len(result.code.encode("utf-8")), 12693)
         self.assertEqual(
             result.build_stages,
             (

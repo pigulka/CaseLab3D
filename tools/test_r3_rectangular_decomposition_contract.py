@@ -15,10 +15,10 @@ from caselab_app import foundation
 from caselab_geometry import scad_generation
 
 EXPECTED_SHA256 = {
-    "assembly": "998c1633073593c2ea98366b43dc73266148d08d23cbf06fa518fefb99d2a0fd",
-    "body": "ba92fadc6f18d109b477c570f59b7a3c753d125365317b9e9f725c055b6966f1",
-    "lid": "8f81feb63675ba270f3c851313a565853a4439f9f66be184b22bc5a661c295e6",
-    "half_upper": "0a3f7fcc3af66de2f81bb6f714d18160618888d3947d5e3d9528a52d9b80ddb5",
+    "assembly": "30156b8de25299b31e1bec6207fc12f345091e9fa0184f7243e0a1c24ed2d60a",
+    "body": "bdce13f79d919a89069ec1060c0daf718078381f27a04e191a040df3ac5aff3f",
+    "lid": "0a00e8b484169fefa0c529cba1c54754ae0f21ad21b3c3fef1760ff634b2bd96",
+    "half_upper": "b46168d021d10e9c473c66e72cc000218aafecbe518766ba73341ce8e346ff05",
 }
 
 EXPECTED_RENDER_HELPERS = (

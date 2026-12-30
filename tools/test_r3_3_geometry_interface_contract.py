@@ -22,16 +22,16 @@ from caselab_geometry.scad_generation import generate_rectangular_scad, generate
 
 
 EXPECTED_CANONICAL_SCAD_SHA256 = {
-    "01_esp32_usb_panel_start.caselab.json": "2fb4c3734daaa4fcccc98882d64b4138df943422ff6386af27ac9dd48301c841",
-    "02_modul_zasilania_18650.caselab.json": "86b0965681dca1f91bf95adf59116ba573d038efe44fcd61be631cfd5472f013",
-    "03_panel_wsuwany_od_gory_demo.caselab.json": "a1c0541aeed64683a527e25b34f25155c87e3d9571da2a8af9f6904516747fc2",
-    "04_pokrywka_z_wyswietlaczem_oled.caselab.json": "3aecba7a8441db41de34ea39285d30247c6e9b4b5fd1e3274f6642bb923a978a",
-    "05_mala_obudowa_czujnika.caselab.json": "11134ed0b45ceaad9a4c87794252f176ea505f4627c4bb88ef8750ca87e1958a",
-    "06_pudelko_serwisowe_z_przegrodami.caselab.json": "4dd8b67bed0b25b5d6ef2d067ed0bd6a1a75d9358afded258317b5209123aac7",
-    "07_okragle_pudelko_60mm.caselab.json": "4d4ea216d31f7ac301279bfbb3c72d5c5ec6226fc188fa1907ffc00c5bfc72a6",
-    "08_okragly_organizer_90mm.caselab.json": "4163b87e84d1aa6e31da21fb4464b934c11ff851523582816d3ffb34c3089c1c",
-    "PRZYKLAD_PELNEGO_PROJEKTU_CASELAB.json": "998c1633073593c2ea98366b43dc73266148d08d23cbf06fa518fefb99d2a0fd",
-    "TEST3_Z160": "83ca772826040d725e601fddb2ae99b3292c3ea7be1b3586c5aa9381ad57a3d5",
+    "01_esp32_usb_panel_start.caselab.json": "ebd259912db0b870c48814f3e6510c7f9cf80be819054ae3b2cc706eaffbb77e",
+    "02_modul_zasilania_18650.caselab.json": "cdbb39e2a87c3d876884e89772ddef86bf359bf5a8d6ba855d1dbc7d199eba16",
+    "03_panel_wsuwany_od_gory_demo.caselab.json": "65fee51979dd525e037af2cb3c8232912b1bc2ef4a8a8b92bb0d22fe5fb860f9",
+    "04_pokrywka_z_wyswietlaczem_oled.caselab.json": "69daa9228d76cc2c5a0b3babecaab11fcd5d113e64c2babd92b0e9fde6544369",
+    "05_mala_obudowa_czujnika.caselab.json": "8e6b819f97e212931143311b4f138c2424dd337ab9941ceae67b3da3ed008a10",
+    "06_pudelko_serwisowe_z_przegrodami.caselab.json": "316943f483d36c16a23f1ac9b16cf04c9b204b9ee44ca79abf6b7e3562cf0c38",
+    "07_okragle_pudelko_60mm.caselab.json": "4d549982eed181a10bf0527131cbd138ccc3ff9664970bba732510249cb089b0",
+    "08_okragly_organizer_90mm.caselab.json": "f9f42d7aeea5a301fbacd8b62f2a05ff9bd9b2bd5a132db5966821ac8889d172",
+    "PRZYKLAD_PELNEGO_PROJEKTU_CASELAB.json": "30156b8de25299b31e1bec6207fc12f345091e9fa0184f7243e0a1c24ed2d60a",
+    "TEST3_Z160": "5b408012f7717449eb76afbd8fb1698a14db09a6659dc48272b2247957d30bca",
 }
 
 

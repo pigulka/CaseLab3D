@@ -309,7 +309,7 @@ module round_feature_2d(shape,w,h,r) {{
 module round_lid_feature_cuts(surface_th) {{ {lid_cuts_scad} }}
 module round_lid_feature_adds(surface_th) {{ {lid_adds_scad} }}
 module round_body_shell() {{ difference() {{ cylinder(d=round_d,h=case_h); translate([0,0,bottom]) cylinder(d=inner_d,h=case_h-bottom+0.2); {body_cuts_scad} }} {body_adds_scad} }}
-module round_post_at(x,y) {{ translate([x,y,bottom]) difference() {{ cylinder(d=body_post_d,h=body_post_h); translate([0,0,-0.1]) cylinder(d=body_post_hole_d+clearance,h=body_post_h+0.2); }} }}
+module round_post_at(x,y) {{ translate([x,y,bottom-0.05]) cylinder(d=body_post_d,h=0.1); /* R9.15: wtopienie w dno */ translate([x,y,bottom]) difference() {{ cylinder(d=body_post_d,h=body_post_h); translate([0,0,-0.1]) cylinder(d=body_post_hole_d+clearance,h=body_post_h+0.2); }} }}
 module round_posts() {{ if(body_posts) for(i=[0:round_post_count-1]) {{ a=360/round_post_count*i+(round_post_count==4?45:0); round_post_at(cos(a)*round_post_circle_d/2,sin(a)*round_post_circle_d/2); }} }}
 module round_body() {{ union() {{ round_body_shell(); round_posts(); }} }}
 module round_lid_plate() {{ if(round_lid_style=="outer_skirt") cylinder(d=outer_skirt_outer_d,h=lid_th); else cylinder(d=lid_outer_d,h=lid_th); }}
@@ -2229,6 +2229,10 @@ module post_at_position(x, y, slot_enabled=false, solid_enabled=false, clip_enab
     // Słupki prowadzące PCB nie potrzebują otworu pod śrubę. Tryb „ze szczeliną PCB”
     // zawsze jest pełnym słupkiem z nacięciem bocznym, a tryb „pełne bez otworu”
     // jest zwykłą podpórką bez wiercenia.
+    // R9.15: stopka 0.1 mm wtapia słupek w dno (wcześniej stał na styk
+    // płaszczyzną i w STL był osobną bryłą). Wymiary słupka bez zmian.
+    translate([x, y, bottom - 0.05])
+        cylinder(d = body_post_d, h = 0.1);
     translate([x, y, bottom]) {{
         if (slot_enabled)
             pcb_slot_post_param(body_post_d, body_post_h);
@@ -2300,9 +2304,15 @@ module pcb_edge_holder_at(x, y, z, side="front") {{
     wall = max(pcb_edge_holder_wall, 0.4);
     lip = max(pcb_edge_holder_lip, 0.4);
     total_h = slot_h + 2 * wall;
+    // R9.15: uchwyt nad dnem dostaje podporę do dna; wcześniej wisiał w powietrzu
+    // (osobna bryła, druk tylko z podporami).
+    support_h = z - bottom;
 
     if (side == "front" || side == "back") {{
         dir = side == "front" ? 1 : -1;
+        if (support_h > 0.01)
+            translate([x, y + dir * wall / 2, bottom - 0.02 + (support_h + 0.04) / 2])
+                cube([len, wall, support_h + 0.04], center=true);
         translate([x, y + dir * depth / 2, z + wall / 2])
             cube([len, depth, wall], center=true);
         translate([x, y + dir * wall / 2, z + total_h / 2])
@@ -2311,6 +2321,9 @@ module pcb_edge_holder_at(x, y, z, side="front") {{
             cube([len, lip, wall], center=true);
     }} else {{
         dir = side == "left" ? 1 : -1;
+        if (support_h > 0.01)
+            translate([x + dir * wall / 2, y, bottom - 0.02 + (support_h + 0.04) / 2])
+                cube([wall, len, support_h + 0.04], center=true);
         translate([x + dir * depth / 2, y, z + wall / 2])
             cube([depth, len, wall], center=true);
         translate([x + dir * wall / 2, y, z + total_h / 2])
@@ -2788,8 +2801,11 @@ module battery_lipo_print_membrane() {{
         // Zakrywa całe gniazdo klapki i pełny otwór wnęki, a jednocześnie licuje z dnem BODY.
         // FIX270H: minimalna grubość 0.20 mm odpowiada typowej pierwszej warstwie slicera.
         // Zajmuje zakres Z≈0..membrane_th, z technicznym wtopieniem 0.02 mm w obudowę.
+        // R9.15: gniazdo klapki jest o 0.25 mm większe od płytki, więc membrana
+        // o obrysie płytki leżała w nim z luzem jako osobna bryła. Teraz zachodzi
+        // 0.05 mm na ścianki gniazda z każdej strony.
         translate([battery_lipo_x, battery_lipo_y, membrane_th / 2 - 0.02])
-            cube([cover_w, cover_l, membrane_th + 0.04], center=true);
+            cube([cover_w + 0.35, cover_l + 0.35, membrane_th + 0.04], center=true);
     }}
 }}
 

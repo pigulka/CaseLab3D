@@ -209,3 +209,18 @@ R9.14 - walidacja parametrow liczbowych i CSP (audyt B, I)
    I: wersja online ma Content-Security-Policy (bez skryptow inline i obcych
       hostow); blad Pythona w silniku online pokazuje sie jednym zdaniem.
    Test: tools/test_r9_14_numeric_parameters.py (10).
+
+R9.15 - spojnosc bryl BODY (audyt G1-G3)
+   Render STL pokazal osobne bryly w BODY. Teraz kazda czesc BODY jest jedna
+   bryla (sprawdzone renderem OpenSCAD: 8 szablonow, przyklad, domyslny):
+   G1: slupki (prostokatne i okragle) maja stopke 0.1 mm wtopiona w dno;
+       wczesniej staly na dnie tylko plaszczyzna. Wymiary slupkow bez zmian.
+   G2: uchwyt krawedzi PCB (pcb_edge_holder) nad dnem dostaje scianke-podpore
+       do dna; wczesniej wisial w powietrzu (szablon 01).
+   G3: membrana technologiczna klapki LiPo zachodzi 0.05 mm na scianki gniazda;
+       wczesniej lezala w gniezdzie z luzem 0.125 mm jako osobna bryla.
+   Swiadomie zmieniona geometria: zaktualizowane sumy SHA256 w testach R3
+   (archiwalne raporty w docs/archive bez zmian).
+   H (Manifold w wersji online) - nie zrobione: wymaga innego buildu
+   OpenSCAD-WASM; zostaje CGAL.
+   Test: tools/test_r9_15_solid_connectivity.py (4 + render przy OpenSCAD w PATH).
