@@ -198,3 +198,14 @@ R9.13 - poprawki z audytu 30.12.2026 (C, A, D)
       (widok LID od srodka i centrowanie elementu), pozostaja pelne opisy
       FIX242E dla sp/in/fr/bk/l/r/lid.
    Test: tools/test_r9_13_audit_fixes.py (5). Geometria SCAD bez zmian.
+
+R9.14 - walidacja parametrow liczbowych i CSP (audyt B, I)
+   B: caselab_geometry/parameter_contract.py sprawdza wszystkie pola liczbowe
+      (klucze z domyslnych desktop + WWW) przed generatorem SCAD: tekst, ktory
+      nie jest liczba, konczy sie bledem z nazwa pola zamiast trafic do SCAD
+      (wczesniej 203 z 316 pol wstawialo tekst doslownie). Przecinek dziesietny
+      "12,5" jest zamieniany na 12.5. Poprawne projekty daja SCAD bajt w bajt
+      taki sam jak w R9.13 (sprawdzone na 8 szablonach + przykladzie).
+   I: wersja online ma Content-Security-Policy (bez skryptow inline i obcych
+      hostow); blad Pythona w silniku online pokazuje sie jednym zdaniem.
+   Test: tools/test_r9_14_numeric_parameters.py (10).

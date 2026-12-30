@@ -3,7 +3,7 @@
   "release": "R9.10",
   "purpose": "Zamrożony kod produkcyjny po etapach naprawczych R9.10A-C.",
   "production_file_count": 338,
-  "production_tree_sha256": "214a9136c8326465e9873731b5a6c0cddd9c11748b5185e1df5ea492bc331f62",
+  "production_tree_sha256": "a7423276e44caf06d7eaac5c09b18550e2cbfdcb50418542c54e075fb119c816",
   "production_files": {
     "BUILD_CASELAB3D_EXE.bat": {
       "size": 5001,
@@ -394,8 +394,8 @@
       "sha256": "fc609723099f503e15d098da4e7200df3a3459b80047a1efb0f98cfa0d1b45fb"
     },
     "caselab_geometry/parameter_contract.py": {
-      "size": 6166,
-      "sha256": "01d8dc88bd3525e507aedca30da58022b70c53d828bacf84bee9cb0e3b6357bd"
+      "size": 9130,
+      "sha256": "ab43f4bd7e5aa1e8022f5870b9c85e377f97b4f013446b36dc2f8108bd00a8d0"
     },
     "caselab_geometry/rigid_ridge_snap.py": {
       "size": 1955,

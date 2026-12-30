@@ -26,7 +26,16 @@ ZIP_FILES = ["caselab_web_server.py", "caselab_web_config.json", "presets/index.
              "PRZYKLAD_PELNEGO_PROJEKTU_CASELAB.json"]
 SKIP_PARTS = {"__pycache__", "runtime"}
 
-ONLINE_SCRIPT = '<script src="online/caselab-online.js?v=R9_13"></script>'
+ONLINE_SCRIPT = '<script src="online/caselab-online.js?v=R9_14"></script>'
+# R9.14: CSP ogranicza skutki ewentualnego XSS (brak skryptów inline i obcych hostów).
+# Workery mają własną politykę (z nagłówków), więc Pyodide i OpenSCAD-WASM jej nie dziedziczą.
+CSP_META = (
+    '<meta http-equiv="Content-Security-Policy" content="'
+    "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; "
+    "style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; "
+    "connect-src 'self' blob: data:; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; "
+    "form-action 'self'\">"
+)
 APP_JS_PATCHES = [
     ("if(download)location.href=j.url;", "if(download)caselabDownload(j.url,j.filename);"),
     ("msg('Gotowe: '+d.filename);location.href=d.url", "msg('Gotowe: '+d.filename);caselabDownload(d.url,d.filename)"),
@@ -56,7 +65,7 @@ def build_app(out_app: Path) -> None:
     index = out_app / "index.html"
     html = index.read_text(encoding="utf-8")
     head_end = html.index("<head>") + len("<head>")
-    html = html[:head_end] + "\n" + ONLINE_SCRIPT + html[head_end:]
+    html = html[:head_end] + "\n" + CSP_META + "\n" + ONLINE_SCRIPT + html[head_end:]
     html = html.replace("<title>", "<title>Online · ", 1)
     index.write_text(html, encoding="utf-8")
     app_js = out_app / "app.js"

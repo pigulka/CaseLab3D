@@ -11,8 +11,13 @@ dzięki czemu tekst wygenerowanego SCAD pozostaje bitowo identyczny.
 from __future__ import annotations
 
 from copy import deepcopy
+from functools import lru_cache
+import logging
 import math
+import re
 from typing import Any, Mapping
+
+_SWALLOWED = logging.getLogger("caselab.swallowed." + __name__)
 
 
 MIN_WALL_THICKNESS_MM = 0.8
@@ -42,6 +47,65 @@ _ROUND_DEFAULTS = {
     "lid_th": 2.4,
     "wall_front": 2.4,
 }
+
+
+# R9.14: parametry liczbowe trafiają do SCAD dosłownie. Wartość tekstowa, która
+# nie jest liczbą (np. "12 /* ... */" z obcego pliku projektu albo literówka
+# "12,5"), wstrzykiwała kod OpenSCAD lub dawała niezrozumiały błąd renderu.
+_STRICT_NUMBER_RE = re.compile(r"^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$")
+
+
+@lru_cache(maxsize=1)
+def numeric_parameter_keys() -> frozenset[str]:
+    """Klucze, których domyślna wartość (desktop lub WWW) jest liczbą."""
+    keys = set(_RECTANGULAR_DEFAULTS) | set(_ROUND_DEFAULTS) | {"round_d", "round_wall"}
+    keys |= {"pcb_x", "pcb_y", "pcb_z", "pcb_th"}
+    try:
+        from caselab_core.web_form_defaults import desktop_construction_defaults, web_form_defaults
+    except Exception:  # pragma: no cover - zależność opcjonalna w okrojonym środowisku
+        _SWALLOWED.debug("brak caselab_core.web_form_defaults", exc_info=True)
+        return frozenset(keys)
+    for loader in (desktop_construction_defaults, web_form_defaults):
+        try:
+            source = loader()
+        except Exception:
+            _SWALLOWED.debug("nie wczytano domyślnych %s", loader.__name__, exc_info=True)
+            continue
+        keys.update(
+            key for key, value in source.items()
+            if isinstance(value, (int, float)) and not isinstance(value, bool)
+        )
+    return frozenset(keys)
+
+
+def _plain_number(text: str) -> int | float:
+    number = float(text)
+    return int(number) if number.is_integer() and "." not in text and "e" not in text.lower() else number
+
+
+def _sanitize_numeric_parameters(snapshot: dict[str, Any]) -> None:
+    """Odrzuca nieliczbowe wartości pól liczbowych; poprawne wartości zostawia bez zmian."""
+    for key in sorted(numeric_parameter_keys() & snapshot.keys()):
+        value = snapshot[key]
+        if value is None or isinstance(value, bool):
+            continue
+        if isinstance(value, (int, float)):
+            if not math.isfinite(value):
+                raise ValueError(f"Parametr {key!r} musi być liczbą skończoną.")
+            continue
+        if isinstance(value, str):
+            text = value.strip()
+            if _STRICT_NUMBER_RE.match(text):
+                if not math.isfinite(float(text)):
+                    raise ValueError(f"Parametr {key!r} musi być liczbą skończoną.")
+                if text != value:
+                    snapshot[key] = text
+                continue
+            alt = text.replace(",", ".")
+            if text.count(",") == 1 and "." not in text and _STRICT_NUMBER_RE.match(alt):
+                snapshot[key] = _plain_number(alt)
+                continue
+        raise ValueError(f"Parametr {key!r} musi być liczbą, otrzymano {value!r}.")
 
 
 def _finite_number(params: Mapping[str, Any], key: str) -> float:
@@ -143,6 +207,7 @@ def prepare_geometry_params(
     if shape_key in {"rect", "rectangle", "rectangular", "prostokatna", "prostokątna"}:
         for key, value in _RECTANGULAR_DEFAULTS.items():
             snapshot.setdefault(key, value)
+        _sanitize_numeric_parameters(snapshot)
         _validate_rectangular(snapshot)
         return snapshot
 
@@ -153,10 +218,11 @@ def prepare_geometry_params(
         # round_wall <- wall_front, zamiast wprowadzać nowe stałe.
         snapshot.setdefault("round_d", snapshot.get("case_w", 80.0))
         snapshot.setdefault("round_wall", snapshot.get("wall_front", 2.4))
+        _sanitize_numeric_parameters(snapshot)
         _validate_round(snapshot)
         return snapshot
 
     raise ValueError(f"Nieobsługiwany typ geometrii: {shape!r}.")
 
 
-__all__ = ["MIN_WALL_THICKNESS_MM", "prepare_geometry_params"]
+__all__ = ["MIN_WALL_THICKNESS_MM", "numeric_parameter_keys", "prepare_geometry_params"]
