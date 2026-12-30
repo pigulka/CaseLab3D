@@ -17,7 +17,11 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 import caselab_web_server as server  # noqa: E402
-from caselab_core import headless_scad_engine  # noqa: E402
+
+try:  # silnik bez Tk (od wersji online); w starszych kopiach go nie ma
+    from caselab_core import headless_scad_engine  # noqa: E402
+except ImportError:  # pragma: no cover
+    headless_scad_engine = None
 from caselab_core.web_form_defaults import desktop_construction_defaults  # noqa: E402
 from caselab_geometry.parameter_contract import numeric_parameter_keys, prepare_geometry_params  # noqa: E402
 
@@ -32,6 +36,7 @@ def _full_example() -> dict:
     return server.prepare_full_project(full)
 
 
+@unittest.skipIf(headless_scad_engine is None, "brak caselab_core/headless_scad_engine.py")
 class NumericParameterInjectionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -109,6 +114,7 @@ class SanitizerUnitTests(unittest.TestCase):
         self.assertEqual(out["name"], "1 /* x */")
 
 
+@unittest.skipUnless((ROOT / "online" / "engine-worker.js").is_file(), "brak warstwy online")
 class OnlineCspTests(unittest.TestCase):
     def test_build_injects_csp_before_scripts(self):
         sys.path.insert(0, str(ROOT / "tools"))
