@@ -54,6 +54,16 @@ def online_scad(body_json):
     return json.dumps({"code": code, "name": name, "part": part, "version": S.APP_VERSION}, ensure_ascii=False)
 `;
 
+// R9.14: wyjątek Pythona (np. ValueError z walidacji parametrów) pokazujemy
+// jako jedno zdanie; pełny traceback zostaje w konsoli przeglądarki.
+function errorText(err) {
+  const msg = String((err && err.message) || err);
+  if (!err || !err.type) return msg;
+  console.error(msg);
+  const lines = msg.trim().split("\n");
+  return lines[lines.length - 1].replace(/^[A-Za-z_.]*(?:Error|Exception): /, "");
+}
+
 function syncfs(populate) {
   return new Promise((resolve) => py.FS.syncfs(populate, () => resolve()));
 }
@@ -98,6 +108,6 @@ self.onmessage = async (event) => {
     }
     postMessage({ id, ok: true, result });
   } catch (err) {
-    postMessage({ id, ok: false, error: String((err && err.message) || err) });
+    postMessage({ id, ok: false, error: errorText(err) });
   }
 };
